@@ -24,7 +24,7 @@ interface ServiceItem {
   icon: React.ComponentType<{ className?: string }>;
   whatsappNumber?: string;
   whatsappDisplay?: string;
-  whatsappUrl?: string;
+  partnerWebsite?: string;
 }
 
 export const Services = () => {
@@ -95,9 +95,7 @@ export const Services = () => {
       images: [coberturaMetalicaDoca, coberturaEstacionamento],
       features: ["Vãos livres calculados para caminhões", "Telhas sanduíche termoacústicas", "Pintura industrial anticorrosiva"],
       icon: ShieldCheck,
-      whatsappNumber: "5541996646761",
-      whatsappDisplay: "(41) 99664-6761",
-      whatsappUrl: "https://wa.me/5541996646761?text=Ol%C3%A1!%20Conheci%20a%20ENGEUM%20pelo%20site%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento."
+      partnerWebsite: "https://engeumengenharia.com.br/"
     },
     {
       title: "Coberturas com Estruturas Metálicas e Mezaninos",
@@ -108,9 +106,7 @@ export const Services = () => {
       images: ["https://img.supremasite.com.br/mezaninos.webp", mezaninosImg, coberturaMetalicaDoca],
       features: ["Vigas de aço galvanizado estrutural", "Mezaninos para ampliação de piso útil", "Pintura epóxi anticorrosiva de alto rendimento", "Acompanhamento técnico e cálculo de carga"],
       icon: Building2,
-      whatsappNumber: "5541996646761",
-      whatsappDisplay: "(41) 99664-6761",
-      whatsappUrl: "https://wa.me/5541996646761?text=Ol%C3%A1!%20Conheci%20a%20ENGEUM%20pelo%20site%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento."
+      partnerWebsite: "https://engeumengenharia.com.br/"
     },
     {
       title: "Manutenção e Troca de Lona para Empresas",
@@ -217,8 +213,8 @@ export const Services = () => {
                 <Button
                   onClick={(e) => { 
                     e.stopPropagation(); 
-                    if (service.whatsappUrl) {
-                      window.open(service.whatsappUrl, "_blank", "noopener,noreferrer");
+                    if (service.partnerWebsite) {
+                      window.open(service.partnerWebsite, "_blank", "noopener,noreferrer");
                     } else {
                       openWhatsapp(`Olá! Gostaria de um orçamento para: ${service.title}`, service.whatsappNumber);
                     }
@@ -226,7 +222,7 @@ export const Services = () => {
                   className="w-full bg-[#C8361D] text-white text-xs font-bold tracking-wider uppercase py-2.5 rounded-[2px] transition-all cursor-pointer relative overflow-hidden z-10 btn-fill-hover flex items-center justify-center gap-2"
                 >
                   <MessageCircle className="w-3.5 h-3.5" />
-                  SOLICITAR ORÇAMENTO
+                  {service.partnerWebsite ? "SITE OFICIAL DA ENGEUM" : "SOLICITAR ORÇAMENTO"}
                 </Button>
               </div>
 
@@ -351,8 +347,8 @@ export const Services = () => {
               <div className="flex flex-col sm:flex-row gap-3">
                 <button
                   onClick={() => {
-                    if (selectedService.whatsappUrl) {
-                      window.open(selectedService.whatsappUrl, "_blank", "noopener,noreferrer");
+                    if (selectedService.partnerWebsite) {
+                      window.open(selectedService.partnerWebsite, "_blank", "noopener,noreferrer");
                     } else {
                       openWhatsapp(
                         `Olá, me interessei pelo serviço: ${selectedService.title}. Gostaria de um orçamento!`,
@@ -363,7 +359,7 @@ export const Services = () => {
                   className="flex-1 bg-[#25D366] hover:bg-[#20ba5a] text-white font-extrabold py-3.5 px-6 rounded-[2px] text-center text-sm uppercase tracking-wider transition-colors cursor-pointer flex items-center justify-center gap-2"
                 >
                   <MessageCircle className="w-4 h-4" />
-                  ORÇAMENTO VIA WHATSAPP {selectedService.whatsappDisplay ? `(${selectedService.whatsappDisplay})` : ""}
+                  {selectedService.partnerWebsite ? "SITE OFICIAL DA ENGEUM" : `ORÇAMENTO VIA WHATSAPP${selectedService.whatsappDisplay ? ` (${selectedService.whatsappDisplay})` : ""}`}
                 </button>
                 <a
                   href="tel:+5541998000366"
