@@ -212,6 +212,24 @@ const CidadePage = () => {
 
           <LocalHistoryGuide scope="cidade" name={cityName} slug={citySlug} />
 
+
+          {citySlug === "curitiba" && (
+            <section id="guia-toldo-comercial" aria-labelledby="guia-toldo-comercial-titulo" className="bg-[#F4EFE6] text-[#1C1F22] py-12 md:py-16">
+              <div className="max-w-[1200px] mx-auto px-6">
+                <p className="text-sm font-bold uppercase tracking-wider mb-3">Guia de orçamento para lojas e restaurantes</p>
+                <h2 id="guia-toldo-comercial-titulo" className="text-3xl md:text-4xl font-extrabold mb-4">Toldo de vitrine ou cobertura para a fila?</h2>
+                <p className="max-w-3xl mb-4">Antes de cotar um toldo comercial em Curitiba, diga qual parte da fachada precisa de proteção. Uma vitrine, um balcão externo e a fila de entrada têm necessidades diferentes. Tire fotos de frente e de lado para mostrar o espaço com a porta aberta.</p>
+                <ul className="max-w-3xl list-disc pl-6 space-y-3">
+                  <li><strong>Para a vitrine:</strong> identifique o horário em que o sol bate no vidro e mostre a altura da placa da loja. Assim o fornecedor consegue discutir sombra sem esconder a sinalização.</li>
+                  <li><strong>Para a entrada ou fila:</strong> mostre o caminho da porta até a calçada. Informe se há rampa, degrau ou área de circulação. Confirme com os responsáveis pelo imóvel as condições para instalar antes de fechar a proposta.</li>
+                  <li><strong>Para mesas externas:</strong> diga se quer abrir e recolher a cobertura conforme o uso. Pergunte como operar o modelo e em quais condições de tempo o fornecedor orienta recolhê-lo.</li>
+                </ul>
+                <p className="max-w-3xl mt-5">Peça que cada proposta indique o modelo, as medidas, a instalação e o que fica por conta do estabelecimento. Compare o mesmo escopo, não só o preço por metro quadrado.</p>
+                <a href="/#guia-de-escolha" className="inline-block mt-5 py-2 font-semibold underline underline-offset-4">Ver como comparar opções de toldo e cobertura</a>
+              </div>
+            </section>
+          )}
+
           <ServiceCards location={cityName} type="cidade" cards={getServiceCards()} />
 
           <InfiniteGallery locationName={cityName} locationType="cidade" />
