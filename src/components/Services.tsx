@@ -233,24 +233,27 @@ export const Services = () => {
         </div>
 
         {/* Faixa de Prova Concreta CTA */}
-        <div className="mt-16 bg-[#F4EFE6] text-[#1C1F22] rounded-[2px] p-8 md:p-12 border border-border flex flex-col md:flex-row justify-between items-center gap-8 text-left">
+        <div id="toldo-fachada-acessos" className="scroll-mt-24 mt-16 bg-[#F4EFE6] text-[#1C1F22] rounded-[2px] p-8 md:p-12 border border-border flex flex-col md:flex-row justify-between items-center gap-8 text-left">
           <div className="max-w-2xl">
-            <span className="text-[#C8361D] font-bold text-xs tracking-[0.2em] uppercase block mb-2">PROPOSTA EM ATÉ 2 HORAS</span>
+            <span className="text-[#C8361D] font-bold text-xs tracking-[0.2em] uppercase block mb-2">ANTES DE PEDIR O ORÇAMENTO</span>
             <h3 
               className="text-2xl md:text-3xl font-extrabold uppercase leading-tight tracking-tight mb-2"
               style={{ fontFamily: "'Barlow Condensed', sans-serif" }}
             >
-              Envie fotos da sua fachada pelo WhatsApp!
+              Toldo para loja: o que pode limitar a instalação?
             </h3>
             <p className="text-sm text-gray-700 leading-relaxed">
-              Receba um pré-projeto gratuito e estimativa de valores sem precisar parar as operações da sua empresa. Atendimento rápido e flexível para Curitiba e Região.
+              Antes de escolher um toldo para sua fachada em Curitiba, fotografe a entrada de frente e de lado, com porta, placa e calçada visíveis. Em um modelo retrátil, mostre de quanto espaço você precisa quando ele estiver aberto; em um modelo fixo, verifique como ficam a entrada, a passagem e o escoamento da água.
+            </p>
+            <p className="mt-3 text-sm text-gray-700 leading-relaxed">
+              Se o imóvel for alugado, em condomínio ou sujeito a regras de preservação, confirme as autorizações aplicáveis antes de contratar. Use o <a href="#calculator" className="underline underline-offset-4">calculador de medidas</a> só para estimar: a empresa instaladora precisa validar o vão e os apoios no local.
             </p>
           </div>
           <button
             onClick={() => openWhatsapp("Olá, gostaria de solicitar uma visita técnica para orçamento de toldo comercial!")}
-            className="whitespace-nowrap bg-[#C8361D] hover:bg-[#C8361D]/90 text-white font-extrabold text-sm uppercase tracking-wider px-8 py-4 rounded-[2px] transition-all cursor-pointer"
+            className="w-full max-w-full md:w-auto bg-[#C8361D] hover:bg-[#C8361D]/90 text-white font-extrabold text-sm uppercase tracking-wider px-6 py-4 rounded-[2px] transition-all cursor-pointer"
           >
-            Falar com Engenheiro Técnico
+            Consultar visita técnica
           </button>
         </div>
 
