@@ -164,7 +164,7 @@ export const Gallery = () => {
             onClick={handleWhatsApp}
             className="bg-[#C8361D] hover:bg-[#C8361D]/90 text-white font-extrabold text-sm uppercase tracking-wider px-8 py-4 rounded-[2px] transition-all cursor-pointer"
           >
-            Solicitar Projeto Grátis
+            Consultar orçamento
           </button>
         </div>
 

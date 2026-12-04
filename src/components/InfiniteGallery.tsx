@@ -206,7 +206,7 @@ const InfiniteGallery = ({ locationName = "", locationType = "home" }: InfiniteG
           onClick={() => openWhatsapp("Olá, vi os projetos na galeria e gostaria de pedir um orçamento para minha empresa!")}
           className="inline-block bg-[#C8361D] hover:bg-[#C8361D]/90 text-white font-extrabold text-xs uppercase tracking-widest py-5 px-10 rounded-[2px] transition-all duration-300 hover:scale-105 cursor-pointer border-0 outline-none"
         >
-          Pedir Orçamento Grátis com Visita Técnica
+          Consultar orçamento e visita técnica
         </button>
       </div>
 
@@ -266,7 +266,7 @@ const InfiniteGallery = ({ locationName = "", locationType = "home" }: InfiniteG
                   href="tel:+5541998000366"
                   className="flex-1 border border-white/20 hover:bg-white/5 text-[#F4EFE6] font-extrabold text-xs uppercase tracking-widest py-4 px-6 rounded-[2px] text-center transition-colors"
                 >
-                  📞 Chamar Engenheiro: (41) 99800-0366
+                  📞 Ligar para o contato: (41) 99800-0366
                 </a>
               </div>
             </div>
