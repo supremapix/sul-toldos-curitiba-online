@@ -28,13 +28,13 @@ const FAQ_DATA: FaqItem[] = [
   
   // BLOCO 2: PRECOS
   { bloco: "precos", q: "Quanto custa um toldo comercial por metro quadrado?", a: "Nossos toldos fixos comerciais em lona vinílica partem de R$ 220/m². Toldos retráteis manuais a partir de R$ 250/m² e coberturas em policarbonato a partir de R$ 240/m². O preço final varia de acordo com as dimensões, material e fixação necessária." },
-  { bloco: "precos", q: "A visita técnica e as medidas são gratuitas?", a: "Sim, 100% gratuitas em toda Curitiba e região metropolitana. Nossos técnicos vão até o seu comércio de segunda a sábado para planejar as dimensões e estrutura exata." },
+  { bloco: "precos", q: "A visita técnica e as medidas são gratuitas?", a: "Confirme com a empresa se a visita é necessária, se atende ao seu endereço e se a avaliação ou o deslocamento têm custo. Fotos e medidas aproximadas ajudam na primeira conversa." },
   { bloco: "precos", q: "Quais as formas de pagamento disponíveis para PJ?", a: "Oferecemos faturamento em boleto bancário para empresas, parcelamento facilitado em até 12x no cartão de crédito corporativo, e desconto de 10% para pagamentos à vista via PIX." },
   { bloco: "precos", q: "A lona personalizada com logotipo já está incluída no preço?", a: "Sim, para projetos de fachada comercial sob medida, a impressão digital de alta definição ou o recorte digital em alta aderência da logomarca da sua marca é incluída na cotação conforme solicitado." },
 
   // BLOCO 3: INSTALACAO
-  { bloco: "instalacao", q: "Vocês instalam fora do horário comercial?", a: "Sim! Entendemos que comércios e restaurantes não podem paralisar o atendimento. Agendamos equipes de montagem para o período noturno, início da manhã ou finais de semana, sem custos adicionais." },
-  { bloco: "instalacao", q: "Quanto tempo demora o processo de instalação?", a: "Toldos de fachada convencionais levam de 5 a 10 dias úteis para fabricação completa, e coberturas de policarbonato de 10 a 15 dias úteis. A montagem em si no local geralmente é concluída em apenas um dia." },
+  { bloco: "instalacao", q: "Vocês instalam fora do horário comercial?", a: "Depende da disponibilidade da empresa e das regras do local. Antes de fechar, confirme a janela de montagem, quem libera o acesso e se há custo adicional." },
+  { bloco: "instalacao", q: "Quanto tempo demora o processo de instalação?", a: "Peça prazos separados para medição, fabricação e montagem. Informe se a instalação precisa acontecer antes de uma inauguração ou fora do expediente e solicite a previsão por escrito." },
   { bloco: "instalacao", q: "Os toldos comerciais requerem alvará da prefeitura?", a: "Toldos fixos que avançam sobre calçadas públicas podem requerer autorização de fachada em algumas regiões de Curitiba. Nós orientamos nossos clientes corporativos sobre a melhor altura de instalação." },
 
   // BLOCO 4: MANUTENCAO
@@ -43,8 +43,8 @@ const FAQ_DATA: FaqItem[] = [
   { bloco: "manutencao", q: "Qual a durabilidade de uma cobertura comercial?", a: "Estruturas metálicas de aço galvanizado ou alumínio duram mais de 20 anos. Nossas lonas vinílicas Sansuy duram de 5 a 8 anos e as lonas acrílicas importadas duram de 8 a 12 anos sob sol e chuva constantes." },
 
   // BLOCO 5: REGIOES
-  { bloco: "regioes", q: "Quais cidades da região metropolitana de Curitiba vocês atendem?", a: "Atendemos Colombo, Pinhais, São José dos Pinhais, Araucária, Fazenda Rio Grande, Campo Largo, Almirante Tamandaré e todos os demais municípios da RMC com visita técnica e orçamentos inteiramente gratuitos." },
-  { bloco: "regioes", q: "Atendem todos os bairros de Curitiba?", a: "Sim! Atendemos todos os bairros de Curitiba — do Centro e Batel ao Água Verde, Portão, Cajuru, Boqueirão, CIC, Rebouças e demais localidades com o mesmo prazo e preço padrão." }
+  { bloco: "regioes", q: "Quais cidades da região metropolitana de Curitiba vocês atendem?", a: "Consulte o anunciante pelo nome do município e pelo CEP. Confirme a disponibilidade e eventuais custos de deslocamento antes de marcar a visita." },
+  { bloco: "regioes", q: "Atendem todos os bairros de Curitiba?", a: "Informe o bairro, o CEP e o tipo de instalação. Atendimento, preço e prazo precisam ser confirmados pela empresa que fizer o orçamento." }
 ];
 
 const FaqPage = () => {
@@ -86,7 +86,7 @@ const FaqPage = () => {
         <meta name="keywords" content="toldos comerciais curitiba, toldo para loja curitiba, toldo para restaurante curitiba, conserto de toldos curitiba, coberturas curitiba" />
         <link rel="canonical" href="https://www.sultoldos.app.br/faq" />
         <meta property="og:title" content="Dúvidas Frequentes | Toldos Comerciais Curitiba" />
-        <meta property="og:description" content="Tudo sobre toldos comerciais, coberturas, lona com logotipo e troca de lona para empresas. Orçamento grátis!" />
+        <meta property="og:description" content="Tudo sobre toldos comerciais, coberturas, lona com logotipo e troca de lona para empresas. Confira como consultar um orçamento." />
         <meta property="og:url" content="https://www.sultoldos.app.br/faq" />
         <meta property="og:type" content="website" />
         <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>

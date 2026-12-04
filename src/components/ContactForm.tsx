@@ -68,7 +68,7 @@ _Enviado pelo site Toldos Comerciais Curitiba_`;
 
     toast({
       title: "Redirecionando para WhatsApp",
-      description: "Sua mensagem será enviada via WhatsApp.",
+      description: "Revise a mensagem no WhatsApp e envie quando quiser.",
     });
 
     // Reset form
@@ -86,7 +86,7 @@ _Enviado pelo site Toldos Comerciais Curitiba_`;
       <div className="max-w-[1200px] mx-auto px-6">
         <div className="text-center mb-16">
           <span className="text-[#C8361D] font-sans font-bold text-xs tracking-[0.2em] uppercase block mb-3">
-            CONTATO 01 · SUL TOLDOS
+            CONTATO 01 · ORÇAMENTO
           </span>
           <h2 
             className="font-extrabold uppercase leading-tight tracking-tight mb-4 text-[#1C1F22]"
@@ -95,10 +95,10 @@ _Enviado pelo site Toldos Comerciais Curitiba_`;
               fontSize: "clamp(1.75rem, 7vw, 3rem)"
             }}
           >
-            Solicite Sua Visita Técnica Gratuita
+            Consulte orçamento e visita técnica
           </h2>
           <p className="text-sm text-gray-600 max-w-3xl mx-auto leading-relaxed">
-            Este formulário prepara uma mensagem para a Sul Toldos, contato (41) 99800-0366. Para falar com a Tornimec, use os botões identificados na seção dela. A mensagem só é enviada quando você confirmar no WhatsApp.
+            Este formulário abre o WhatsApp do contato anunciado: (41) 99800-0366. Você revisa a mensagem antes de enviar. Para falar com a Tornimec, use os botões identificados na seção dela.
           </p>
         </div>
 
@@ -206,7 +206,7 @@ _Enviado pelo site Toldos Comerciais Curitiba_`;
                   <div className="flex items-start">
                     <Phone className="w-5 h-5 text-[#C8361D] mr-4 mt-1 flex-shrink-0" />
                     <div>
-                      <h4 className="font-bold text-sm uppercase text-[#1C1F22]">Central de Atendimento</h4>
+                      <h4 className="font-bold text-sm uppercase text-[#1C1F22]">Contato anunciado</h4>
                       <p className="text-xs text-gray-600">(41) 99800-0366</p>
                     </div>
                   </div>
@@ -250,13 +250,13 @@ _Enviado pelo site Toldos Comerciais Curitiba_`;
                   className="text-lg font-extrabold uppercase text-[#F2B705] mb-2"
                   style={{ fontFamily: "'Barlow Condensed', sans-serif" }}
                 >
-                  Atendimento Urgente
+                  Tem uma data em mente?
                 </h3>
                 <p className="text-xs text-gray-400 mb-4 font-semibold uppercase tracking-wider">
-                  Retorno comercial em até 1 hora no horário de expediente
+                  Informe a data desejada e confirme a disponibilidade, o prazo e as condições diretamente com o contato.
                 </p>
                 <Button 
-                  onClick={() => openWhatsapp("Olá, preciso de atendimento urgente para toldos comerciais!")}
+                  onClick={() => openWhatsapp("Olá! Gostaria de confirmar a disponibilidade e o prazo para um toldo comercial.")}
                   className="bg-[#C8361D] hover:bg-[#C8361D]/90 text-white font-extrabold text-xs uppercase tracking-wider px-6 py-3.5 rounded-[2px] cursor-pointer"
                 >
                   WhatsApp Direto
