@@ -3,10 +3,10 @@ import { Link } from "react-router-dom";
 import { openWhatsapp } from "@/utils/whatsapp";
 
 const PREVIEW_FAQS = [
-  { q: "Quanto custa um toldo comercial em Curitiba?", a: "O preço varia conforme o tipo, tamanho e material. Oferecemos visita técnica e orçamento 100% gratuitos com preços a partir de R$ 220/m²." },
-  { q: "O orçamento e a visita técnica são gratuitos?", a: "Sim! Nossa equipe vai até a sua empresa em Curitiba e região para tirar as medidas e planejar a instalação sem nenhum custo." },
+  { q: "Quanto custa um toldo comercial em Curitiba?", a: "O preço varia conforme o tipo, tamanho e material. A referência do guia começa em R$ 220/m². Confirme o preço total e a necessidade de visita com o contato anunciado." },
+  { q: "O orçamento e a visita técnica são gratuitos?", a: "Antes de agendar, confirme se a avaliação inicial pode ser feita por fotos, se a visita presencial é necessária e se existe taxa de deslocamento." },
   { q: "Qual o melhor toldo para restaurantes e bares?", a: "Os toldos retráteis articulados e fechamentos verticais em lona transparente são ideais para expandir o espaço útil do salão." },
-  { q: "Vocês realizam a instalação fora do horário comercial?", a: "Sim! Programamos a montagem da estrutura para horários alternativos para evitar interrupções no funcionamento da sua empresa." },
+  { q: "Vocês realizam a instalação fora do horário comercial?", a: "Consulte a disponibilidade de montagem fora do expediente e pergunte se o horário altera o custo ou o prazo." },
   { q: "A lona acompanha a logomarca impressa?", a: "Sim. Realizamos a comunicação visual completa com impressão digital UV de altíssima definição da sua marca diretamente sobre a lona." },
   { q: "Fazem a manutenção ou troca de lona em estruturas antigas?", a: "Sim, realizamos reformas completas, lubrificação de engrenagens, pintura de ferragens e troca de lona desgastada." },
 ];
