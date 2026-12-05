@@ -32,6 +32,24 @@ export default function ProjectGuide() {
         uma descrição do uso. Peça que a proposta separe material, estrutura, instalação e garantia.
         Em uma troca de lona, pergunte se o valor inclui a revisão do mecanismo e a retirada da lona antiga.
       </p>
+      <h3 id="orcamento-garagem">O que pedir num orçamento de cobertura de garagem?</h3>
+      <div className="sul-guide-grid">
+        <article>
+          <span>01</span>
+          <h3>Meça a vaga com o portão aberto</h3>
+          <p>Fotografe a entrada com o portão totalmente aberto e mostre o trajeto do carro. Informe se a tampa do porta-malas abre para cima e se há janela, passagem de pedestres ou outra interferência. Peça para o fornecedor indicar onde ficariam os apoios, sem adivinhar se a parede existente pode receber a estrutura.</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h3>Mostre onde a água vai parar</h3>
+          <p>Se a entrada acumula água, inclua na cotação uma foto do piso, dos ralos e da cobertura vizinha. Confirme para onde a água será conduzida e se calha, descida e acabamento estão incluídos. Não compare uma proposta que só cobre a vaga com outra que também resolve o escoamento.</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h3>Compare propostas com o mesmo escopo</h3>
+          <p>Peça por escrito a área coberta, o tipo de placa ou lona, a estrutura, o acabamento e o que fica de fora. Antes de aprovar, confirme se a visita, a remoção da cobertura antiga e o descarte têm custo separado.</p>
+        </article>
+      </div>
       <p className="sul-price-note">
         Referência inicial: <strong>a partir de R$ 220/m²</strong>. O valor final depende do material,
         medidas, estrutura e condições de instalação. <a className="underline underline-offset-4" href="#empresas">Veja os contatos das empresas</a> e solicite uma proposta para o seu projeto.
