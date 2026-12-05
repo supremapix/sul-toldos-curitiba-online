@@ -24,7 +24,7 @@ const FAQ_DATA: FaqItem[] = [
   { bloco: "tipos", q: "Qual a diferença entre toldo retrátil e fixo para comércios?", a: "O toldo retrátil articulado permite estender ou recolher o toldo conforme as condições climáticas, ideal para áreas de mesas de restaurantes e calçadas. O toldo fixo de fachada é instalado permanentemente, proporcionando proteção contínua de vitrines e entradas." },
   { bloco: "tipos", q: "O que é toldo em lona acrílica premium?", a: "A lona acrílica é um tecido de fibra acrílica pigmentada em massa, oferecendo altíssima resistência a desbotamento por sol e barreira térmica eficiente, ideal para restaurantes elegantes e boutiques de alto padrão." },
   { bloco: "tipos", q: "O que é toldo capota comercial?", a: "O toldo capota é um modelo clássico semicircular, muito comum em fachadas de farmácias e confeitarias. Pode ser fixo ou retrátil manual por cordas, garantindo visual marcante de placa de rua." },
-  { bloco: "tipos", q: "Qual a diferença entre policarbonato alveolar e compacto?", a: "O compacto é totalmente sólido e transparente como o vidro, ideal para entradas nobres e áreas comuns de condomínios. O alveolar possui cavidades internas de ar, sendo mais leve e econômico, indicado para garagens comerciais e coberturas de galpões." },
+  { bloco: "tipos", q: "Qual a diferença entre policarbonato alveolar e compacto?", a: "O policarbonato compacto é maciço; o alveolar tem canais internos. A escolha não depende só da aparência. Se você quer luz numa garagem ou passagem, compare cor, transparência, espessura e fabricante das chapas que aparecem em cada proposta. Peça que o orçamento diga se inclui estrutura, fixação, arremates e escoamento da água. A empresa que fará a instalação deve avaliar o apoio existente e indicar o material apropriado ao local." },
   
   // BLOCO 2: PRECOS
   { bloco: "precos", q: "Quanto custa um toldo comercial por metro quadrado?", a: "Nossos toldos fixos comerciais em lona vinílica partem de R$ 220/m². Toldos retráteis manuais a partir de R$ 250/m² e coberturas em policarbonato a partir de R$ 240/m². O preço final varia de acordo com as dimensões, material e fixação necessária." },
@@ -82,7 +82,7 @@ const FaqPage = () => {
     <>
       <Helmet>
         <title>Perguntas Frequentes sobre Toldos Comerciais em Curitiba</title>
-        <meta name="description" content="Dúvidas frequentes sobre toldos comerciais, coberturas de policarbonato, lona com logotipo, prazos, formas de pagamento PJ e preços a partir de R$ 220/m² em Curitiba." />
+        <meta name="description" content="Compare toldos comerciais e coberturas em Curitiba: saiba o que pedir no orçamento e como verificar materiais, instalação e atendimento com cada empresa." />
         <meta name="keywords" content="toldos comerciais curitiba, toldo para loja curitiba, toldo para restaurante curitiba, conserto de toldos curitiba, coberturas curitiba" />
         <link rel="canonical" href="https://www.sultoldos.app.br/faq" />
         <meta property="og:title" content="Dúvidas Frequentes | Toldos Comerciais Curitiba" />
