@@ -8,6 +8,7 @@ const links = [
   ["/#calculator", "Calcular medida"],
   ["/mapa-do-site", "Onde atendemos"],
   ["/faq", "Dúvidas"],
+  ["/blog", "Blog"],
 ] as const;
 
 export default function Header() {

@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="t2 d2">
+  <title id="t2">Quanto custa um toldo em Curitiba</title>
+  <desc id="d2">Medição de toldo com trena em fachada de comércio em Curitiba. Preço a partir de R$ 220/m². Toldos em Curitiba — (41) 99800-0366 — Rua Mandirituba, 1875, Curitiba/PR.</desc>
+  <defs>
+    <linearGradient id="sky2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F7E9C8"/>
+      <stop offset="1" stop-color="#F4EFE6"/>
+    </linearGradient>
+    <linearGradient id="wall2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FBF8F1"/>
+      <stop offset="1" stop-color="#EFE7D6"/>
+    </linearGradient>
+    <pattern id="brick2" width="120" height="46" patternUnits="userSpaceOnUse">
+      <rect width="120" height="46" fill="none"/>
+      <path d="M0 45.5H120M0 .5H120M60 0V23M0 23H60M60 23H120M0 23V46" stroke="#E3D9C2" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Céu -->
+  <rect width="1200" height="740" fill="url(#sky2)"/>
+  <!-- Sol -->
+  <g>
+    <circle cx="120" cy="100" r="54" fill="#F2B705"/>
+    <g stroke="#F2B705" stroke-width="7" stroke-linecap="round">
+      <path d="M120 16v20M120 164v20M36 100h20M184 100h20M62 42l14 14M164 144l14 14M178 42l-14 14M76 144l-14 14"/>
+    </g>
+  </g>
+  <!-- Nuvens -->
+  <g fill="#FFFFFF" opacity="0.85">
+    <ellipse cx="520" cy="90" rx="90" ry="24"/>
+    <ellipse cx="590" cy="76" rx="65" ry="20"/>
+    <ellipse cx="980" cy="180" rx="80" ry="22"/>
+  </g>
+
+  <!-- Prédio -->
+  <rect x="90" y="180" width="1020" height="470" fill="url(#wall2)"/>
+  <rect x="90" y="180" width="1020" height="470" fill="url(#brick2)"/>
+  <rect x="90" y="180" width="1020" height="14" fill="#C8361D"/>
+  <!-- Letreiro -->
+  <rect x="390" y="215" width="420" height="64" rx="4" fill="#1C1F22"/>
+  <text x="600" y="257" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="bold" letter-spacing="4" fill="#F4EFE6">LOJA &amp; CAFÉ</text>
+
+  <!-- Vitrine -->
+  <rect x="220" y="330" width="760" height="200" fill="#DCE9E4"/>
+  <rect x="220" y="330" width="760" height="200" fill="none" stroke="#1C1F22" stroke-width="6"/>
+  <path d="M473 330v200M726 330v200M220 430h760" stroke="#1C1F22" stroke-width="4"/>
+  <g opacity="0.55">
+    <circle cx="330" cy="400" r="26" fill="#8FBF9F"/>
+    <rect x="305" y="420" width="50" height="34" rx="4" fill="#B4552D"/>
+    <circle cx="870" cy="390" r="22" fill="#8FBF9F"/>
+    <rect x="850" y="408" width="44" height="30" rx="4" fill="#B4552D"/>
+  </g>
+  <!-- Toldo -->
+  <g>
+    <path d="M200 330 L1000 330 L960 258 L240 258 Z" fill="#C8361D"/>
+    <path d="M200 330 L1000 330 L960 258 L240 258 Z" fill="none" stroke="#1C1F22" stroke-width="3"/>
+    <g fill="#F4EFE6">
+      <path d="M292 258 L316 258 L292 330 L268 330 Z"/>
+      <path d="M408 258 L432 258 L408 330 L384 330 Z"/>
+      <path d="M524 258 L548 258 L524 330 L500 330 Z"/>
+      <path d="M640 258 L664 258 L640 330 L616 330 Z"/>
+      <path d="M756 258 L780 258 L756 330 L732 330 Z"/>
+      <path d="M872 258 L896 258 L872 330 L848 330 Z"/>
+    </g>
+    <path d="M200 330 L1000 330" stroke="#1C1F22" stroke-width="4"/>
+  </g>
+
+  <!-- Trena de medição -->
+  <g transform="rotate(-4 600 600)">
+    <rect x="180" y="586" width="840" height="46" rx="6" fill="#F2B705" stroke="#1C1F22" stroke-width="3"/>
+    <g stroke="#1C1F22" stroke-width="3">
+      <path d="M240 586v18M300 586v18M360 586v18M420 586v18M480 586v18M540 586v18M600 586v18M660 586v18M720 586v18M780 586v18M840 586v18M900 586v18M960 586v18"/>
+      <path d="M210 586v12M270 586v12M330 586v12M390 586v12M450 586v12M510 586v12M570 586v12M630 586v12M690 586v12M750 586v12M810 586v12M870 586v12M930 586v12M990 586v12"/>
+    </g>
+    <text x="600" y="620" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#1C1F22">m²</text>
+  </g>
+  <!-- Etiqueta de preço -->
+  <g transform="rotate(6 930 470)">
+    <rect x="810" y="420" width="260" height="104" rx="10" fill="#FFFFFF" stroke="#1C1F22" stroke-width="3"/>
+    <circle cx="832" cy="472" r="10" fill="none" stroke="#1C1F22" stroke-width="3"/>
+    <text x="952" y="466" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#1C1F22">a partir de</text>
+    <text x="952" y="504" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="bold" fill="#C8361D">R$ 220/m²</text>
+  </g>
+
+  <!-- Calçada -->
+  <rect x="0" y="650" width="1200" height="90" fill="#D8CDB8"/>
+  <path d="M0 650H1200M0 695H1200" stroke="#C9BCA0" stroke-width="2"/>
+  <path d="M300 650v90M600 650v90M900 650v90" stroke="#C9BCA0" stroke-width="2"/>
+
+  <!-- Rodapé -->
+  <rect x="0" y="740" width="1200" height="160" fill="#1C1F22"/>
+  <rect x="0" y="740" width="1200" height="6" fill="#C8361D"/>
+  <!-- Marca -->
+  <g transform="translate(48 786) scale(1.35)" stroke="#F4EFE6" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M7 8h22l4 12H3L7 8Z"/>
+    <path d="M3 20v3a5 5 0 0 0 10 0 5 5 0 0 0 10 0 5 5 0 0 0 10 0v-3M13 8l-1 12M23 8l1 12M7 28v6h22v-6"/>
+  </g>
+  <text x="110" y="812" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="bold" letter-spacing="1" fill="#F4EFE6">TOLDOS EM CURITIBA</text>
+  <text x="110" y="842" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="3" fill="#F2B705">GUIA DE SOLUÇÕES &amp; EMPRESAS</text>
+  <!-- Contato -->
+  <text x="1152" y="812" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="bold" fill="#F2B705">(41) 99800-0366</text>
+  <text x="1152" y="844" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#F4EFE6">Rua Mandirituba, 1875 — Curitiba/PR</text>
+</svg>

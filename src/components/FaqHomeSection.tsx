@@ -2,7 +2,7 @@ import { MessageCircle, HelpCircle, ArrowRight } from "lucide-react";
 import { Link } from "react-router-dom";
 import { openWhatsapp } from "@/utils/whatsapp";
 
-const PREVIEW_FAQS = [
+export const PREVIEW_FAQS = [
   { q: "Quanto custa um toldo comercial em Curitiba?", a: "O preço varia conforme o tipo, tamanho e material. A referência do guia começa em R$ 220/m². Confirme o preço total e a necessidade de visita com o contato anunciado." },
   { q: "O orçamento e a visita técnica são gratuitos?", a: "Antes de agendar, confirme se a avaliação inicial pode ser feita por fotos, se a visita presencial é necessária e se existe taxa de deslocamento." },
   { q: "Qual o melhor toldo para restaurantes e bares?", a: "Os toldos retráteis articulados e fechamentos verticais em lona transparente são ideais para expandir o espaço útil do salão." },

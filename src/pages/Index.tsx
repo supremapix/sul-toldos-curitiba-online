@@ -13,6 +13,7 @@ import InfiniteGallery from "@/components/InfiniteGallery";
 import ContactForm from "@/components/ContactForm";
 import FAQ from "@/components/FAQ";
 import FaqHomeSection from "@/components/FaqHomeSection";
+import { PREVIEW_FAQS } from "@/components/FaqHomeSection";
 import AwningCalculator from "@/components/AwningCalculator";
 
 
@@ -38,6 +39,7 @@ const Index = () => {
   }, []);
 
   const structuredData = {"@context":"https://schema.org","@type":"Service","name":"Toldos e coberturas em Curitiba","areaServed":"Curitiba e região metropolitana"};
+  const faqPageData = {"@type":"FAQPage","mainEntity":PREVIEW_FAQS.map((f)=>({"@type":"Question","name":f.q,"acceptedAnswer":{"@type":"Answer","text":f.a}}))};
 
   return (
     <>
@@ -46,7 +48,7 @@ const Index = () => {
         description="Guia de toldos e coberturas em Curitiba: conheça soluções, materiais e contatos de empresas independentes. Escolha com quem conversar sobre seu projeto."
         keywords="toldos comerciais curitiba, toldo para loja curitiba, toldo para restaurante curitiba, policarbonato curitiba, coberturas curitiba, toldos retráteis curitiba, toldo preço m2, toldos comerciais, cobertura estacionamento, cortina rolo comercial, toldo lona comercial, orçamento grátis toldos"
         canonical="https://www.sultoldos.app.br/"
-        structuredData={structuredData}
+        structuredData={[structuredData, faqPageData]}
         isHomePage={true}
         location="Curitiba"
         service="toldos comerciais e coberturas"

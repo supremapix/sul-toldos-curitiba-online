@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
 import SiteLayout from "@/components/SiteLayout";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { blogPosts } from "@/data/blogPosts";
 
 const SitemapPage = () => {
   const cities = [
@@ -124,6 +125,45 @@ const SitemapPage = () => {
                         className="text-xs text-gray-600 hover:text-[#C8361D] transition-colors p-2 rounded-[2px] hover:bg-gray-50 block font-medium"
                       >
                         • {bairro}
+                      </Link>
+                    ))}
+                  </div>
+                </CardContent>
+              </Card>
+            </div>
+          </div>
+        </section>
+
+        <section className="pb-20">
+          <div className="max-w-[1200px] mx-auto px-6">
+            <div className="max-w-6xl mx-auto">
+              <Card className="h-fit bg-white border border-border rounded-[2px] shadow-none">
+                <CardHeader className="p-6 pb-4">
+                  <CardTitle
+                    className="text-2xl font-extrabold uppercase text-[#C8361D]"
+                    style={{ fontFamily: "'Barlow Condensed', sans-serif" }}
+                  >
+                    Blog — Guias de toldos e coberturas
+                  </CardTitle>
+                  <CardDescription className="text-xs text-gray-500 uppercase tracking-wider font-semibold">
+                    Artigos completos sobre modelos, preços e orçamento
+                  </CardDescription>
+                </CardHeader>
+                <CardContent className="px-6 pb-6">
+                  <div className="border-t border-gray-100 pt-4 space-y-2">
+                    <Link
+                      to="/blog"
+                      className="text-sm text-gray-700 hover:text-[#C8361D] transition-colors block font-bold"
+                    >
+                      • Blog — todos os artigos
+                    </Link>
+                    {blogPosts.map((post) => (
+                      <Link
+                        key={post.slug}
+                        to={`/blog/${post.slug}`}
+                        className="text-sm text-gray-600 hover:text-[#C8361D] transition-colors block font-medium"
+                      >
+                        • {post.title}
                       </Link>
                     ))}
                   </div>

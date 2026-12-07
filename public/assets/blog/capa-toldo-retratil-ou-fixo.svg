@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="t1 d1">
+  <title id="t1">Toldo retrátil ou fixo em Curitiba</title>
+  <desc id="d1">Fachada de comércio com toldo fixo e toldo retrátil articulado. Toldos em Curitiba — (41) 99800-0366 — Rua Mandirituba, 1875, Curitiba/PR.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F7E9C8"/>
+      <stop offset="1" stop-color="#F4EFE6"/>
+    </linearGradient>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FBF8F1"/>
+      <stop offset="1" stop-color="#EFE7D6"/>
+    </linearGradient>
+    <pattern id="brick" width="120" height="46" patternUnits="userSpaceOnUse">
+      <rect width="120" height="46" fill="none"/>
+      <path d="M0 45.5H120M0 .5H120M60 0V23M0 23H60M60 23H120M0 23V46" stroke="#E3D9C2" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Céu -->
+  <rect width="1200" height="740" fill="url(#sky)"/>
+  <!-- Sol -->
+  <g>
+    <circle cx="1050" cy="110" r="62" fill="#F2B705"/>
+    <g stroke="#F2B705" stroke-width="7" stroke-linecap="round">
+      <path d="M1050 18v22M1050 180v22M958 110h22M1120 110h22M985 45l16 16M1099 159l16 16M1115 45l-16 16M951 159l-16 16"/>
+    </g>
+  </g>
+  <!-- Nuvens -->
+  <g fill="#FFFFFF" opacity="0.85">
+    <ellipse cx="230" cy="110" rx="90" ry="26"/>
+    <ellipse cx="300" cy="96" rx="70" ry="22"/>
+    <ellipse cx="700" cy="70" rx="80" ry="22"/>
+    <ellipse cx="760" cy="58" rx="55" ry="18"/>
+  </g>
+
+  <!-- Prédio -->
+  <rect x="90" y="180" width="1020" height="470" fill="url(#wall)"/>
+  <rect x="90" y="180" width="1020" height="470" fill="url(#brick)"/>
+  <rect x="90" y="180" width="1020" height="14" fill="#C8361D"/>
+  <!-- Letreiro -->
+  <rect x="390" y="215" width="420" height="64" rx="4" fill="#1C1F22"/>
+  <text x="600" y="257" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="bold" letter-spacing="4" fill="#F4EFE6">LOJA &amp; CAFÉ</text>
+
+  <!-- Vitrine esquerda (toldo fixo) -->
+  <rect x="150" y="330" width="380" height="200" fill="#DCE9E4"/>
+  <rect x="150" y="330" width="380" height="200" fill="none" stroke="#1C1F22" stroke-width="6"/>
+  <path d="M340 330v200M150 430h380" stroke="#1C1F22" stroke-width="4"/>
+  <g opacity="0.55">
+    <circle cx="230" cy="400" r="26" fill="#8FBF9F"/>
+    <rect x="205" y="420" width="50" height="34" rx="4" fill="#B4552D"/>
+    <circle cx="450" cy="390" r="22" fill="#8FBF9F"/>
+    <rect x="430" y="408" width="44" height="30" rx="4" fill="#B4552D"/>
+  </g>
+  <!-- Toldo fixo (plano, listrado) -->
+  <g>
+    <path d="M130 330 L550 330 L520 268 L160 268 Z" fill="#C8361D"/>
+    <path d="M130 330 L550 330 L520 268 L160 268 Z" fill="none" stroke="#1C1F22" stroke-width="3"/>
+    <g fill="#F4EFE6">
+      <path d="M196 268 L214 268 L196 330 L178 330 Z"/>
+      <path d="M282 268 L300 268 L282 330 L264 330 Z"/>
+      <path d="M368 268 L386 268 L368 330 L350 330 Z"/>
+      <path d="M454 268 L472 268 L454 330 L436 330 Z"/>
+    </g>
+    <path d="M130 330 L550 330" stroke="#1C1F22" stroke-width="4"/>
+  </g>
+  <text x="340" y="580" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" letter-spacing="2" fill="#1C1F22">TOLDO FIXO</text>
+
+  <!-- Vitrine direita (toldo retrátil) -->
+  <rect x="670" y="330" width="380" height="200" fill="#DCE9E4"/>
+  <rect x="670" y="330" width="380" height="200" fill="none" stroke="#1C1F22" stroke-width="6"/>
+  <path d="M860 330v200M670 430h380" stroke="#1C1F22" stroke-width="4"/>
+  <g opacity="0.55">
+    <circle cx="750" cy="400" r="26" fill="#8FBF9F"/>
+    <rect x="725" y="420" width="50" height="34" rx="4" fill="#B4552D"/>
+    <circle cx="970" cy="390" r="22" fill="#8FBF9F"/>
+    <rect x="950" y="408" width="44" height="30" rx="4" fill="#B4552D"/>
+  </g>
+  <!-- Toldo retrátil (articulado, estendido) -->
+  <g>
+    <path d="M650 300 L1070 300 L1030 372 L690 372 Z" fill="#C8361D"/>
+    <path d="M650 300 L1070 300 L1030 372 L690 372 Z" fill="none" stroke="#1C1F22" stroke-width="3"/>
+    <g fill="#F4EFE6">
+      <path d="M722 300 L744 300 L716 372 L694 372 Z"/>
+      <path d="M812 300 L834 300 L806 372 L784 372 Z"/>
+      <path d="M902 300 L924 300 L896 372 L874 372 Z"/>
+      <path d="M992 300 L1014 300 L986 372 L964 372 Z"/>
+    </g>
+    <path d="M690 372 L1030 372" stroke="#1C1F22" stroke-width="4"/>
+    <path d="M700 372 L660 420 M1020 372 L1060 420" stroke="#1C1F22" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <!-- Mesas do café -->
+  <g>
+    <ellipse cx="760" cy="600" rx="42" ry="10" fill="#1C1F22"/>
+    <rect x="756" y="600" width="8" height="46" fill="#1C1F22"/>
+    <rect x="726" y="646" width="68" height="8" fill="#1C1F22"/>
+    <ellipse cx="980" cy="600" rx="42" ry="10" fill="#1C1F22"/>
+    <rect x="976" y="600" width="8" height="46" fill="#1C1F22"/>
+    <rect x="946" y="646" width="68" height="8" fill="#1C1F22"/>
+  </g>
+  <text x="860" y="580" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" letter-spacing="2" fill="#1C1F22">TOLDO RETRÁTIL</text>
+
+  <!-- Selo -->
+  <g>
+    <rect x="440" y="96" width="320" height="52" rx="26" fill="#1C1F22"/>
+    <text x="600" y="130" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="bold" letter-spacing="3" fill="#F2B705">RETRÁTIL × FIXO</text>
+  </g>
+
+  <!-- Calçada -->
+  <rect x="0" y="650" width="1200" height="90" fill="#D8CDB8"/>
+  <path d="M0 650H1200M0 695H1200" stroke="#C9BCA0" stroke-width="2"/>
+  <path d="M300 650v90M600 650v90M900 650v90" stroke="#C9BCA0" stroke-width="2"/>
+
+  <!-- Rodapé -->
+  <rect x="0" y="740" width="1200" height="160" fill="#1C1F22"/>
+  <rect x="0" y="740" width="1200" height="6" fill="#C8361D"/>
+  <!-- Marca -->
+  <g transform="translate(48 786) scale(1.35)" stroke="#F4EFE6" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M7 8h22l4 12H3L7 8Z"/>
+    <path d="M3 20v3a5 5 0 0 0 10 0 5 5 0 0 0 10 0 5 5 0 0 0 10 0v-3M13 8l-1 12M23 8l1 12M7 28v6h22v-6"/>
+  </g>
+  <text x="110" y="812" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="bold" letter-spacing="1" fill="#F4EFE6">TOLDOS EM CURITIBA</text>
+  <text x="110" y="842" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="3" fill="#F2B705">GUIA DE SOLUÇÕES &amp; EMPRESAS</text>
+  <!-- Contato -->
+  <text x="1152" y="812" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="bold" fill="#F2B705">(41) 99800-0366</text>
+  <text x="1152" y="844" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#F4EFE6">Rua Mandirituba, 1875 — Curitiba/PR</text>
+</svg>
