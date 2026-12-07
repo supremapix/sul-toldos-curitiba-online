@@ -16,10 +16,11 @@ export default function ProjectGuide() {
           <h3>Varanda que pega sol à tarde</h3>
           <p>Um toldo retrátil de lona permite recolher a cobertura quando você quer mais luz. Antes de escolher o acionamento, peça ao fornecedor os limites de uso com vento e chuva. Não trate um toldo retrátil como substituto de uma cobertura permanente.</p>
         </article>
-        <article>
+        <article id="orcamento-toldo-comercial">
           <span>02</span>
           <h3>Fachada de loja ou restaurante</h3>
           <p>Para proteger a entrada sem cobrir a vitrine, compare um toldo fixo de lona com um retrátil. Confira a altura livre, o giro da porta e se a água pode escorrer sem cair na passagem. <a className="underline underline-offset-4" href="#services">Veja os modelos comerciais no guia.</a></p>
+          <p><strong>Para cotar um toldo comercial em Curitiba:</strong> fotografe a fachada de frente e de lado, com a porta aberta se possível. Indique se quer sombrear a vitrine, abrigar a fila ou cobrir a entrada: são áreas diferentes. Mostre onde ficam a placa, a iluminação e a passagem de pedestres, para o fornecedor explicar o que o toldo cobre aberto e o que fica livre quando recolhido.</p>
         </article>
         <article>
           <span>03</span>
