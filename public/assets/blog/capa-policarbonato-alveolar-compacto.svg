@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="t1 d1">
+  <title id="t1">Cobertura de policarbonato alveolar ou compacto em Curitiba</title>
+  <desc id="d1">Garagem e passagem cobertas com policarbonato transparente em Curitiba. Toldos em Curitiba — (41) 99800-0366 — Rua Mandirituba, 1875, Curitiba/PR.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F7E9C8"/>
+      <stop offset="1" stop-color="#F4EFE6"/>
+    </linearGradient>
+    <linearGradient id="poly" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#CFE6EE" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#9CC8DA" stop-opacity="0.75"/>
+    </linearGradient>
+    <linearGradient id="polyB" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#BFDCE8" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#7FB3C8" stop-opacity="0.8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Céu -->
+  <rect width="1200" height="740" fill="url(#sky)"/>
+  <!-- Sol -->
+  <g>
+    <circle cx="1050" cy="110" r="62" fill="#F2B705"/>
+    <g stroke="#F2B705" stroke-width="7" stroke-linecap="round">
+      <path d="M1050 18v22M1050 180v22M958 110h22M1120 110h22M985 45l16 16M1099 159l16 16M1115 45l-16 16M951 159l-16 16"/>
+    </g>
+  </g>
+  <!-- Nuvens -->
+  <g fill="#FFFFFF" opacity="0.85">
+    <ellipse cx="230" cy="110" rx="90" ry="26"/>
+    <ellipse cx="300" cy="96" rx="70" ry="22"/>
+    <ellipse cx="700" cy="70" rx="80" ry="20"/>
+  </g>
+
+  <!-- Prédio ao fundo -->
+  <rect x="80" y="180" width="1040" height="330" fill="#FBF8F1" stroke="#1C1F22" stroke-width="5"/>
+  <g fill="#DCE9E4" stroke="#1C1F22" stroke-width="4">
+    <rect x="130" y="230" width="150" height="110"/>
+    <rect x="330" y="230" width="150" height="110"/>
+    <rect x="720" y="230" width="150" height="110"/>
+    <rect x="920" y="230" width="150" height="110"/>
+  </g>
+  <g stroke="#1C1F22" stroke-width="3">
+    <path d="M205 230v110M130 285h150M405 230v110M330 285h150M795 230v110M720 285h150M995 230v110M920 285h150"/>
+  </g>
+
+  <!-- Selo -->
+  <g>
+    <rect x="400" y="96" width="400" height="52" rx="26" fill="#1C1F22"/>
+    <text x="600" y="130" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="bold" letter-spacing="3" fill="#F2B705">ALVEOLAR × COMPACTO</text>
+  </g>
+
+  <!-- Cobertura alveolar (esquerda): painéis com canais -->
+  <g>
+    <path d="M130 510 L570 400 L570 460 L130 570 Z" fill="url(#poly)" stroke="#1C1F22" stroke-width="5"/>
+    <g stroke="#1C1F22" stroke-width="3">
+      <path d="M190 495 L550 408M250 480 L550 430M310 465 L550 452M370 450 L570 415M430 437 L570 437"/>
+    </g>
+    <path d="M130 510 L130 570 M570 400 L570 460" stroke="#1C1F22" stroke-width="5"/>
+  </g>
+  <!-- Pilares esquerda -->
+  <g stroke="#1C1F22" stroke-width="8">
+    <path d="M150 570v80M550 460v190"/>
+  </g>
+  <text x="350" y="600" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" letter-spacing="2" fill="#1C1F22">ALVEOLAR</text>
+  <text x="350" y="628" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#5A5A5A">chapa com canais internos</text>
+
+  <!-- Cobertura compacta (direita): chapa maciça translúcida -->
+  <g>
+    <path d="M630 400 L1070 510 L1070 570 L630 460 Z" fill="url(#polyB)" stroke="#1C1F22" stroke-width="5"/>
+    <g stroke="#FFFFFF" stroke-width="3" opacity="0.7">
+      <path d="M700 415 L1000 510M760 412 L1030 500"/>
+    </g>
+    <path d="M630 400 L630 460 M1070 510 L1070 570" stroke="#1C1F22" stroke-width="5"/>
+  </g>
+  <!-- Pilares direita -->
+  <g stroke="#1C1F22" stroke-width="8">
+    <path d="M650 460v190M1050 570v80"/>
+  </g>
+  <text x="850" y="600" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" letter-spacing="2" fill="#1C1F22">COMPACTO</text>
+  <text x="850" y="628" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#5A5A5A">chapa maciça translúcida</text>
+
+  <!-- Carro sob a cobertura -->
+  <g>
+    <rect x="220" y="600" width="220" height="34" rx="14" fill="#C8361D"/>
+    <path d="M250 600 L280 566 Q290 560 310 560 L390 560 Q410 560 420 566 L440 600 Z" fill="#C8361D"/>
+    <rect x="300" y="568" width="60" height="28" fill="#DCE9E4" stroke="#1C1F22" stroke-width="3"/>
+    <rect x="370" y="568" width="40" height="28" fill="#DCE9E4" stroke="#1C1F22" stroke-width="3"/>
+    <circle cx="270" cy="636" r="18" fill="#1C1F22"/>
+    <circle cx="270" cy="636" r="8" fill="#F4EFE6"/>
+    <circle cx="400" cy="636" r="18" fill="#1C1F22"/>
+    <circle cx="400" cy="636" r="8" fill="#F4EFE6"/>
+  </g>
+  <!-- Vasos sob a cobertura direita -->
+  <g>
+    <rect x="760" y="600" width="60" height="46" rx="4" fill="#B4552D"/>
+    <circle cx="790" cy="590" r="26" fill="#8FBF9F"/>
+    <rect x="900" y="606" width="56" height="40" rx="4" fill="#B4552D"/>
+    <circle cx="928" cy="596" r="22" fill="#8FBF9F"/>
+  </g>
+
+  <!-- Piso -->
+  <rect x="0" y="650" width="1200" height="90" fill="#D8CDB8"/>
+  <path d="M0 650H1200M0 695H1200" stroke="#C9BCA0" stroke-width="2"/>
+  <path d="M300 650v90M600 650v90M900 650v90" stroke="#C9BCA0" stroke-width="2"/>
+
+  <!-- Rodapé -->
+  <rect x="0" y="740" width="1200" height="160" fill="#1C1F22"/>
+  <rect x="0" y="740" width="1200" height="6" fill="#C8361D"/>
+  <!-- Marca -->
+  <g transform="translate(48 786) scale(1.35)" stroke="#F4EFE6" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M7 8h22l4 12H3L7 8Z"/>
+    <path d="M3 20v3a5 5 0 0 0 10 0 5 5 0 0 0 10 0 5 5 0 0 0 10 0v-3M13 8l-1 12M23 8l1 12M7 28v6h22v-6"/>
+  </g>
+  <text x="110" y="812" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="bold" letter-spacing="1" fill="#F4EFE6">TOLDOS EM CURITIBA</text>
+  <text x="110" y="842" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="3" fill="#F2B705">GUIA DE SOLUÇÕES &amp; EMPRESAS</text>
+  <!-- Contato -->
+  <text x="1152" y="812" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="bold" fill="#F2B705">(41) 99800-0366</text>
+  <text x="1152" y="844" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#F4EFE6">Rua Mandirituba, 1875 — Curitiba/PR</text>
+</svg>

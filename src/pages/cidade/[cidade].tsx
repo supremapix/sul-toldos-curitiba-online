@@ -128,6 +128,8 @@ const CidadePage = () => {
 
   const cityStructuredData = {"@context":"https://schema.org","@type":"Service",name:`Toldos em ${cityName}`,areaServed:{"@type":"Place",name:cityName},provider:{"@type":"Organization",name:"Sul Toldos",telephone:"+5541998000366"}};
 
+  const cityFaqPage = {"@context":"https://schema.org","@type":"FAQPage",mainEntity:getCityFAQs().map((f) => ({"@type":"Question",name:f.question,acceptedAnswer:{"@type":"Answer",text:f.answer}}))};
+
   return (
     <>
       <EnhancedSEO
@@ -135,7 +137,7 @@ const CidadePage = () => {
         description={`Especialista em toldos comerciais, coberturas e lona com logomarca em ${cityName} a partir de R$ 220/m². Visita técnica gratuita sem compromisso! ☎️ (41) 99800-0366.`}
         keywords={`toldos comerciais ${cityName.toLowerCase()}, toldo para loja ${cityName.toLowerCase()}, toldo para restaurante ${cityName.toLowerCase()}, policarbonato ${cityName.toLowerCase()}, cobertura ${cityName.toLowerCase()}, toldo retrátil ${cityName.toLowerCase()}, lona com logotipo, cobertura estacionamento`}
         canonical={`https://www.sultoldos.app.br/cidade/${citySlug}`}
-        structuredData={cityStructuredData}
+        structuredData={[cityStructuredData, cityFaqPage]}
         location={cityName}
         service={`toldos comerciais e coberturas corporativas em ${cityName}`}
       />

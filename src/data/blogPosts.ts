@@ -217,6 +217,191 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "policarbonato-alveolar-ou-compacto-qual-escolher-curitiba",
+    title: "Policarbonato alveolar ou compacto em Curitiba: qual escolher",
+    description:
+      "Alveolar ou compacto? Compare transparência, resistência e preço da cobertura de policarbonato em Curitiba a partir de R$ 240/m² e escolha certo.",
+    date: "2026-12-07",
+    dateLabel: "7 de dezembro de 2026",
+    cover: "/assets/blog/capa-policarbonato-alveolar-compacto.svg",
+    coverAlt:
+      "Cobertura de policarbonato sobre garagem em Curitiba — Toldos em Curitiba, (41) 99800-0366",
+    intro: [
+      "A cobertura de policarbonato protege da chuva sem fechar a luz natural — por isso é a escolha mais comum para garagens, passagens e entradas de comércios em Curitiba. Mas na hora de fechar o projeto aparece a dúvida: chapa alveolar ou chapa compacta?",
+      "A diferença está na seção da chapa: o policarbonato compacto é maciço, e o alveolar possui canais internos. Neste guia, comparamos os dois com os critérios publicados neste guia — vão, uso, estrutura, transparência e preço de referência — para você decidir com os dados na mão antes de pedir o orçamento.",
+    ],
+    sections: [
+      {
+        heading: "O que muda entre alveolar e compacto",
+        paragraphs: [
+          "O policarbonato compacto tem seção maciça, como uma chapa sólida. O policarbonato alveolar possui canais internos ao longo da chapa. Essa diferença de seção muda a aparência, a passagem de luz e o comportamento da cobertura — por isso a escolha não depende só do aspecto da chapa.",
+          "Antes de decidir, compare a aparência, a passagem de luz e as especificações do fabricante de cada modelo. A escolha depende do vão a cobrir, do uso do espaço e da estrutura disponível — e não só do preço por metro quadrado.",
+        ],
+      },
+      {
+        heading: "Compare antes de decidir: vão, uso e estrutura",
+        paragraphs: [
+          "O primeiro passo é medir o vão e entender o uso: uma garagem precisa de proteção contínua contra chuva e granizo; uma passagem precisa de luz natural o dia todo; a entrada de uma clínica ou escritório precisa de aparência limpa e acabamento cuidadoso.",
+          "Com o vão e o uso definidos, compare cor, transparência, espessura e fabricante das chapas em cada proposta. Peça que o orçamento diga se inclui estrutura, fixação, arremates e escoamento da água — sem esses itens, duas propostas não são comparáveis.",
+        ],
+        list: [
+          "Vão: a distância a cobrir define a chapa e a estrutura necessárias",
+          "Uso: garagem, passagem, entrada ou área de convivência",
+          "Estrutura: aço galvanizado ou alumínio, dimensionada para o local",
+          "Ficha técnica: cor, transparência, espessura e fabricante da chapa",
+        ],
+      },
+      {
+        heading: "Dilatação: um detalhe que não pode faltar no projeto",
+        paragraphs: [
+          "As chapas de policarbonato se expandem e contraem com a temperatura. Por isso a instalação precisa seguir a ficha do fabricante para fixação, folgas e acessórios — sem a folga correta, a chapa pode empenar ou forçar a estrutura com o tempo.",
+          "Na visita técnica, confirme como o projeto prevê a dilatação: quais acessórios serão usados, como fica o escoamento da água e qual é a garantia contra amarelamento e intempéries. São perguntas simples que evitam dor de cabeça depois da obra pronta.",
+        ],
+      },
+      {
+        heading: "Preço de referência e garantia",
+        paragraphs: [
+          "As coberturas em policarbonato partem de R$ 240/m², conforme a referência publicada neste guia. O preço final varia conforme o vão, a espessura e o tipo da chapa, a estrutura e a fixação necessária — confirme o valor total no orçamento.",
+          "As coberturas em policarbonato contam com garantia contra amarelamento e intempéries por até 10 anos, e as estruturas metálicas contam com garantia por escrito em contrato de até 5 anos. Confirme as condições de garantia no momento do orçamento.",
+        ],
+        list: [
+          "Cobertura em policarbonato: a partir de R$ 240/m²",
+          "Garantia contra amarelamento e intempéries: até 10 anos",
+          "Estruturas metálicas: garantia por escrito em contrato de até 5 anos",
+        ],
+      },
+      {
+        heading: "Onde a cobertura de policarbonato é mais usada",
+        paragraphs: [
+          "Em Curitiba, as coberturas de policarbonato são mais usadas em garagens, passagens, entradas de clínicas e escritórios e áreas de convivência que precisam ficar claras. A proteção contra a chuva vem sem fechar a luz natural — o que mantém o ambiente agradável durante o dia.",
+          "Para comércios, a cobertura também valoriza a fachada: a entrada coberta protege clientes da chuva e mantém a vitrine visível. Combine com a visita técnica gratuita para confirmar as medidas exatas e a fixação ideal na fachada da sua empresa.",
+        ],
+      },
+      {
+        heading: "Como pedir o orçamento sem erro",
+        paragraphs: [
+          "O orçamento começa com fotos do local e medidas aproximadas — não é preciso esperar a visita para ter uma primeira faixa de preço. A visita técnica é gratuita e serve para confirmar as medidas exatas e fechar o que está incluído.",
+          "Peça que o orçamento diga, por escrito, o que está incluído: estrutura, fixação, arremates, escoamento da água e os prazos separados de medição, fabricação e montagem. E confirme como o projeto prevê a dilatação das chapas, seguindo a ficha do fabricante.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Qual a diferença entre policarbonato alveolar e compacto?",
+        a: "O policarbonato compacto tem seção maciça, como uma chapa sólida. O policarbonato alveolar possui canais internos ao longo da chapa. Essa diferença muda a aparência, a passagem de luz e o comportamento da cobertura.",
+      },
+      {
+        q: "Qual dos dois deixa passar mais luz?",
+        a: "Depende do modelo, da cor e da espessura da chapa. Compare a ficha técnica do fabricante e peça para ver uma amostra antes de decidir — a transparência varia entre os modelos e as cores disponíveis.",
+      },
+      {
+        q: "A cobertura de policarbonato amarela com o tempo?",
+        a: "As coberturas em policarbonato contam com garantia contra amarelamento e intempéries por até 10 anos, conforme as condições publicadas neste guia. Confirme as condições de garantia no momento do orçamento.",
+      },
+      {
+        q: "É preciso prever dilatação na instalação?",
+        a: "Sim. As chapas de policarbonato se expandem e contraem com a temperatura, e a instalação precisa seguir a ficha do fabricante para fixação, folgas e acessórios.",
+      },
+      {
+        q: "Quanto custa uma cobertura de policarbonato em Curitiba?",
+        a: "As coberturas em policarbonato partem de R$ 240/m², conforme a referência publicada neste guia. O preço final varia conforme o vão, a espessura e o tipo da chapa, a estrutura e a fixação necessária.",
+      },
+    ],
+  },
+  {
+    slug: "troca-de-lona-de-toldo-em-curitiba-quando-trocar",
+    title: "Troca de lona de toldo em Curitiba: quando trocar e quanto economiza",
+    description:
+      "Lona desbotada ou rasgada? Veja quando vale trocar só a lona do toldo em Curitiba, a economia de até 50% e como pedir o orçamento.",
+    date: "2026-12-07",
+    dateLabel: "7 de dezembro de 2026",
+    cover: "/assets/blog/capa-troca-de-lona-toldo.svg",
+    coverAlt:
+      "Troca de lona de toldo de loja em Curitiba — Toldos em Curitiba, (41) 99800-0366",
+    intro: [
+      "A lona do toldo desbotou, rasgou ou perdeu a cor? Antes de trocar o toldo inteiro, vale avaliar a troca só da lona: quando a estrutura metálica está em boas condições, é possível trocar apenas a lona desbotada ou rasgada por uma novinha, com as cores e o logo atualizados da empresa.",
+      "Neste guia, explicamos quando a troca de lona vale a pena para o seu comércio em Curitiba, quanto dá para economizar e o que vem incluído no serviço — com os dados publicados neste guia, sem surpresa no orçamento.",
+    ],
+    sections: [
+      {
+        heading: "Os sinais de que a lona pede troca",
+        paragraphs: [
+          "A lona é a parte do toldo que mais sofre com sol e chuva. Os sinais mais comuns de que chegou a hora da troca são o desbotamento, que deixa a fachada com aspecto de descuido, e os rasgos, que comprometem a proteção contra chuva e a imagem do comércio.",
+          "Também vale avaliar a troca quando a logomarca na lona já não representa a empresa — mudança de nome, de cores ou de identidade visual. A lona nova é a oportunidade de atualizar a comunicação visual da fachada sem trocar a estrutura.",
+        ],
+        list: [
+          "Lona desbotada pelo sol, com cores apagadas",
+          "Rasgos ou desgaste que comprometem a proteção",
+          "Logomarca desatualizada na fachada",
+          "Lona com manchas que não saem na limpeza",
+        ],
+      },
+      {
+        heading: "Trocar a lona ou o toldo inteiro?",
+        paragraphs: [
+          "A decisão depende do estado da estrutura metálica. Se a estrutura de ferro ou alumínio está em boas condições, a troca só da lona é o caminho: você preserva a estrutura antiga e renova a cobertura e a comunicação visual.",
+          "A economia é relevante: ao preservar a estrutura metálica, a troca de lona oferece uma economia de até 50% sobre um toldo novo. A visita técnica gratuita avalia o estado da estrutura e confirma se a troca só da lona é viável para o seu comércio.",
+        ],
+        list: [
+          "Estrutura em boas condições: troque só a lona",
+          "Economia de até 50% sobre um toldo novo",
+          "Lona nova com cores e logo atualizados da empresa",
+          "A visita técnica gratuita confirma a viabilidade",
+        ],
+      },
+      {
+        heading: "O que a troca de lona inclui",
+        paragraphs: [
+          "A troca de lona é feita sob medida para a sua estrutura, com impressão digital UV de alta resolução do logotipo da empresa — ou recorte digital em película vinílica de alta aderência sobre a lona, conforme o projeto.",
+          "Além da lona nova, o serviço inclui reformas completas quando necessário: lubrificação de engrenagens, pintura de ferragens e revisão da estrutura. Tudo para o toldo voltar a funcionar como novo, sem obra na fachada.",
+        ],
+      },
+      {
+        heading: "Quanto dura a lona nova",
+        paragraphs: [
+          "A durabilidade depende do material escolhido. As referências publicadas neste guia são: lonas vinílicas Sansuy de 5 a 8 anos e lonas acrílicas importadas de 8 a 12 anos sob sol e chuva constantes. As estruturas metálicas de aço galvanizado ou alumínio duram mais de 20 anos.",
+          "Os serviços contam com garantia por escrito em contrato de até 5 anos para as partes metálicas estruturais. Na hora de escolher o material, compare a durabilidade com o preço — uma lona de qualidade que dura uma década sai mais barata do que uma lona barata que desbota em dois anos.",
+        ],
+      },
+      {
+        heading: "Como cuidar da lona depois da troca",
+        paragraphs: [
+          "A manutenção da lona é simples e faz diferença na durabilidade: lave a cada 3 meses apenas com água fria, detergente neutro e escova de cerdas macias. Nunca use cloro ou produtos abrasivos, pois removem a camada protetora contra UV.",
+          "Com a limpeza em dia, a lona nova mantém a cor e a proteção por muito mais tempo — e a fachada do seu comércio continua vendendo todos os dias.",
+        ],
+      },
+      {
+        heading: "Como pedir o orçamento",
+        paragraphs: [
+          "O orçamento começa com fotos do local e medidas aproximadas — não é preciso esperar a visita para ter uma primeira faixa de preço. A visita técnica é gratuita e serve para confirmar as medidas exatas, avaliar o estado da estrutura e fechar o que está incluído.",
+          "A montagem é flexível: a instalação pode ser agendada inclusive aos fins de semana ou fora do horário de expediente comercial, para não interromper o atendimento do seu comércio. Confirme no orçamento o que está incluído — lona, impressão da logomarca, fixação e prazo de fabricação e montagem.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Quando vale trocar só a lona em vez do toldo inteiro?",
+        a: "Quando a estrutura metálica de ferro ou alumínio está em boas condições. Nesse caso, é possível trocar apenas a lona desbotada ou rasgada por uma novinha, com as cores e o logo atualizados da empresa. A visita técnica gratuita avalia o estado da estrutura e confirma a viabilidade.",
+      },
+      {
+        q: "Quanto economiza a troca de lona?",
+        a: "Ao preservar a estrutura metálica antiga, a troca de lona oferece uma economia de até 50% sobre um toldo novo, conforme a referência publicada neste guia.",
+      },
+      {
+        q: "A logomarca pode ser refeita na lona nova?",
+        a: "Sim. A lona nova recebe a impressão digital UV de alta resolução do logotipo da empresa, ou o recorte digital em película vinílica de alta aderência sobre a lona, conforme o projeto.",
+      },
+      {
+        q: "Quanto tempo dura a lona nova?",
+        a: "As lonas vinílicas Sansuy duram de 5 a 8 anos e as lonas acrílicas importadas duram de 8 a 12 anos sob sol e chuva constantes. As estruturas metálicas de aço galvanizado ou alumínio duram mais de 20 anos.",
+      },
+      {
+        q: "Como cuidar da lona depois da troca?",
+        a: "Lave a cada 3 meses apenas com água fria, detergente neutro e escova de cerdas macias. Nunca use cloro ou produtos abrasivos, pois removem a camada protetora contra UV.",
+      },
+    ],
+  },
 ];
 
 export const getBlogPost = (slug: string) =>

@@ -127,6 +127,8 @@ const BairroPage = () => {
 
   const bairroStructuredData = {"@context":"https://schema.org","@type":"Service",name:`Toldos no ${bairroName}`,areaServed:{"@type":"Place",name:`${bairroName}, ${municipality}`},provider:{"@type":"Organization",name:"Sul Toldos",telephone:"+5541998000366"}};
 
+  const bairroFaqPage = {"@context":"https://schema.org","@type":"FAQPage",mainEntity:getBairroFAQs().map((f) => ({"@type":"Question",name:f.question,acceptedAnswer:{"@type":"Answer",text:f.answer}}))};
+
   return (
     <>
       <EnhancedSEO
@@ -134,7 +136,7 @@ const BairroPage = () => {
         description={`Coberturas, toldos retráteis de bar e lonas personalizadas no ${bairroName} em ${municipality} a partir de R$ 220/m². Visita técnica gratuita sem compromisso! ☎️ (41) 99800-0366.`}
         keywords={`toldos comerciais ${bairroName.toLowerCase()}, toldo para loja ${bairroName.toLowerCase()}, toldo para restaurante ${bairroName.toLowerCase()}, policarbonato ${bairroName.toLowerCase()}, cobertura ${bairroName.toLowerCase()}, toldo retrátil, lona com logotipo`}
         canonical={`https://www.sultoldos.app.br/bairro/${bairroSlug}`}
-        structuredData={bairroStructuredData}
+        structuredData={[bairroStructuredData, bairroFaqPage]}
         location={`${bairroName}, ${municipality}`}
         service={`toldos no ${bairroName}`}
       />
