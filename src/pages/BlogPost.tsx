@@ -4,6 +4,24 @@ import EnhancedSEO from "@/components/EnhancedSEO";
 import SiteLayout from "@/components/SiteLayout";
 import { blogPosts, getBlogPost } from "@/data/blogPosts";
 
+
+const renderInlineLinks = (text: string) => {
+  const parts = text.split(/(\[[^\]]+\]\(\/[^)]+\))/g);
+  return parts.map((part, i) => {
+    const match = part.match(/^\[([^\]]+)\]\((\/[^)]+)\)$/);
+    if (!match) return part;
+    return (
+      <Link
+        key={i}
+        to={match[2]}
+        className="font-bold text-[#C8361D] underline underline-offset-2 hover:no-underline"
+      >
+        {match[1]}
+      </Link>
+    );
+  });
+};
+
 const BlogPost = () => {
   const { slug } = useParams<{ slug: string }>();
   const post = slug ? getBlogPost(slug) : undefined;
@@ -130,7 +148,7 @@ const BlogPost = () => {
                   key={i}
                   className="text-base text-[#1C1F22] leading-relaxed mb-5"
                 >
-                  {paragraph}
+                  {renderInlineLinks(paragraph)}
                 </p>
               ))}
 
@@ -147,7 +165,7 @@ const BlogPost = () => {
                       key={i}
                       className="text-base text-[#1C1F22] leading-relaxed mb-5"
                     >
-                      {paragraph}
+                      {renderInlineLinks(paragraph)}
                     </p>
                   ))}
                   {section.list ? (

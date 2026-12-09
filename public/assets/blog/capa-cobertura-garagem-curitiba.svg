@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="t1 d1">
+  <title id="t1">Cobertura para garagem em Curitiba</title>
+  <desc id="d1">Garagem em Curitiba com cobertura em policarbonato translúcido sobre o carro. Toldos em Curitiba — (41) 99800-0366 — Rua Mandirituba, 1875, Curitiba/PR.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F7E9C8"/><stop offset="1" stop-color="#F4EFE6"/>
+    </linearGradient>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FBF8F1"/><stop offset="1" stop-color="#EFE7D6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="740" fill="url(#sky)"/>
+  <g><circle cx="1050" cy="110" r="62" fill="#F2B705"/>
+    <g stroke="#F2B705" stroke-width="7" stroke-linecap="round">
+      <path d="M1050 18v22M1050 180v22M958 110h22M1120 110h22M985 45l16 16M1099 159l16 16M1115 45l-16 16M951 159l-16 16"/>
+    </g></g>
+  <g fill="#FFFFFF" opacity="0.85">
+    <ellipse cx="230" cy="110" rx="90" ry="26"/><ellipse cx="300" cy="96" rx="70" ry="22"/><ellipse cx="700" cy="70" rx="80" ry="20"/>
+  </g>
+  <!-- Casa / parede da garagem -->
+  <rect x="120" y="200" width="960" height="450" fill="url(#wall)" stroke="#1C1F22" stroke-width="5"/>
+  <rect x="170" y="250" width="220" height="170" fill="#DCE9E4" stroke="#1C1F22" stroke-width="5"/>
+  <path d="M280 250v170M170 335h220" stroke="#1C1F22" stroke-width="4"/>
+  <rect x="820" y="250" width="180" height="300" fill="#8A5A3B" stroke="#1C1F22" stroke-width="5"/>
+  <circle cx="975" cy="405" r="9" fill="#F2B705"/>
+  <!-- Cobertura em policarbonato translúcido -->
+  <g>
+    <path d="M140 470 L1060 470 L960 330 L240 330 Z" fill="#BFE0EA" opacity="0.75"/>
+    <path d="M140 470 L1060 470 L960 330 L240 330 Z" fill="none" stroke="#1C1F22" stroke-width="5"/>
+    <g stroke="#5E93A6" stroke-width="4" opacity="0.8">
+      <path d="M330 330 L300 470M450 330 L440 470M570 330 L580 470M690 330 L720 470M810 330 L860 470"/>
+    </g>
+    <path d="M140 470H1060" stroke="#C8361D" stroke-width="10"/>
+    <path d="M180 470v180M1020 470v180" stroke="#1C1F22" stroke-width="10"/>
+  </g>
+  <!-- Carro sob a cobertura -->
+  <g>
+    <path d="M330 620 q10-70 90-78 l60-52 q14-12 44-12 h170 q34 0 54 18 l52 46 q76 10 82 78 Z" fill="#C8361D" stroke="#1C1F22" stroke-width="5"/>
+    <path d="M500 492 h180 l48 44 H452 Z" fill="#DCE9E4" stroke="#1C1F22" stroke-width="4"/>
+    <path d="M585 492v44" stroke="#1C1F22" stroke-width="4"/>
+    <rect x="320" y="612" width="575" height="42" rx="16" fill="#A82A15" stroke="#1C1F22" stroke-width="5"/>
+    <circle cx="450" cy="656" r="42" fill="#1C1F22"/><circle cx="450" cy="656" r="19" fill="#F4EFE6"/>
+    <circle cx="775" cy="656" r="42" fill="#1C1F22"/><circle cx="775" cy="656" r="19" fill="#F4EFE6"/>
+    <rect x="852" y="588" width="34" height="18" rx="6" fill="#F2B705"/>
+  </g>
+  <!-- Selo -->
+  <g><rect x="370" y="96" width="460" height="52" rx="26" fill="#1C1F22"/>
+    <text x="600" y="130" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="bold" letter-spacing="3" fill="#F2B705">COBERTURA DE GARAGEM</text></g>
+  <!-- Chão -->
+  <rect x="0" y="650" width="1200" height="90" fill="#D8CDB8"/>
+  <path d="M0 650H1200M0 695H1200" stroke="#C9BCA0" stroke-width="2"/>
+  <path d="M300 650v90M600 650v90M900 650v90" stroke="#C9BCA0" stroke-width="2"/>
+  <!-- Rodapé -->
+  <rect x="0" y="740" width="1200" height="160" fill="#1C1F22"/>
+  <rect x="0" y="740" width="1200" height="6" fill="#C8361D"/>
+  <g transform="translate(48 786) scale(1.35)" stroke="#F4EFE6" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M7 8h22l4 12H3L7 8Z"/>
+    <path d="M3 20v3a5 5 0 0 0 10 0 5 5 0 0 0 10 0 5 5 0 0 0 10 0v-3M13 8l-1 12M23 8l1 12M7 28v6h22v-6"/>
+  </g>
+  <text x="110" y="812" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="bold" letter-spacing="1" fill="#F4EFE6">TOLDOS EM CURITIBA</text>
+  <text x="110" y="842" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="3" fill="#F2B705">GUIA DE SOLUÇÕES &amp; EMPRESAS</text>
+  <text x="1152" y="812" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="bold" fill="#F2B705">(41) 99800-0366</text>
+  <text x="1152" y="844" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#F4EFE6">Rua Mandirituba, 1875 — Curitiba/PR</text>
+</svg>

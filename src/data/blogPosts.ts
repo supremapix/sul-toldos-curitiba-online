@@ -402,6 +402,197 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "cobertura-para-garagem-em-curitiba-policarbonato-ou-lona",
+    title: "Cobertura para garagem em Curitiba: policarbonato ou lona?",
+    description:
+      "Cobertura para garagem e passagem em Curitiba: policarbonato a partir de R$ 240/m² ou toldo fixo a partir de R$ 220/m², vantagens de cada um e como orçar.",
+    date: "2026-12-08",
+    dateLabel: "8 de dezembro de 2026",
+    cover: "/assets/blog/capa-cobertura-garagem-curitiba.svg",
+    coverAlt:
+      "Garagem em Curitiba com cobertura em policarbonato translúcido sobre o carro — Toldos em Curitiba, (41) 99800-0366",
+    intro: [
+      "Quem procura cobertura para garagem em Curitiba geralmente quer três coisas ao mesmo tempo: proteger o carro da chuva e do sol, não escurecer a entrada da casa ou da empresa e não transformar a garagem em um forno nos dias quentes. É exatamente aí que a escolha do material faz diferença.",
+      "Neste guia, comparamos as duas soluções mais instaladas em garagens e passagens — a cobertura em policarbonato e o toldo fixo em lona — com os preços de referência publicados neste guia, para você decidir antes de pedir o orçamento. Se ainda está comparando modelos, veja também o guia [toldo retrátil ou fixo: qual escolher em Curitiba](/blog/toldo-retratil-ou-fixo-qual-escolher-curitiba).",
+    ],
+    sections: [
+      {
+        heading: "O que a cobertura da garagem precisa resolver em Curitiba",
+        paragraphs: [
+          "Curitiba alterna chuva forte, vento e sol intenso, às vezes no mesmo dia. A cobertura da garagem precisa suportar água acumulada e variação de temperatura sem perder resistência, escoar a água para o lugar certo e proteger o veículo sem fechar a luz natural da entrada.",
+          "Antes de comparar materiais, observe o local: a garagem é aberta ou fechada nas laterais? A passagem precisa continuar clara durante o dia? Existe parede ou estrutura disponível para fixação? Essas respostas pesam mais do que o preço por metro quadrado isolado — e são conferidas na visita técnica gratuita.",
+        ],
+        list: [
+          "Proteção contra chuva, sol direto e sujeira sobre o veículo",
+          "Luz natural na garagem, na passagem e na entrada",
+          "Escoamento da água sem cair sobre a calçada ou o vizinho",
+          "Estrutura e fixação adequadas ao local, sob medida",
+        ],
+      },
+      {
+        heading: "Cobertura em policarbonato: luz natural com proteção UV",
+        paragraphs: [
+          "A cobertura em policarbonato protege da chuva sem fechar a luz natural, com proteção UV. É a escolha mais comum para garagens, passagens, entradas de clínicas e escritórios e áreas de convivência que precisam ficar claras — a garagem continua iluminada durante o dia, sem depender de lâmpada acesa.",
+          "Existem dois tipos de chapa: o policarbonato alveolar, que tem canais internos, e o compacto, que é maciço. A escolha não depende só da aparência: compare cor, transparência, espessura e fabricante das chapas em cada proposta, como detalhamos no artigo [policarbonato alveolar ou compacto: qual escolher](/blog/policarbonato-alveolar-ou-compacto-qual-escolher-curitiba). As coberturas em policarbonato partem de R$ 240/m², conforme a referência publicada neste guia.",
+        ],
+        list: [
+          "Melhor para: garagens, passagens e entradas que precisam de luz",
+          "Vantagem: proteção contra chuva com entrada de luz natural",
+          "Material: policarbonato alveolar ou compacto, estrutura metálica",
+          "Preço de referência: a partir de R$ 240/m²",
+        ],
+      },
+      {
+        heading: "Toldo fixo em lona: sombra total e custo menor por m²",
+        paragraphs: [
+          "O toldo fixo em lona vinílica é instalado permanentemente e cria sombra total sobre a vaga. Para quem quer o carro totalmente protegido do sol — por exemplo, em garagens de comércios, estacionamentos e áreas de carga — ele é a solução direta, com o menor preço de referência deste guia: toldos fixos comerciais em lona vinílica partem de R$ 220/m².",
+          "A contrapartida é a luz: a lona fecha a entrada de luz natural, e a garagem fica mais escura durante o dia. Em compensação, a lona pode receber a logomarca da empresa impressa em alta definição, o que transforma a cobertura da garagem ou da entrada em parte da fachada comercial. Veja os valores completos no artigo [quanto custa um toldo em Curitiba](/blog/quanto-custa-toldo-em-curitiba-preco-m2).",
+        ],
+        list: [
+          "Melhor para: sombra total, garagens comerciais e áreas de carga",
+          "Vantagem: proteção contínua e menor preço por m²",
+          "Material: lona vinílica, estrutura em aço galvanizado ou alumínio",
+          "Preço de referência: a partir de R$ 220/m²",
+        ],
+      },
+      {
+        heading: "Comparativo rápido para garagem e passagem",
+        paragraphs: [
+          "Resumindo os valores de referência publicados neste guia — o preço final de cada projeto varia conforme dimensões, material e fixação, e deve ser confirmado no orçamento:",
+        ],
+        list: [
+          "Cobertura em policarbonato: a partir de R$ 240/m² — luz natural com proteção UV",
+          "Toldo fixo em lona vinílica: a partir de R$ 220/m² — sombra total, proteção contínua",
+          "Estruturas metálicas de aço galvanizado ou alumínio: durabilidade de mais de 20 anos",
+          "Lonas vinílicas Sansuy: 5 a 8 anos; lonas acrílicas importadas: 8 a 12 anos",
+        ],
+      },
+      {
+        heading: "Atendimento em Curitiba e na região metropolitana",
+        paragraphs: [
+          "As empresas listadas neste guia atendem Curitiba inteira — do Centro ao Pinheirinho, do Batel ao Boqueirão, no Água Verde, no Portão, no CIC e no Santa Felicidade — e as cidades da região metropolitana, como São José dos Pinhais, Colombo, Pinhais, Araucária e Campo Largo. Cada empresa responde pelo próprio orçamento, prazo e garantia, então compare as propostas com os mesmos itens incluídos.",
+          "Se a estrutura antiga da garagem ainda está firme, nem sempre é preciso começar do zero: quando a estrutura metálica está em boas condições, é possível trocar apenas a lona desbotada ou rasgada, com economia de até 50% sobre um toldo novo, como explicamos no artigo sobre [troca de lona de toldo em Curitiba](/blog/troca-de-lona-de-toldo-em-curitiba-quando-trocar).",
+        ],
+      },
+      {
+        heading: "Como pedir o orçamento da cobertura sem erro",
+        paragraphs: [
+          "O primeiro passo não precisa de visita: envie fotos da garagem ou da passagem e as medidas aproximadas pelo WhatsApp. Com isso, a empresa consegue dizer se o projeto é viável, qual material faz sentido e qual é a faixa de preço.",
+          "Depois, confirme na visita técnica gratuita o que está incluído no valor: estrutura, fixação, arremates e escoamento da água. Peça que a proposta diga a espessura e o fabricante das chapas de policarbonato ou o tipo de lona, e os prazos separados para medição, fabricação e montagem. Dúvidas gerais estão reunidas na [página de perguntas frequentes](/faq).",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Qual é a melhor cobertura para garagem em Curitiba?",
+        a: "Depende do uso: a cobertura em policarbonato, a partir de R$ 240/m², protege da chuva mantendo a luz natural; o toldo fixo em lona vinílica, a partir de R$ 220/m², dá sombra total com o menor preço por m². A visita técnica gratuita confirma qual solução cabe no local.",
+      },
+      {
+        q: "Quanto custa uma cobertura de garagem em policarbonato?",
+        a: "As coberturas em policarbonato partem de R$ 240/m², conforme a referência publicada neste guia. O preço final varia de acordo com as dimensões, a espessura e o fabricante das chapas, a estrutura e a fixação necessária.",
+      },
+      {
+        q: "Cobertura de policarbonato escurece a garagem?",
+        a: "Não: o policarbonato protege da chuva e do sol com proteção UV sem fechar a luz natural, por isso é a escolha mais comum para garagens, passagens e entradas que precisam ficar claras durante o dia.",
+      },
+      {
+        q: "Dá para aproveitar a estrutura antiga da garagem?",
+        a: "Se a estrutura metálica antiga de ferro ou alumínio está em boas condições, é possível trocar apenas a lona desbotada ou rasgada por uma nova, com economia de até 50% sobre um toldo novo, conforme a referência publicada neste guia.",
+      },
+      {
+        q: "A visita técnica para medir a garagem é gratuita?",
+        a: "Sim, a visita técnica é gratuita e sem compromisso. Antes dela, envie fotos do local e as medidas aproximadas para a empresa avaliar a viabilidade e a faixa de preço.",
+      },
+    ],
+  },
+  {
+    slug: "fechamento-vertical-pvc-cristal-em-curitiba",
+    title: "Fechamento vertical em PVC cristal em Curitiba: guia completo",
+    description:
+      "Fechamento vertical em PVC cristal em Curitiba a partir de R$ 220/m²: protege mesas e varandas do vento e da chuva sem fechar a vista. Veja quando usar.",
+    date: "2026-12-08",
+    dateLabel: "8 de dezembro de 2026",
+    cover: "/assets/blog/capa-fechamento-vertical-pvc-cristal.svg",
+    coverAlt:
+      "Área de mesas de restaurante em Curitiba protegida por fechamento vertical em PVC cristal transparente — Toldos em Curitiba, (41) 99800-0366",
+    intro: [
+      "Em Curitiba, o vento e a chuva lateral são o que mais esvazia área externa de restaurante, bar e café. O fechamento vertical em PVC cristal resolve esse problema sem obra: ele fecha as laterais da área de mesas com uma lona transparente que protege contra vento e chuva mantendo a visibilidade de quem está dentro e de quem passa na rua.",
+      "Neste guia, explicamos quando o fechamento vertical faz sentido, quanto custa a partir dos valores de referência publicados neste guia e como ele se combina com o toldo retrátil articulado. Para comparar os modelos de cobertura, veja também [toldo retrátil ou fixo: qual escolher em Curitiba](/blog/toldo-retratil-ou-fixo-qual-escolher-curitiba).",
+    ],
+    sections: [
+      {
+        heading: "O que é o fechamento vertical em PVC cristal",
+        paragraphs: [
+          "O fechamento vertical é uma cortina de lona transparente em PVC cristal instalada nas laterais de uma área coberta — a calçada de um restaurante, a varanda de um café, a lateral de uma garagem ou de uma área de convivência. Ele funciona como uma parede transparente removível: protege do vento e da chuva que entra de lado, sem fechar a vista nem a luz natural.",
+          "É diferente de uma parede de alvenaria ou de vidro fixo: o fechamento em PVC cristal expande o espaço útil do salão sem obra, pode ser recolhido quando o tempo abre e não altera a fachada de forma permanente.",
+        ],
+      },
+      {
+        heading: "Quando ele vale a pena para bares e restaurantes",
+        paragraphs: [
+          "Os toldos retráteis articulados e os fechamentos verticais em lona transparente são ideais para expandir o espaço útil do salão, protegendo as mesas da chuva e do vento sem fechar a vista. Na prática, a combinação funciona assim: o retrátil cobre por cima e abre ou fecha conforme o clima e o movimento; o fechamento vertical protege as laterais nos dias de vento e chuva lateral.",
+          "Para o comércio, o ganho é direto: as mesas da calçada continuam utilizáveis em dias em que, sem proteção lateral, os clientes pediriam para entrar ou iriam embora. Em bairros de grande movimento gastronômico, como no Batel, no Centro, no Água Verde e no Santa Felicidade, essa diferença aparece no faturamento dos dias de chuva.",
+        ],
+        list: [
+          "Melhor para: restaurantes, bares, cafés e áreas de mesas na calçada",
+          "Vantagem: protege do vento e da chuva lateral sem fechar a vista",
+          "Material: lona transparente em PVC cristal",
+          "Preço de referência: a partir de R$ 220/m²",
+        ],
+      },
+      {
+        heading: "Quanto custa o fechamento vertical em PVC cristal",
+        paragraphs: [
+          "O fechamento vertical em PVC cristal parte de R$ 220/m², conforme o valor de referência publicado neste guia. O preço final varia de acordo com as dimensões, a fixação necessária e o sistema de abertura escolhido — por isso o orçamento precisa ser feito sobre as medidas reais do local.",
+          "Para montar o conjunto completo da área externa, some os valores de referência: toldo retrátil manual a partir de R$ 250/m², retrátil automático a partir de R$ 380/m² e fechamento vertical em PVC cristal a partir de R$ 220/m². O comparativo completo de preços está no artigo [quanto custa um toldo em Curitiba](/blog/quanto-custa-toldo-em-curitiba-preco-m2).",
+        ],
+      },
+      {
+        heading: "PVC cristal ou lona comum nas laterais?",
+        paragraphs: [
+          "A lona comum fecha a lateral por completo: protege, mas escurece o ambiente e esconde o salão de quem passa na rua — justamente o contrário do que um restaurante quer. O PVC cristal é transparente, então mantém a visibilidade nos dois sentidos e a entrada de luz natural, como uma vitrine protegida.",
+          "É a mesma lógica da cobertura em policarbonato nas garagens e passagens: proteger sem escurecer. Se o seu caso é cobertura por cima com luz natural, veja o guia de [cobertura para garagem em Curitiba](/blog/cobertura-para-garagem-em-curitiba-policarbonato-ou-lona) e o comparativo [policarbonato alveolar ou compacto](/blog/policarbonato-alveolar-ou-compacto-qual-escolher-curitiba).",
+        ],
+      },
+      {
+        heading: "Cuidados e manutenção do PVC cristal",
+        paragraphs: [
+          "Como as demais lonas, o PVC cristal pede limpeza periódica para manter a transparência: lave a cada 3 meses apenas com água fria, detergente neutro e escova de cerdas macias. Nunca use cloro ou produtos abrasivos, pois eles removem a camada protetora contra UV e aceleram o desgaste do material.",
+          "Se o fechamento ou o toldo antigo já estão desbotados ou rasgados, mas a estrutura metálica está em boas condições, é possível trocar apenas a lona, com economia de até 50% sobre um toldo novo — veja quando vale a pena no artigo sobre [troca de lona de toldo em Curitiba](/blog/troca-de-lona-de-toldo-em-curitiba-quando-trocar).",
+        ],
+      },
+      {
+        heading: "Como pedir o orçamento do fechamento vertical",
+        paragraphs: [
+          "Envie fotos da área de mesas ou da varanda e as medidas aproximadas das laterais pelo WhatsApp. Com isso, a empresa avalia a viabilidade, o sistema de abertura e a faixa de preço antes da visita.",
+          "Na visita técnica gratuita, confirme o que está incluído no valor: material, fixação, arremates e prazo de fabricação e montagem. Se a instalação precisa acontecer fora do expediente do restaurante, avise antes e solicite a previsão por escrito. Outras dúvidas estão na [página de perguntas frequentes](/faq).",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Quanto custa o fechamento vertical em PVC cristal em Curitiba?",
+        a: "O fechamento vertical em PVC cristal parte de R$ 220/m², conforme o valor de referência publicado neste guia. O preço final varia conforme as dimensões, a fixação e o sistema de abertura — confirme o valor total no orçamento.",
+      },
+      {
+        q: "O fechamento vertical protege mesmo do vento e da chuva?",
+        a: "Sim: ele fecha as laterais da área coberta com lona transparente em PVC cristal, protegendo as mesas do vento e da chuva lateral sem fechar a vista nem a luz natural.",
+      },
+      {
+        q: "Precisa de obra para instalar o fechamento vertical?",
+        a: "Não. Os fechamentos verticais em lona transparente expandem o espaço útil do salão sem obra e podem ser recolhidos quando o tempo abre, sem alterar a fachada de forma permanente.",
+      },
+      {
+        q: "Ele combina com toldo retrátil articulado?",
+        a: "Sim, é a combinação mais usada por restaurantes, bares e cafés: o toldo retrátil articulado cobre por cima e abre ou fecha conforme o clima, e o fechamento vertical protege as laterais. O retrátil manual parte de R$ 250/m² e o automático, de R$ 380/m².",
+      },
+      {
+        q: "Como limpar o PVC cristal sem danificar?",
+        a: "Lave a cada 3 meses apenas com água fria, detergente neutro e escova de cerdas macias. Nunca use cloro ou produtos abrasivos, pois removem a camada protetora contra UV.",
+      },
+    ],
+  },
 ];
 
 export const getBlogPost = (slug: string) =>
