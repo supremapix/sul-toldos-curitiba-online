@@ -593,6 +593,195 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "toldo-para-varanda-em-curitiba-retratil-ou-fixo",
+    title: "Toldo para varanda em Curitiba: retrátil ou fixo?",
+    description:
+      "Toldo para varanda em Curitiba: retrátil manual a partir de R$ 250/m², automático R$ 380/m² e fixo R$ 220/m². Veja qual modelo combina com a sua varanda.",
+    date: "2026-12-09",
+    dateLabel: "9 de dezembro de 2026",
+    cover: "/assets/blog/capa-toldo-varanda-curitiba.svg",
+    coverAlt:
+      "Varanda de apartamento em Curitiba com toldo retrátil articulado sobre mesa e cadeiras — Toldos em Curitiba, (41) 99800-0366",
+    intro: [
+      "A varanda é o espaço que mais muda com um toldo em Curitiba: ela deixa de ser um canto quente demais no verão e molhado demais na chuva para virar área de estar, de trabalho e de refeições o ano inteiro. A dúvida mais comum é o modelo — retrátil ou fixo?",
+      "Neste guia, comparamos as opções mais instaladas em varandas de apartamentos e casas de Curitiba, com os preços de referência publicados neste guia, para você decidir antes de pedir o orçamento. Se ainda está comparando modelos em geral, veja também o guia [toldo retrátil ou fixo: qual escolher em Curitiba](/blog/toldo-retratil-ou-fixo-qual-escolher-curitiba).",
+    ],
+    sections: [
+      {
+        heading: "O que a varanda pede no clima de Curitiba",
+        paragraphs: [
+          "Curitiba alterna chuva forte, vento e sol intenso, às vezes no mesmo dia. Na varanda, isso significa sol direto sobre os móveis em parte do dia, chuva de vento molhando o piso e variação térmica que pede sombra sem fechar a luz da sala.",
+          "Antes de comparar modelos, observe três pontos: para que lado a varanda recebe sol, se existe parede ou estrutura firme para fixação e se você quer abrir e fechar a cobertura conforme o momento ou prefere proteção permanente, sem operação diária. Essas respostas são conferidas na visita técnica gratuita.",
+        ],
+        list: [
+          "Sombra sobre mesa, cadeiras e plantas nas horas de sol direto",
+          "Proteção contra chuva de vento sem fechar a luz natural",
+          "Fixação adequada à parede ou à estrutura da varanda, sob medida",
+          "Abertura total quando você quer céu aberto e vista livre",
+        ],
+      },
+      {
+        heading: "Toldo retrátil articulado: o queridinho das varandas",
+        paragraphs: [
+          "O toldo retrátil articulado estende e recolhe a lona conforme o clima e o uso. Aberto, ele cria sombra sobre a mesa e protege a varanda; recolhido, devolve a vista e a luz natural à sala. É o modelo mais pedido para varandas de apartamentos e áreas gourmet em Curitiba.",
+          "Os toldos retráteis manuais partem de R$ 250/m² e os automáticos partem de R$ 380/m², conforme os valores de referência deste guia. O preço final varia de acordo com as dimensões, o material da lona e a fixação necessária — por isso o orçamento sob medida é indispensável.",
+        ],
+        list: [
+          "Melhor para: varandas de apartamentos, áreas gourmet e terraços",
+          "Vantagem: abre e fecha conforme o clima e o momento",
+          "Material: lona acrílica ou vinílica, braços articulados",
+          "Preço de referência: manual a partir de R$ 250/m²; automático a partir de R$ 380/m²",
+        ],
+      },
+      {
+        heading: "Toldo fixo e cobertura em policarbonato na varanda",
+        paragraphs: [
+          "Quando a varanda precisa de proteção contínua — por exemplo, para proteger móveis, plantas e o piso todos os dias, sem abrir e fechar nada — o toldo fixo em lona vinílica é a solução direta, a partir de R$ 220/m². A contrapartida é a luz: a lona cria sombra total e a varanda fica mais escura durante o dia.",
+          "Já a cobertura em policarbonato, a partir de R$ 240/m², protege da chuva mantendo a luz natural, com proteção UV. Ela combina com varandas que funcionam como extensão da sala e precisam continuar claras, como explicamos no artigo [cobertura para garagem em Curitiba: policarbonato ou lona](/blog/cobertura-para-garagem-em-curitiba-policarbonato-ou-lona) — a lógica de escolha é a mesma para varandas e passagens.",
+        ],
+        list: [
+          "Toldo fixo em lona vinílica: a partir de R$ 220/m² — sombra total, proteção contínua",
+          "Cobertura em policarbonato: a partir de R$ 240/m² — chuva fora, luz natural dentro",
+          "Fechamento vertical em PVC cristal: a partir de R$ 220/m² — vento e chuva sem fechar a vista",
+        ],
+      },
+      {
+        heading: "E o vento e a chuva lateral na varanda?",
+        paragraphs: [
+          "Em varandas abertas, a chuva de vento entra pela lateral mesmo com o toldo aberto. Para esses casos, o fechamento vertical em PVC cristal protege contra vento e chuva mantendo a visibilidade, a partir de R$ 220/m² — ele pode complementar o toldo retrátil e transformar a varanda em um espaço utilizável também nos dias frios de Curitiba. Veja os detalhes no artigo [fechamento vertical em PVC cristal em Curitiba](/blog/fechamento-vertical-pvc-cristal-em-curitiba).",
+        ],
+      },
+      {
+        heading: "Atendimento em Curitiba e na região metropolitana",
+        paragraphs: [
+          "As empresas listadas neste guia atendem Curitiba inteira — do Centro ao Pinheirinho, do Batel ao Boqueirão, no Água Verde, no Portão, no CIC e no Santa Felicidade — e as cidades da região metropolitana, como São José dos Pinhais, Colombo, Pinhais, Araucária e Campo Largo. Cada empresa responde pelo próprio orçamento, prazo e garantia, então compare as propostas com os mesmos itens incluídos.",
+          "A durabilidade também entra na conta: lonas vinílicas Sansuy duram de 5 a 8 anos, lonas acrílicas importadas de 8 a 12 anos e estruturas metálicas mais de 20 anos. A limpeza da lona é simples: a cada 3 meses, com água fria, detergente neutro e escova macia — nunca cloro ou produtos abrasivos.",
+        ],
+      },
+      {
+        heading: "Como pedir o orçamento do toldo da varanda",
+        paragraphs: [
+          "O primeiro passo não precisa de visita: envie fotos da varanda e as medidas aproximadas pelo WhatsApp. Com isso, a empresa consegue dizer se o projeto é viável, qual modelo faz sentido e qual é a faixa de preço. Veja os valores completos no artigo [quanto custa um toldo em Curitiba](/blog/quanto-custa-toldo-em-curitiba-preco-m2).",
+          "Depois, confirme na visita técnica gratuita o que está incluído no valor: estrutura, fixação, arremates e escoamento da água. Peça que a proposta diga o tipo de lona e os prazos separados para medição, fabricação e montagem. Dúvidas gerais estão reunidas na [página de perguntas frequentes](/faq).",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Qual é o melhor toldo para varanda de apartamento em Curitiba?",
+        a: "O toldo retrátil articulado é o mais pedido para varandas: ele abre para criar sombra e recolhe para devolver a vista e a luz natural. Os manuais partem de R$ 250/m² e os automáticos de R$ 380/m², conforme a referência publicada neste guia.",
+      },
+      {
+        q: "Quanto custa um toldo para varanda em Curitiba?",
+        a: "Os valores de referência deste guia são: toldo fixo em lona vinílica a partir de R$ 220/m², retrátil manual a partir de R$ 250/m², retrátil automático a partir de R$ 380/m² e cobertura em policarbonato a partir de R$ 240/m². O preço final varia conforme dimensões, material e fixação.",
+      },
+      {
+        q: "Toldo de varanda protege da chuva de vento?",
+        a: "O toldo protege por cima; para a chuva que entra pela lateral, o fechamento vertical em PVC cristal, a partir de R$ 220/m², protege contra vento e chuva mantendo a visibilidade da varanda.",
+      },
+      {
+        q: "A visita técnica para medir a varanda é gratuita?",
+        a: "Sim, a visita técnica é gratuita e sem compromisso. Antes dela, envie fotos da varanda e as medidas aproximadas para a empresa avaliar a viabilidade e a faixa de preço.",
+      },
+      {
+        q: "Quanto tempo dura a lona do toldo da varanda?",
+        a: "Lonas vinílicas Sansuy duram de 5 a 8 anos e lonas acrílicas importadas de 8 a 12 anos. A limpeza a cada 3 meses, com água fria, detergente neutro e escova macia, ajuda a conservar o material.",
+      },
+    ],
+  },
+  {
+    slug: "toldo-para-fachada-comercial-com-logomarca-curitiba",
+    title: "Toldo para fachada comercial com logomarca em Curitiba",
+    description:
+      "Toldo para fachada comercial em Curitiba a partir de R$ 220/m², com logomarca impressa na lona: proteja a vitrine, reduza o calor e divulgue a sua loja.",
+    date: "2026-12-09",
+    dateLabel: "9 de dezembro de 2026",
+    cover: "/assets/blog/capa-toldo-fachada-comercial-curitiba.svg",
+    coverAlt:
+      "Fachada de loja em Curitiba com toldo fixo comercial de lona vermelha sobre a vitrine — Toldos em Curitiba, (41) 99800-0366",
+    intro: [
+      "Na fachada de uma loja em Curitiba, o toldo trabalha em três frentes ao mesmo tempo: protege a vitrine do sol e da chuva, reduz o calor dentro do salão e divulga a empresa para quem passa na calçada — principalmente quando a logomarca vai impressa na lona.",
+      "Neste guia, mostramos como escolher o toldo de fachada comercial com os preços de referência publicados neste guia, o que pedir no orçamento e como a impressão da logomarca entra no projeto. Para comparar modelos, veja também [toldo retrátil ou fixo: qual escolher em Curitiba](/blog/toldo-retratil-ou-fixo-qual-escolher-curitiba).",
+    ],
+    sections: [
+      {
+        heading: "Por que a fachada comercial pede um toldo",
+        paragraphs: [
+          "Vitrine com sol direto desbota produtos, esquenta o salão e afasta quem está na calçada. Em Curitiba, some a chuva frequente: sem cobertura, a entrada da loja molha, o piso escorrega e o cliente não para para olhar a vitrine.",
+          "O toldo fixo instalado permanentemente sobre vitrines, portas e entradas resolve os três problemas de uma vez: sombra contínua, entrada protegida e uma superfície grande e visível para a identidade da empresa, sem precisar abrir ou fechar nada durante o expediente.",
+        ],
+        list: [
+          "Proteção da vitrine contra sol direto, chuva e desbotamento",
+          "Menos calor dentro do salão e mais conforto para o cliente",
+          "Entrada e calçada em frente à loja sempre cobertas",
+          "Logomarca visível para quem passa a pé ou de carro",
+        ],
+      },
+      {
+        heading: "Toldo fixo com logomarca: o padrão das lojas",
+        paragraphs: [
+          "O toldo fixo comercial em lona vinílica parte de R$ 220/m², conforme a referência publicada neste guia, e é o modelo mais indicado para lojas, farmácias, confeitarias, clínicas e qualquer comércio que precisa de proteção todos os dias.",
+          "Na fachada, a lona pode receber a logomarca da empresa impressa em alta definição — em projetos de fachada comercial sob medida, a impressão digital ou o recorte da logomarca já está incluída na cotação, conforme solicitado. Envie o arquivo da logomarca junto com as fotos da fachada para a empresa montar a proposta completa.",
+        ],
+        list: [
+          "Melhor para: vitrines, entradas, fachadas e proteção permanente",
+          "Vantagem: proteção contínua e divulgação da marca na lona",
+          "Material: lona vinílica, estrutura em aço galvanizado ou alumínio",
+          "Preço de referência: a partir de R$ 220/m²",
+        ],
+      },
+      {
+        heading: "E quando o comércio usa a calçada com mesas?",
+        paragraphs: [
+          "Restaurantes, bares e cafés que usam a calçada como extensão do salão costumam preferir o toldo retrátil articulado: aberto, ele amplia a área de mesas; recolhido, devolve a fachada e a luz natural. Os retráteis manuais partem de R$ 250/m² e os automáticos de R$ 380/m².",
+          "Para os dias de vento e chuva, o fechamento vertical em PVC cristal, a partir de R$ 220/m², protege as mesas mantendo a visibilidade da rua, como detalhamos no artigo [fechamento vertical em PVC cristal em Curitiba](/blog/fechamento-vertical-pvc-cristal-em-curitiba).",
+        ],
+      },
+      {
+        heading: "Estrutura antiga na fachada: trocar só a lona?",
+        paragraphs: [
+          "Se a fachada já tem uma estrutura metálica firme, nem sempre é preciso começar do zero: quando a estrutura antiga de ferro ou alumínio está em boas condições, é possível trocar apenas a lona desbotada ou rasgada por uma nova — já com a logomarca atualizada — com economia de até 50% sobre um toldo novo. Veja quando vale a pena no artigo sobre [troca de lona de toldo em Curitiba](/blog/troca-de-lona-de-toldo-em-curitiba-quando-trocar).",
+        ],
+      },
+      {
+        heading: "Atendimento em Curitiba e na região metropolitana",
+        paragraphs: [
+          "As empresas listadas neste guia atendem Curitiba inteira — do Centro ao Pinheirinho, do Batel ao Boqueirão, no Água Verde, no Portão, no CIC e no Santa Felicidade — e as cidades da região metropolitana, como São José dos Pinhais, Colombo, Pinhais, Araucária e Campo Largo. Cada empresa responde pelo próprio orçamento, prazo e garantia, então compare as propostas com os mesmos itens incluídos.",
+          "Para empresas, as condições publicadas neste guia incluem boleto para pessoa jurídica, parcelamento em até 12x no cartão corporativo e 10% de desconto à vista via PIX, com nota fiscal em todas as obras e garantia por escrito em contrato de até 5 anos nas partes metálicas.",
+        ],
+      },
+      {
+        heading: "Como pedir o orçamento da fachada sem erro",
+        paragraphs: [
+          "Envie fotos da fachada, as medidas aproximadas da vitrine e o arquivo da logomarca pelo WhatsApp. Com isso, a empresa avalia a viabilidade, o modelo indicado e a faixa de preço. Veja os valores completos no artigo [quanto custa um toldo em Curitiba](/blog/quanto-custa-toldo-em-curitiba-preco-m2).",
+          "Na visita técnica gratuita, confirme o que está incluído: estrutura, fixação, arremates, escoamento da água e a impressão da logomarca. Peça os prazos separados para medição, fabricação e montagem — a montagem pode ser flexível, inclusive em fins de semana e fora do horário comercial, conforme a empresa. Dúvidas gerais estão na [página de perguntas frequentes](/faq).",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Quanto custa um toldo para fachada comercial em Curitiba?",
+        a: "O toldo fixo comercial em lona vinílica parte de R$ 220/m², conforme a referência publicada neste guia. O preço final varia de acordo com as dimensões, o material e a fixação necessária.",
+      },
+      {
+        q: "A logomarca impressa na lona está incluída no preço?",
+        a: "Em projetos de fachada comercial sob medida, a impressão digital ou o recorte da logomarca já está incluída na cotação, conforme solicitado. Envie o arquivo da logomarca junto com as fotos da fachada para a empresa montar a proposta.",
+      },
+      {
+        q: "Toldo fixo ou retrátil para a fachada da loja?",
+        a: "Para vitrines e entradas que precisam de proteção todos os dias, o toldo fixo a partir de R$ 220/m² é o padrão. Para bares e restaurantes que usam a calçada com mesas, o retrátil manual a partir de R$ 250/m² ou o automático a partir de R$ 380/m² dá flexibilidade conforme o clima.",
+      },
+      {
+        q: "Dá para aproveitar a estrutura antiga da fachada?",
+        a: "Se a estrutura metálica antiga está em boas condições, é possível trocar apenas a lona desbotada ou rasgada por uma nova, com economia de até 50% sobre um toldo novo, conforme a referência publicada neste guia.",
+      },
+      {
+        q: "A visita técnica para medir a fachada é gratuita?",
+        a: "Sim, a visita técnica é gratuita e sem compromisso, com visitas de segunda a sábado. Antes dela, envie fotos da fachada e as medidas aproximadas para a empresa avaliar a viabilidade e a faixa de preço.",
+      },
+    ],
+  },
 ];
 
 export const getBlogPost = (slug: string) =>
