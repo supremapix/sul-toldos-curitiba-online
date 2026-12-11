@@ -782,6 +782,198 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "toldo-para-area-gourmet-e-churrasqueira-curitiba",
+    title: "Toldo para área gourmet e churrasqueira em Curitiba",
+    description:
+      "Toldo para área gourmet em Curitiba: retrátil a partir de R$ 250/m², automático R$ 380/m² e policarbonato R$ 240/m². Veja o modelo certo.",
+    date: "2026-12-10",
+    dateLabel: "10 de dezembro de 2026",
+    cover: "/assets/blog/capa-toldo-area-gourmet-curitiba.svg",
+    coverAlt:
+      "Área gourmet com churrasqueira de tijolos em Curitiba coberta por toldo retrátil articulado de lona bege sobre mesa de madeira — Toldos em Curitiba, (41) 99800-0366",
+    intro: [
+      "A área gourmet é onde a família se reúne em Curitiba — e também o espaço que mais sofre com o clima da cidade: sol forte sobre a mesa no almoço de domingo, chuva de vento no meio do churrasco e frio à noite. O toldo certo transforma esse canto em área de uso o ano inteiro.",
+      "Neste guia, mostramos qual modelo combina com a área gourmet e a churrasqueira, com os preços de referência publicados neste guia. Se a sua dúvida é mais ampla, comece pelo comparativo [toldo retrátil ou fixo: qual escolher em Curitiba](/blog/toldo-retratil-ou-fixo-qual-escolher-curitiba).",
+    ],
+    sections: [
+      {
+        heading: "O que a área gourmet pede em Curitiba",
+        paragraphs: [
+          "Diferente da varanda, a área gourmet concentra mesa grande, cadeiras, bancada e a churrasqueira — tudo que precisa ficar protegido sem fechar a circulação do ar. Fumaça e calor da churrasqueira precisam sair, e a sombra precisa cobrir quem está sentado, não só a bancada.",
+          "Antes de comparar modelos, observe: a cobertura vai ficar sobre a mesa ou sobre todo o espaço? Existe parede firme para fixação? E você quer abrir o céu nos dias bonitos ou prefere proteção permanente? Essas respostas são conferidas na visita técnica gratuita.",
+        ],
+        list: [
+          "Sombra sobre a mesa e as cadeiras nas horas de sol direto",
+          "Proteção contra chuva sem prender a fumaça da churrasqueira",
+          "Abertura total nos dias de céu aberto, quando o clima ajuda",
+          "Fixação sob medida na parede ou na estrutura existente",
+        ],
+      },
+      {
+        heading: "Toldo retrátil articulado: o mais pedido p/ área gourmet",
+        paragraphs: [
+          "O toldo retrátil articulado estende e recolhe a lona conforme o momento: aberto, cria sombra sobre a mesa e protege o churrasco da chuva; recolhido, devolve o céu aberto e a ventilação total para a fumaça sair. É o modelo mais instalado em áreas gourmet e terraços de casas em Curitiba.",
+          "Os retráteis manuais partem de R$ 250/m² e os automáticos partem de R$ 380/m², conforme os valores de referência deste guia. O preço final varia de acordo com as dimensões, o material da lona e a fixação necessária — por isso o orçamento sob medida é indispensável.",
+        ],
+        list: [
+          "Melhor para: áreas gourmet, terraços e espaços de convivência",
+          "Vantagem: abre e fecha conforme o clima e o uso do espaço",
+          "Material: lona acrílica ou vinílica, braços articulados",
+          "Preço de referência: manual a partir de R$ 250/m²; automático a partir de R$ 380/m²",
+        ],
+      },
+      {
+        heading: "Cobertura em policarbonato e toldo fixo na área gourmet",
+        paragraphs: [
+          "Quando a área gourmet é usada todos os dias — como extensão da cozinha, por exemplo — a cobertura permanente faz mais sentido. A cobertura em policarbonato, a partir de R$ 240/m², protege da chuva mantendo a luz natural, com proteção UV, e combina com espaços que precisam continuar claros.",
+          "Já o toldo fixo em lona vinílica, a partir de R$ 220/m², entrega sombra total e proteção contínua pelo menor investimento por metro quadrado. A lógica de escolha entre os dois é a mesma que detalhamos no artigo [cobertura para garagem em Curitiba: policarbonato ou lona](/blog/cobertura-para-garagem-em-curitiba-policarbonato-ou-lona).",
+        ],
+        list: [
+          "Cobertura em policarbonato: a partir de R$ 240/m² — chuva fora, luz natural dentro",
+          "Toldo fixo em lona vinílica: a partir de R$ 220/m² — sombra total, proteção contínua",
+          "Fechamento vertical em PVC cristal: a partir de R$ 220/m² — vento e chuva sem fechar a vista",
+        ],
+      },
+      {
+        heading: "Vento, chuva lateral e noites frias",
+        paragraphs: [
+          "Em áreas gourmet abertas, a chuva de vento entra pela lateral mesmo com a cobertura aberta, e o frio das noites de Curitiba encurta o churrasco. O fechamento vertical em PVC cristal protege contra vento e chuva mantendo a visibilidade, a partir de R$ 220/m², e pode complementar o toldo retrátil. Veja os detalhes no artigo [fechamento vertical em PVC cristal em Curitiba](/blog/fechamento-vertical-pvc-cristal-em-curitiba).",
+        ],
+      },
+      {
+        heading: "Atendimento em Curitiba e na região metropolitana",
+        paragraphs: [
+          "As empresas listadas neste guia atendem Curitiba inteira — do Centro ao Pinheirinho, do Batel ao Boqueirão, no Água Verde, no Portão, no CIC e no Santa Felicidade — e as cidades da região metropolitana, como São José dos Pinhais, Colombo, Pinhais, Araucária e Campo Largo. Cada empresa responde pelo próprio orçamento, prazo e garantia, então compare as propostas com os mesmos itens incluídos.",
+          "A durabilidade também entra na conta: lonas vinílicas Sansuy duram de 5 a 8 anos, lonas acrílicas importadas de 8 a 12 anos e estruturas metálicas mais de 20 anos. A limpeza da lona é simples: a cada 3 meses, com água fria, detergente neutro e escova macia — nunca cloro ou produtos abrasivos, como mostramos no guia de [manutenção e limpeza de toldo em Curitiba](/blog/manutencao-e-limpeza-de-toldo-em-curitiba).",
+        ],
+      },
+      {
+        heading: "Como pedir o orçamento da área gourmet",
+        paragraphs: [
+          "O primeiro passo não precisa de visita: envie fotos da área gourmet e as medidas aproximadas pelo WhatsApp. Com isso, a empresa consegue dizer se o projeto é viável, qual modelo faz sentido e qual é a faixa de preço. Veja os valores completos no artigo [quanto custa um toldo em Curitiba](/blog/quanto-custa-toldo-em-curitiba-preco-m2).",
+          "Depois, confirme na visita técnica gratuita o que está incluído no valor: estrutura, fixação, arremates e escoamento da água. Peça que a proposta diga o tipo de lona e os prazos separados para medição, fabricação e montagem. Dúvidas gerais estão reunidas na [página de perguntas frequentes](/faq).",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Qual é o melhor toldo para área gourmet com churrasqueira?",
+        a: "O toldo retrátil articulado é o mais pedido: aberto, ele cria sombra sobre a mesa e protege da chuva; recolhido, devolve o céu aberto e a ventilação para a fumaça sair. Os manuais partem de R$ 250/m² e os automáticos de R$ 380/m², conforme a referência publicada neste guia.",
+      },
+      {
+        q: "Quanto custa cobrir a área gourmet em Curitiba?",
+        a: "Os valores de referência deste guia são: toldo fixo em lona vinílica a partir de R$ 220/m², cobertura em policarbonato a partir de R$ 240/m², retrátil manual a partir de R$ 250/m² e retrátil automático a partir de R$ 380/m². O preço final varia conforme dimensões, material e fixação.",
+      },
+      {
+        q: "A cobertura prende a fumaça da churrasqueira?",
+        a: "No toldo retrátil, basta recolher a lona durante o uso intenso da churrasqueira para ventilar o espaço. Na visita técnica gratuita, a empresa avalia a posição da churrasqueira e o modelo mais adequado para o seu espaço.",
+      },
+      {
+        q: "Como proteger a área gourmet do vento e da chuva lateral?",
+        a: "O fechamento vertical em PVC cristal, a partir de R$ 220/m², protege contra vento e chuva mantendo a visibilidade, e pode complementar o toldo retrátil nas noites frias de Curitiba.",
+      },
+      {
+        q: "A visita técnica para medir a área gourmet é gratuita?",
+        a: "Sim, a visita técnica é gratuita e sem compromisso. Antes dela, envie fotos do espaço e as medidas aproximadas para a empresa avaliar a viabilidade e a faixa de preço.",
+      },
+    ],
+  },
+  {
+    slug: "manutencao-e-limpeza-de-toldo-em-curitiba",
+    title: "Manutenção e limpeza de toldo em Curitiba: guia completo",
+    description:
+      "Como limpar e cuidar do toldo em Curitiba: limpeza a cada 3 meses com água fria e detergente neutro, durabilidade da lona e quando trocar só a lona.",
+    date: "2026-12-10",
+    dateLabel: "10 de dezembro de 2026",
+    cover: "/assets/blog/capa-manutencao-limpeza-toldo-curitiba.svg",
+    coverAlt:
+      "Profissional lavando a lona de um toldo com escova macia e mangueira em varanda em Curitiba — Toldos em Curitiba, (41) 99800-0366",
+    intro: [
+      "Um toldo bem cuidado dura anos a mais em Curitiba — e o cuidado é mais simples do que parece. A rotina publicada neste guia é direta: limpeza a cada 3 meses, com água fria, detergente neutro e escova macia. Nada de cloro ou produtos abrasivos.",
+      "Neste guia, reunimos a manutenção completa: como limpar cada tipo de lona, o que observar na estrutura, a durabilidade esperada de cada material e quando vale trocar só a lona em vez do toldo inteiro.",
+    ],
+    sections: [
+      {
+        heading: "Limpeza da lona: a cada 3 meses, do jeito certo",
+        paragraphs: [
+          "A limpeza da lona é simples e deve ser feita a cada 3 meses: água fria, detergente neutro e escova macia. Enxágue bem para não deixar resíduo de detergente e deixe a lona secar aberta antes de recolher o toldo retrátil — recolher a lona molhada favorece mofo e manchas.",
+          "Nunca use cloro, água sanitária ou produtos abrasivos: eles atacam o tratamento da lona, desbotam a cor e encurtam a vida útil do material. Escovas duras e jatos de alta pressão de perto também podem danificar a trama da lona e as costuras.",
+        ],
+        list: [
+          "Frequência: a cada 3 meses",
+          "Produtos: água fria e detergente neutro",
+          "Ferramenta: escova macia, sem esfregar com força",
+          "Nunca: cloro, produtos abrasivos ou escova dura",
+          "Depois: enxaguar bem e secar com a lona aberta",
+        ],
+      },
+      {
+        heading: "Quanto tempo dura cada lona e a estrutura",
+        paragraphs: [
+          "A durabilidade publicada neste guia é: lonas vinílicas Sansuy duram de 5 a 8 anos, lonas acrílicas importadas de 8 a 12 anos e estruturas metálicas mais de 20 anos. A cobertura em policarbonato tem garantia de até 10 anos, conforme o material.",
+          "Ou seja: na maioria dos casos, a estrutura sobrevive a duas ou três lonas. Por isso a manutenção preventiva — limpeza regular e inspeção das fixações — é o que separa um toldo que dura décadas de um que precisa ser refeito inteiro.",
+        ],
+      },
+      {
+        heading: "O que inspecionar na estrutura e na fixação",
+        paragraphs: [
+          "A cada limpeza, aproveite para olhar a estrutura: parafusos e fixações firmes na parede, braços articulados abrindo e fechando sem travar, costuras da lona íntegras e escoamento da água sem empoçar sobre a cobertura. Em Curitiba, o vento forte é o maior teste da fixação — qualquer folga deve ser corrigida antes que vire dano.",
+          "Se o toldo é retrátil, recolha a lona em ventos muito fortes: a lona aberta funciona como uma vela e força os braços e a fixação. Esse cuidado simples evita o reparo mais comum dos toldos retráteis.",
+        ],
+        list: [
+          "Fixações e parafusos firmes, sem folga na parede",
+          "Braços articulados abrindo e fechando sem travar",
+          "Costuras da lona íntegras, sem rasgos nas bordas",
+          "Água escoando sem empoçar sobre a cobertura",
+          "Lona recolhida em ventos muito fortes",
+        ],
+      },
+      {
+        heading: "Lona desbotada ou rasgada: trocar só a lona",
+        paragraphs: [
+          "Quando a lona chega ao fim da vida útil, nem sempre é preciso trocar o toldo inteiro: se a estrutura antiga de ferro ou alumínio está em boas condições, é possível trocar apenas a lona desbotada ou rasgada por uma nova, com economia de até 50% sobre um toldo novo. Detalhamos os sinais e a conta no artigo sobre [troca de lona de toldo em Curitiba](/blog/troca-de-lona-de-toldo-em-curitiba-quando-trocar).",
+          "Para empresas e comércios, a troca de lona também é a hora de atualizar a logomarca impressa na fachada, como mostramos no guia do [toldo para fachada comercial com logomarca](/blog/toldo-para-fachada-comercial-com-logomarca-curitiba).",
+        ],
+      },
+      {
+        heading: "Atendimento em Curitiba e na região metropolitana",
+        paragraphs: [
+          "As empresas listadas neste guia atendem Curitiba inteira — do Centro ao Pinheirinho, do Batel ao Boqueirão, no Água Verde, no Portão, no CIC e no Santa Felicidade — e as cidades da região metropolitana, como São José dos Pinhais, Colombo, Pinhais, Araucária e Campo Largo. Cada empresa responde pelo próprio orçamento, prazo e garantia.",
+          "Se o seu toldo está na varanda, veja também o guia [toldo para varanda em Curitiba: retrátil ou fixo](/blog/toldo-para-varanda-em-curitiba-retratil-ou-fixo); se ele cobre a área gourmet, o guia do [toldo para área gourmet e churrasqueira](/blog/toldo-para-area-gourmet-e-churrasqueira-curitiba) traz os cuidados de uso desse espaço.",
+        ],
+      },
+      {
+        heading: "Quando chamar a empresa em vez de fazer sozinho",
+        paragraphs: [
+          "Limpeza e inspeção visual você faz em casa. Já folga na fixação, braço articulado travando, lona rasgada ou estrutura com ferrugem pedem avaliação profissional: envie fotos do problema pelo WhatsApp e a empresa orienta se é reparo, troca de lona ou um toldo novo — com os preços de referência do artigo [quanto custa um toldo em Curitiba](/blog/quanto-custa-toldo-em-curitiba-preco-m2).",
+          "A visita técnica é gratuita e sem compromisso. Dúvidas gerais sobre modelos, preços e prazos estão reunidas na [página de perguntas frequentes](/faq).",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "De quanto em quanto tempo devo limpar o toldo?",
+        a: "A cada 3 meses, com água fria, detergente neutro e escova macia. Enxágue bem e deixe a lona secar aberta antes de recolher o toldo retrátil.",
+      },
+      {
+        q: "Posso usar cloro ou água sanitária na lona do toldo?",
+        a: "Não. Nunca use cloro ou produtos abrasivos na lona: eles atacam o tratamento do material, desbotam a cor e encurtam a vida útil. O correto é água fria com detergente neutro e escova macia.",
+      },
+      {
+        q: "Quanto tempo dura a lona de um toldo em Curitiba?",
+        a: "Lonas vinílicas Sansuy duram de 5 a 8 anos e lonas acrílicas importadas de 8 a 12 anos. As estruturas metálicas duram mais de 20 anos, e a cobertura em policarbonato tem garantia de até 10 anos, conforme o material.",
+      },
+      {
+        q: "Vale a pena trocar só a lona do toldo antigo?",
+        a: "Se a estrutura metálica antiga está em boas condições, trocar apenas a lona desbotada ou rasgada sai com economia de até 50% sobre um toldo novo, conforme a referência publicada neste guia.",
+      },
+      {
+        q: "Preciso recolher o toldo retrátil no vento forte?",
+        a: "Sim. Em ventos muito fortes, recolha a lona: aberta, ela funciona como uma vela e força os braços articulados e a fixação na parede.",
+      },
+    ],
+  },
 ];
 
 export const getBlogPost = (slug: string) =>
