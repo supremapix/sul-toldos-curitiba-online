@@ -974,6 +974,200 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "toldo-para-piscina-em-curitiba-retratil-ou-fixo",
+    title: "Toldo para piscina em Curitiba: retrátil ou fixo?",
+    description:
+      "Toldo para piscina em Curitiba: retrátil manual a partir de R$ 250/m², automático R$ 380/m² e policarbonato R$ 240/m². Sombra sem fechar a área da piscina.",
+    date: "2026-12-11",
+    dateLabel: "11 de dezembro de 2026",
+    cover: "/assets/blog/capa-toldo-piscina-curitiba.svg",
+    coverAlt:
+      "Piscina residencial em Curitiba com toldo retrátil articulado de lona bege sobre espreguiçadeiras de madeira — Toldos em Curitiba, (41) 99800-0366",
+    intro: [
+      "Quem tem piscina em Curitiba conhece o dilema: no verão, o sol forte sobre o deque afasta todo mundo da área externa justamente nas horas de maior uso; no resto do ano, a chuva e o vento deixam espreguiçadeiras, mesa e piso molhados e sujos. O toldo certo resolve os dois problemas sem transformar a piscina em um ambiente fechado.",
+      "Neste guia, mostramos qual modelo combina com a área da piscina — retrátil articulado, cobertura em policarbonato ou toldo fixo — com os preços de referência publicados neste guia. Para a comparação geral entre os sistemas, veja também [toldo retrátil ou fixo: qual escolher em Curitiba](/blog/toldo-retratil-ou-fixo-qual-escolher-curitiba).",
+    ],
+    sections: [
+      {
+        heading: "O que a área da piscina pede em Curitiba",
+        paragraphs: [
+          "A sombra ideal na piscina cobre o deque, as espreguiçadeiras e a área de descanso — não necessariamente a lâmina d'água inteira. Muita gente prefere manter parte da piscina ao sol para aquecer a água e criar sombra só onde as pessoas ficam fora dela. Por isso, antes de comparar modelos, defina o que você quer sombrear: o entorno, metade da piscina ou a área toda.",
+          "Também entram na conta a parede disponível para fixação, a altura livre sobre o deque e o escoamento da água da chuva, que não deve cair em cascata sobre quem está na borda. Tudo isso é conferido na visita técnica gratuita, com medição sob medida.",
+        ],
+        list: [
+          "Sombra sobre o deque e as espreguiçadeiras nas horas de sol direto",
+          "Sol livre sobre parte da água, se você quer ajudar a aquecer a piscina",
+          "Proteção da chuva para móveis e piso do entorno",
+          "Fixação sob medida na parede ou em estrutura própria",
+        ],
+      },
+      {
+        heading: "Toldo retrátil articulado: sombra quando você quer",
+        paragraphs: [
+          "O toldo retrátil articulado é o modelo mais pedido para áreas de piscina em Curitiba: aberto, ele cria uma faixa ampla de sombra sobre o deque e protege os móveis da chuva; recolhido, devolve o céu aberto para quem quer tomar sol e para a água aquecer. É a mesma lógica que funciona na [área gourmet e churrasqueira](/blog/toldo-para-area-gourmet-e-churrasqueira-curitiba), aplicada ao entorno da piscina.",
+          "Os retráteis manuais partem de R$ 250/m² e os automáticos partem de R$ 380/m², conforme os valores de referência deste guia. O preço final varia de acordo com as dimensões, o material da lona e a fixação necessária — por isso o orçamento sob medida é indispensável.",
+        ],
+        list: [
+          "Melhor para: deque, espreguiçadeiras e área de descanso da piscina",
+          "Vantagem: abre e fecha conforme o sol, a chuva e o uso do espaço",
+          "Material: lona acrílica ou vinílica, braços articulados",
+          "Preço de referência: manual a partir de R$ 250/m²; automático a partir de R$ 380/m²",
+        ],
+      },
+      {
+        heading: "Cobertura em policarbonato e toldo fixo na piscina",
+        paragraphs: [
+          "Quando a área da piscina é usada o ano inteiro — como espaço de convivência coberto, por exemplo — a cobertura permanente faz mais sentido. A cobertura em policarbonato, a partir de R$ 240/m², protege da chuva mantendo a luz natural, com proteção UV, sem escurecer o ambiente. A escolha entre os tipos de chapa está detalhada no artigo [policarbonato alveolar ou compacto: qual escolher](/blog/policarbonato-alveolar-ou-compacto-qual-escolher-curitiba).",
+          "Já o toldo fixo em lona vinílica, a partir de R$ 220/m², entrega sombra total e proteção contínua pelo menor investimento por metro quadrado — uma boa opção para cobrir só o deque ou um pergolado ao lado da piscina. Para fechar as laterais contra vento e chuva, o fechamento vertical em PVC cristal parte de R$ 220/m², como mostramos no guia do [fechamento vertical em PVC cristal em Curitiba](/blog/fechamento-vertical-pvc-cristal-em-curitiba).",
+        ],
+        list: [
+          "Cobertura em policarbonato: a partir de R$ 240/m² — chuva fora, luz natural dentro",
+          "Toldo fixo em lona vinílica: a partir de R$ 220/m² — sombra total, proteção contínua",
+          "Fechamento vertical em PVC cristal: a partir de R$ 220/m² — vento e chuva sem fechar a vista",
+        ],
+      },
+      {
+        heading: "Cuidados com a lona perto da piscina",
+        paragraphs: [
+          "O ambiente da piscina pede atenção redobrada à manutenção: umidade constante e respingos com cloro aceleram o desgaste se a lona ficar suja. A rotina publicada neste guia continua valendo — limpeza a cada 3 meses, com água fria, detergente neutro e escova macia, nunca cloro ou produtos abrasivos — e está detalhada no guia de [manutenção e limpeza de toldo em Curitiba](/blog/manutencao-e-limpeza-de-toldo-em-curitiba).",
+          "A durabilidade de referência é: lonas vinílicas Sansuy de 5 a 8 anos, lonas acrílicas importadas de 8 a 12 anos e estruturas metálicas por mais de 20 anos. Em ventos muito fortes, recolha a lona do toldo retrátil: aberta, ela funciona como uma vela e força os braços e a fixação.",
+        ],
+      },
+      {
+        heading: "Atendimento em Curitiba e na região metropolitana",
+        paragraphs: [
+          "As empresas listadas neste guia atendem Curitiba inteira — do Centro ao Pinheirinho, do Batel ao Boqueirão, no Água Verde, no Portão, no CIC e no Santa Felicidade — e as cidades da região metropolitana, como São José dos Pinhais, Colombo, Pinhais, Araucária e Campo Largo. Cada empresa responde pelo próprio orçamento, prazo e garantia, então compare as propostas com os mesmos itens incluídos.",
+        ],
+      },
+      {
+        heading: "Como pedir o orçamento da área da piscina",
+        paragraphs: [
+          "O primeiro passo não precisa de visita: envie fotos da piscina e do deque, com as medidas aproximadas da área que você quer sombrear, pelo WhatsApp. Com isso, a empresa consegue dizer se o projeto é viável, qual modelo faz sentido e qual é a faixa de preço. Veja os valores completos no artigo [quanto custa um toldo em Curitiba](/blog/quanto-custa-toldo-em-curitiba-preco-m2).",
+          "Depois, confirme na visita técnica gratuita o que está incluído no valor: estrutura, fixação, arremates e escoamento da água. Peça que a proposta diga o tipo de lona e os prazos separados para medição, fabricação e montagem. Dúvidas gerais estão reunidas na [página de perguntas frequentes](/faq).",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Qual é o melhor toldo para área de piscina em Curitiba?",
+        a: "O toldo retrátil articulado é o mais pedido: aberto, ele cria sombra sobre o deque e as espreguiçadeiras e protege os móveis da chuva; recolhido, devolve o céu aberto para tomar sol e aquecer a água. Os manuais partem de R$ 250/m² e os automáticos de R$ 380/m², conforme a referência publicada neste guia.",
+      },
+      {
+        q: "Quanto custa cobrir a área da piscina em Curitiba?",
+        a: "Os valores de referência deste guia são: toldo fixo em lona vinílica a partir de R$ 220/m², cobertura em policarbonato a partir de R$ 240/m², retrátil manual a partir de R$ 250/m² e retrátil automático a partir de R$ 380/m². O preço final varia conforme dimensões, material e fixação.",
+      },
+      {
+        q: "O toldo precisa cobrir a piscina inteira?",
+        a: "Não necessariamente. Muita gente prefere sombrear só o deque e a área de descanso, mantendo parte da água ao sol para ajudar no aquecimento. A área ideal de sombra é definida na visita técnica gratuita, com medição sob medida.",
+      },
+      {
+        q: "A lona do toldo estraga com o cloro da piscina?",
+        a: "A umidade e os respingos pedem manutenção em dia: limpeza a cada 3 meses, com água fria, detergente neutro e escova macia, nunca cloro ou produtos abrasivos. Lonas vinílicas Sansuy duram de 5 a 8 anos e lonas acrílicas importadas de 8 a 12 anos.",
+      },
+      {
+        q: "A visita técnica para medir a área da piscina é gratuita?",
+        a: "Sim, a visita técnica é gratuita e sem compromisso. Antes dela, envie fotos da piscina e as medidas aproximadas da área que você quer sombrear para a empresa avaliar a viabilidade e a faixa de preço.",
+      },
+    ],
+  },
+  {
+    slug: "toldo-para-sacada-de-apartamento-em-curitiba",
+    title: "Toldo para sacada de apartamento em Curitiba: guia",
+    description:
+      "Toldo para sacada de apartamento em Curitiba: retrátil manual a partir de R$ 250/m² e automático R$ 380/m². Condomínio, fixação, vento e o modelo certo.",
+    date: "2026-12-11",
+    dateLabel: "11 de dezembro de 2026",
+    cover: "/assets/blog/capa-toldo-sacada-apartamento-curitiba.svg",
+    coverAlt:
+      "Sacada de apartamento em Curitiba com toldo retrátil articulado listrado sobre mesa redonda e cadeiras, vista da cidade ao fundo — Toldos em Curitiba, (41) 99800-0366",
+    intro: [
+      "A sacada é o espaço mais disputado do apartamento em Curitiba — e também o mais exposto: sol direto que esquenta a sala, chuva de vento que molha tudo e, nos andares altos, rajadas que pedem cuidado redobrado. O toldo certo transforma a sacada em área de uso o ano inteiro, sem fechar a vista.",
+      "Neste guia, mostramos qual modelo funciona na sacada de apartamento, o que conferir com o condomínio antes de instalar e os preços de referência publicados neste guia. Se a sua sacada funciona como varanda da casa, veja também o guia [toldo para varanda em Curitiba: retrátil ou fixo](/blog/toldo-para-varanda-em-curitiba-retratil-ou-fixo).",
+    ],
+    sections: [
+      {
+        heading: "Antes de tudo: condomínio e fachada",
+        paragraphs: [
+          "Em apartamento, o primeiro passo não é escolher a lona — é conferir as regras do condomínio. Muitos prédios têm padrão definido para a fachada: cor da lona, modelo permitido e até a proibição de alterações visíveis de fora. Instalar sem essa conferência pode gerar notificação e obrigação de retirar o toldo.",
+          "Com a autorização do condomínio em mãos, a empresa avalia na visita técnica gratuita a parede de fixação, a altura livre e o avanço possível da lona sem invadir a área do vizinho de baixo. Leve as regras do condomínio para essa conversa: elas definem o que pode ser instalado.",
+        ],
+        list: [
+          "Confira o regimento interno e o padrão de fachada do condomínio",
+          "Verifique se há cor ou modelo de lona definidos pelo prédio",
+          "Confirme a parede de fixação e a altura livre da sacada",
+          "Defina o avanço da lona sem invadir a sacada do vizinho",
+        ],
+      },
+      {
+        heading: "Toldo retrátil articulado: o modelo da sacada",
+        paragraphs: [
+          "O toldo retrátil articulado é o modelo mais instalado em sacadas de apartamento em Curitiba: aberto, cria sombra sobre a mesa e as cadeiras e protege a sacada da chuva; recolhido, devolve a vista livre e a luz natural para a sala. Como ele se recolhe junto à parede, é também o modelo que menos altera a fachada quando fechado — ponto importante para a aprovação do condomínio.",
+          "Os retráteis manuais partem de R$ 250/m² e os automáticos partem de R$ 380/m², conforme os valores de referência deste guia. O preço final varia de acordo com as dimensões, o material da lona e a fixação necessária — por isso o orçamento sob medida é indispensável.",
+        ],
+        list: [
+          "Melhor para: sacadas de apartamento e varandas com vista livre",
+          "Vantagem: recolhe junto à parede e devolve a vista e a luz natural",
+          "Material: lona acrílica ou vinílica, braços articulados",
+          "Preço de referência: manual a partir de R$ 250/m²; automático a partir de R$ 380/m²",
+        ],
+      },
+      {
+        heading: "Vento nos andares altos: o cuidado principal",
+        paragraphs: [
+          "Quanto mais alto o andar, mais forte o vento sobre a sacada — e a lona aberta funciona como uma vela, forçando os braços articulados e a fixação na parede. A regra de uso é simples: em ventos muito fortes, recolha o toldo. Esse cuidado, somado à fixação correta conferida na visita técnica, evita o reparo mais comum dos toldos retráteis.",
+          "A manutenção também é simples e está detalhada no guia de [manutenção e limpeza de toldo em Curitiba](/blog/manutencao-e-limpeza-de-toldo-em-curitiba): limpeza da lona a cada 3 meses, com água fria, detergente neutro e escova macia, nunca cloro ou produtos abrasivos. A durabilidade de referência é de 5 a 8 anos para lonas vinílicas Sansuy e de 8 a 12 anos para lonas acrílicas importadas.",
+        ],
+      },
+      {
+        heading: "E o toldo fixo ou o fechamento da sacada?",
+        paragraphs: [
+          "O toldo fixo em lona vinílica, a partir de R$ 220/m², entrega sombra total e proteção contínua pelo menor investimento por metro quadrado — mas, por ser permanente, altera a fachada o tempo todo e costuma enfrentar mais restrições de condomínio em sacadas. Ele aparece mais em coberturas de terraço e áreas privativas, como mostramos na comparação [toldo retrátil ou fixo: qual escolher em Curitiba](/blog/toldo-retratil-ou-fixo-qual-escolher-curitiba).",
+          "Para vento e chuva lateral sem fechar a vista, o fechamento vertical em PVC cristal parte de R$ 220/m² e pode complementar o toldo retrátil nas noites frias de Curitiba. Veja os detalhes no artigo [fechamento vertical em PVC cristal em Curitiba](/blog/fechamento-vertical-pvc-cristal-em-curitiba).",
+        ],
+        list: [
+          "Toldo retrátil articulado: manual a partir de R$ 250/m²; automático a partir de R$ 380/m²",
+          "Toldo fixo em lona vinílica: a partir de R$ 220/m² — permanente, mais restrição de fachada",
+          "Fechamento vertical em PVC cristal: a partir de R$ 220/m² — vento e chuva sem fechar a vista",
+        ],
+      },
+      {
+        heading: "Atendimento em Curitiba e na região metropolitana",
+        paragraphs: [
+          "As empresas listadas neste guia atendem Curitiba inteira — do Centro ao Pinheirinho, do Batel ao Boqueirão, no Água Verde, no Portão, no CIC e no Santa Felicidade — e as cidades da região metropolitana, como São José dos Pinhais, Colombo, Pinhais, Araucária e Campo Largo. Cada empresa responde pelo próprio orçamento, prazo e garantia, então compare as propostas com os mesmos itens incluídos.",
+        ],
+      },
+      {
+        heading: "Como pedir o orçamento da sacada",
+        paragraphs: [
+          "O primeiro passo não precisa de visita: envie fotos da sacada e as medidas aproximadas pelo WhatsApp, junto com as regras do condomínio para a fachada, se houver. Com isso, a empresa consegue dizer se o projeto é viável, qual modelo faz sentido e qual é a faixa de preço. Veja os valores completos no artigo [quanto custa um toldo em Curitiba](/blog/quanto-custa-toldo-em-curitiba-preco-m2).",
+          "Depois, confirme na visita técnica gratuita o que está incluído no valor: estrutura, fixação, arremates e escoamento da água. Peça que a proposta diga o tipo de lona e os prazos separados para medição, fabricação e montagem. Dúvidas gerais estão reunidas na [página de perguntas frequentes](/faq).",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Qual é o melhor toldo para sacada de apartamento em Curitiba?",
+        a: "O toldo retrátil articulado é o mais instalado: aberto, cria sombra e protege da chuva; recolhido junto à parede, devolve a vista livre e altera menos a fachada. Os manuais partem de R$ 250/m² e os automáticos de R$ 380/m², conforme a referência publicada neste guia.",
+      },
+      {
+        q: "Preciso de autorização do condomínio para instalar toldo na sacada?",
+        a: "Confira antes o regimento interno e o padrão de fachada do condomínio: muitos prédios definem cor e modelo de lona permitidos, e instalar sem essa conferência pode gerar notificação e obrigação de retirar o toldo.",
+      },
+      {
+        q: "Quanto custa um toldo para sacada em Curitiba?",
+        a: "Os valores de referência deste guia são: retrátil manual a partir de R$ 250/m², retrátil automático a partir de R$ 380/m², toldo fixo em lona vinílica a partir de R$ 220/m² e fechamento vertical em PVC cristal a partir de R$ 220/m². O preço final varia conforme dimensões, material e fixação.",
+      },
+      {
+        q: "O toldo da sacada aguenta o vento dos andares altos?",
+        a: "Com a fixação correta, conferida na visita técnica gratuita, sim — mas a regra de uso é recolher a lona em ventos muito fortes: aberta, ela funciona como uma vela e força os braços articulados e a fixação na parede.",
+      },
+      {
+        q: "A visita técnica para medir a sacada é gratuita?",
+        a: "Sim, a visita técnica é gratuita e sem compromisso. Antes dela, envie fotos da sacada, as medidas aproximadas e as regras do condomínio para a fachada, se houver.",
+      },
+    ],
+  },
 ];
 
 export const getBlogPost = (slug: string) =>
