@@ -1168,6 +1168,198 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "cobertura-para-terraco-em-curitiba-policarbonato-ou-lona",
+    title: "Cobertura para terraço em Curitiba: policarbonato ou lona?",
+    description:
+      "Cobertura para terraço em Curitiba: policarbonato a partir de R$ 240/m², toldo fixo R$ 220/m² e retrátil R$ 250/m². Luz natural, chuva, vento e o modelo certo.",
+    date: "2026-12-12",
+    dateLabel: "12 de dezembro de 2026",
+    cover: "/assets/blog/capa-cobertura-terraco-curitiba.svg",
+    coverAlt:
+      "Terraço residencial em Curitiba com cobertura fixa de policarbonato translúcido sobre mesa de jantar externa e plantas — Toldos em Curitiba, (41) 99800-0366",
+    intro: [
+      "O terraço é o espaço que mais sofre com o clima de Curitiba: sol forte no meio do dia, chuva que chega sem avisar e vento que varre a área descoberta. Sem cobertura, mesa, cadeiras e plantas ficam expostas — e o terraço, que deveria ser a área de convivência da casa, passa boa parte do ano sem uso.",
+      "Neste guia, comparamos as três soluções mais instaladas em terraços de Curitiba — cobertura em policarbonato, toldo fixo em lona e toldo retrátil articulado — com os preços de referência publicados neste guia, para você escolher pelo uso real do espaço. Se o seu espaço é uma sacada, veja também [toldo para sacada de apartamento em Curitiba](/blog/toldo-para-sacada-de-apartamento-em-curitiba).",
+    ],
+    sections: [
+      {
+        heading: "Policarbonato: luz natural o dia inteiro no terraço",
+        paragraphs: [
+          "A cobertura em policarbonato é a escolha mais comum para terraços que precisam continuar claros: ela protege da chuva e filtra o sol direto sem escurecer o ambiente — ponto importante em Curitiba, onde os dias nublados são frequentes e a luz natural faz diferença dentro de casa também.",
+          "Existem dois tipos de chapa: o policarbonato compacto, maciço, e o alveolar, com canais internos. A escolha não depende só da aparência: compare cor, transparência, espessura e fabricante em cada proposta, como detalhamos no artigo [policarbonato alveolar ou compacto: qual escolher](/blog/policarbonato-alveolar-ou-compacto-qual-escolher-curitiba). As coberturas em policarbonato partem de R$ 240/m², conforme a referência publicada neste guia.",
+        ],
+        list: [
+          "Melhor para: terraços, áreas de convivência e espaços que precisam de luz natural",
+          "Vantagem: protege da chuva sem escurecer o ambiente",
+          "Material: chapas de policarbonato compacto ou alveolar sobre estrutura metálica",
+          "Preço de referência: a partir de R$ 240/m²",
+        ],
+      },
+      {
+        heading: "Toldo fixo em lona: sombra total pelo menor investimento",
+        paragraphs: [
+          "O toldo fixo em lona vinílica entrega sombra total e proteção contínua sobre o terraço, sem precisar abrir ou fechar nada. É o modelo indicado para quem usa o espaço todos os dias e quer a área sempre coberta — mesa de refeições, área de estar externa ou espaço de trabalho ao ar livre.",
+          "Os toldos fixos partem de R$ 220/m², o menor investimento por metro quadrado entre as opções deste guia. A contrapartida é a luz: a lona bloqueia o sol e também a claridade, então o ambiente fica mais sombreado nos dias nublados. A durabilidade de referência é de 5 a 8 anos para lonas vinílicas Sansuy e de 8 a 12 anos para lonas acrílicas importadas.",
+        ],
+        list: [
+          "Melhor para: terraços de uso diário que precisam de sombra total",
+          "Vantagem: proteção contínua, sem operação, menor preço por m²",
+          "Material: lona vinílica ou acrílica, estrutura em aço galvanizado ou alumínio",
+          "Preço de referência: a partir de R$ 220/m²",
+        ],
+      },
+      {
+        heading: "Toldo retrátil: céu aberto quando você quiser",
+        paragraphs: [
+          "O toldo retrátil articulado é para quem quer as duas coisas: sombra e proteção quando o sol aperta ou a chuva chega, e céu aberto para aproveitar a noite e os dias bonitos. Aberto, cobre o terraço; recolhido junto à parede, devolve a vista e a luz natural por completo.",
+          "Os retráteis manuais partem de R$ 250/m² e os automáticos partem de R$ 380/m². Em terraços de andares altos, a regra de uso é a mesma das sacadas: em ventos muito fortes, recolha a lona, porque aberta ela funciona como uma vela e força os braços articulados e a fixação. Compare os modelos no guia [toldo retrátil ou fixo: qual escolher em Curitiba](/blog/toldo-retratil-ou-fixo-qual-escolher-curitiba).",
+        ],
+        list: [
+          "Melhor para: terraços de lazer, área gourmet e quem quer céu aberto",
+          "Vantagem: abre e fecha conforme o clima e o uso",
+          "Material: lona acrílica ou vinílica, braços articulados",
+          "Preço de referência: manual a partir de R$ 250/m²; automático a partir de R$ 380/m²",
+        ],
+      },
+      {
+        heading: "Chuva, escoamento e fixação: o que conferir no projeto",
+        paragraphs: [
+          "Em qualquer modelo, o projeto do terraço precisa resolver três pontos: a inclinação para a água escoar sem acumular sobre a cobertura, o destino dessa água (calha e condutor, sem despejar no vizinho de baixo) e a fixação na parede ou na laje, conferida na visita técnica gratuita.",
+          "Peça que a proposta diga, item a item, o que está incluído: estrutura, chapas ou lona, fixação, arremates e escoamento da água. É essa comparação com os mesmos itens que separa um orçamento barato de um orçamento completo. Veja os valores reunidos no artigo [quanto custa um toldo em Curitiba](/blog/quanto-custa-toldo-em-curitiba-preco-m2).",
+        ],
+      },
+      {
+        heading: "Atendimento em Curitiba e na região metropolitana",
+        paragraphs: [
+          "As empresas listadas neste guia atendem Curitiba inteira — no Centro, no Batel, no Água Verde, no Portão, no Pinheirinho, no Boqueirão, no CIC e no Santa Felicidade — e as cidades da região metropolitana, como São José dos Pinhais, Colombo, Pinhais, Araucária e Campo Largo. Cada empresa responde pelo próprio orçamento, prazo e garantia, então compare as propostas com os mesmos itens incluídos.",
+          "A manutenção da cobertura segue a rotina simples detalhada no guia de [manutenção e limpeza de toldo em Curitiba](/blog/manutencao-e-limpeza-de-toldo-em-curitiba): limpeza a cada 3 meses, com água fria, detergente neutro e escova macia, nunca cloro ou produtos abrasivos.",
+        ],
+      },
+      {
+        heading: "Como pedir o orçamento da cobertura do terraço",
+        paragraphs: [
+          "O primeiro passo não precisa de visita: envie fotos do terraço e as medidas aproximadas pelo WhatsApp, contando como o espaço é usado — refeições, lazer, plantas, trabalho. Com isso, a empresa consegue dizer qual modelo faz sentido e qual é a faixa de preço.",
+          "Depois, confirme na visita técnica gratuita a fixação, a inclinação e o escoamento da água, e peça os prazos separados para medição, fabricação e montagem. Dúvidas gerais estão reunidas na [página de perguntas frequentes](/faq).",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Qual é a melhor cobertura para terraço em Curitiba?",
+        a: "Depende do uso: policarbonato para manter a luz natural com proteção contra a chuva, toldo fixo em lona para sombra total e uso diário, e toldo retrátil articulado para quem quer céu aberto nos dias bonitos. Os três modelos são comparados neste guia com os preços de referência publicados.",
+      },
+      {
+        q: "Quanto custa cobrir um terraço em Curitiba?",
+        a: "Os valores de referência deste guia são: cobertura em policarbonato a partir de R$ 240/m², toldo fixo em lona vinílica a partir de R$ 220/m², toldo retrátil manual a partir de R$ 250/m² e automático a partir de R$ 380/m². O preço final varia conforme dimensões, material e fixação.",
+      },
+      {
+        q: "A cobertura de policarbonato escurece o terraço?",
+        a: "Não: o policarbonato é translúcido e protege da chuva filtrando o sol direto sem fechar a luz natural — por isso é a escolha mais comum em terraços que precisam continuar claros nos dias nublados de Curitiba.",
+      },
+      {
+        q: "O toldo retrátil do terraço aguenta vento forte?",
+        a: "Com a fixação correta, conferida na visita técnica gratuita, sim — mas a regra de uso é recolher a lona em ventos muito fortes: aberta, ela funciona como uma vela e força os braços articulados e a fixação na parede.",
+      },
+      {
+        q: "A visita técnica para medir o terraço é gratuita?",
+        a: "Sim, a visita técnica é gratuita e sem compromisso. Antes dela, envie fotos do terraço e as medidas aproximadas pelo WhatsApp para a empresa indicar o modelo e a faixa de preço.",
+      },
+    ],
+  },
+  {
+    slug: "cortina-de-lona-fechamento-lateral-em-curitiba",
+    title: "Cortina de lona em Curitiba: fechamento lateral completo",
+    description:
+      "Cortina de lona em Curitiba para fechar a lateral de restaurantes e varandas: vento, chuva e privacidade. Compare com PVC cristal a partir de R$ 220/m².",
+    date: "2026-12-12",
+    dateLabel: "12 de dezembro de 2026",
+    cover: "/assets/blog/capa-cortina-lona-curitiba.svg",
+    coverAlt:
+      "Restaurante em Curitiba com cortina de lona vinílica fechando a lateral da área de mesas externas sob toldo retrátil, araucárias ao fundo — Toldos em Curitiba, (41) 99800-0366",
+    intro: [
+      "O toldo cobre por cima, mas quem usa área externa em Curitiba sabe: o problema muitas vezes vem de lado. Vento frio, chuva de vento e poeira da rua entram pela lateral aberta e esvaziam mesas de restaurante, varandas e garagens — mesmo com a cobertura perfeita sobre a cabeça.",
+      "A cortina de lona é o fechamento lateral que resolve isso: uma lona vertical sob medida que fecha o vão, protege contra vento e chuva lateral e ainda garante privacidade. Neste guia, mostramos onde ela funciona, quando vale mais que o PVC cristal e como pedir o orçamento. Para fechar mantendo a vista, veja também [fechamento vertical em PVC cristal em Curitiba](/blog/fechamento-vertical-pvc-cristal-em-curitiba).",
+    ],
+    sections: [
+      {
+        heading: "Onde a cortina de lona funciona melhor",
+        paragraphs: [
+          "A cortina de lona aparece em três situações clássicas em Curitiba: a lateral da área de mesas de bares e restaurantes, que precisa continuar atendendo nas noites frias; a varanda ou área gourmet residencial exposta ao vento; e a garagem ou área de serviço que precisa de proteção lateral sem obra de alvenaria.",
+          "Nos três casos, a lógica é a mesma do toldo: fechamento sob medida, sem obra, que pode ser aberto quando o clima ajuda. Para restaurantes, ela trabalha junto com o toldo retrátil — a combinação que expande o salão sem construção, como mostramos no guia [toldo para fachada comercial com logomarca](/blog/toldo-para-fachada-comercial-com-logomarca-curitiba).",
+        ],
+        list: [
+          "Restaurantes e bares: lateral da área de mesas protegida do vento e da chuva",
+          "Varandas e áreas gourmet: uso o ano inteiro, com privacidade",
+          "Garagens e áreas de serviço: fechamento lateral sem obra de alvenaria",
+          "Vantagem comum: abre e fecha conforme o clima, sem construção",
+        ],
+      },
+      {
+        heading: "Cortina de lona ou PVC cristal: qual fechar?",
+        paragraphs: [
+          "A diferença é a vista e a luz. A cortina de lona é opaca: bloqueia vento, chuva, sol lateral e olhares — ideal para privacidade e para o sol forte do fim da tarde. O fechamento em PVC cristal é transparente: protege do vento e da chuva mantendo a visibilidade e a luz natural, e parte de R$ 220/m², conforme a referência publicada neste guia.",
+          "Muitos projetos combinam os dois: PVC cristal na frente, para o cliente ver a rua, e cortina de lona na lateral mais exposta ao vento. A escolha certa depende da orientação do espaço — de onde vêm o vento e o sol — e isso a empresa avalia na visita técnica gratuita.",
+        ],
+        list: [
+          "Cortina de lona: opaca — privacidade, bloqueio de sol lateral e de vento",
+          "PVC cristal: transparente — proteção com vista e luz natural, a partir de R$ 220/m²",
+          "Combinação comum: PVC na frente e lona na lateral exposta",
+          "Orçamento da cortina: sob medida, conforme dimensões, lona e fixação",
+        ],
+      },
+      {
+        heading: "Material, fixação e durabilidade",
+        paragraphs: [
+          "A cortina é confeccionada em lona vinílica ou acrílica, a mesma família de materiais dos toldos fixos e retráteis. A durabilidade de referência é de 5 a 8 anos para lonas vinílicas Sansuy e de 8 a 12 anos para lonas acrílicas importadas, com a manutenção simples de limpeza a cada 3 meses — água fria, detergente neutro e escova macia, nunca cloro ou produtos abrasivos, como detalha o guia de [manutenção e limpeza de toldo em Curitiba](/blog/manutencao-e-limpeza-de-toldo-em-curitiba).",
+          "A fixação precisa ser pensada para o vento: a lona vertical recebe a rajada de frente, então guias, presilhas e arremates inferiores fazem diferença no resultado. Peça que a proposta descreva como a cortina abre, como trava fechada e o que está incluído no valor.",
+        ],
+      },
+      {
+        heading: "Quanto custa fechar a lateral em Curitiba?",
+        paragraphs: [
+          "A cortina de lona é orçada sob medida: o valor depende das dimensões do vão, do tipo de lona, do sistema de abertura e da fixação necessária — por isso este guia não publica um preço fechado para ela. Como referência de comparação, o fechamento vertical em PVC cristal parte de R$ 220/m² e o toldo fixo em lona vinílica parte de R$ 220/m², conforme os valores publicados neste guia.",
+          "Para comparar propostas, peça todas com os mesmos itens: lona, estrutura ou guias, fixação, arremates e instalação. Veja a tabela completa no artigo [quanto custa um toldo em Curitiba](/blog/quanto-custa-toldo-em-curitiba-preco-m2).",
+        ],
+      },
+      {
+        heading: "Atendimento em Curitiba e na região metropolitana",
+        paragraphs: [
+          "As empresas listadas neste guia atendem Curitiba inteira — no Centro, no Batel, no Água Verde, no Portão, no Pinheirinho, no Boqueirão, no CIC e no Santa Felicidade — e as cidades da região metropolitana, como São José dos Pinhais, Colombo, Pinhais, Araucária e Campo Largo. Cada empresa responde pelo próprio orçamento, prazo e garantia.",
+          "Se o espaço também precisa de cobertura por cima, combine a cortina com as soluções dos guias de [toldo para área gourmet e churrasqueira](/blog/toldo-para-area-gourmet-e-churrasqueira-curitiba) e de [cobertura para garagem em Curitiba](/blog/cobertura-para-garagem-em-curitiba-policarbonato-ou-lona).",
+        ],
+      },
+      {
+        heading: "Como pedir o orçamento da cortina de lona",
+        paragraphs: [
+          "Envie pelo WhatsApp fotos do vão aberto e as medidas aproximadas de largura e altura, contando de onde vêm o vento e o sol. Com isso, a empresa indica se a cortina de lona, o PVC cristal ou a combinação dos dois resolve melhor o seu caso, e apresenta a faixa de preço.",
+          "Depois, confirme na visita técnica gratuita a fixação, o sistema de abertura e os prazos separados para medição, fabricação e montagem. Dúvidas gerais estão reunidas na [página de perguntas frequentes](/faq).",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Para que serve a cortina de lona em Curitiba?",
+        a: "Ela fecha a lateral de áreas externas — mesas de restaurantes, varandas, áreas gourmet e garagens — protegendo contra vento, chuva lateral, sol do fim da tarde e olhares, sem obra de alvenaria e podendo ser aberta quando o clima ajuda.",
+      },
+      {
+        q: "Cortina de lona ou PVC cristal: qual é melhor?",
+        a: "A cortina de lona é opaca e garante privacidade e bloqueio de sol lateral; o PVC cristal é transparente e protege mantendo vista e luz natural, a partir de R$ 220/m². Muitos projetos combinam PVC na frente e lona na lateral exposta ao vento.",
+      },
+      {
+        q: "Quanto custa uma cortina de lona sob medida?",
+        a: "O valor é orçado sob medida conforme dimensões do vão, tipo de lona, sistema de abertura e fixação. Como referência, o fechamento em PVC cristal e o toldo fixo em lona vinílica partem de R$ 220/m² neste guia.",
+      },
+      {
+        q: "A cortina de lona aguenta o vento de Curitiba?",
+        a: "Sim, quando o projeto prevê guias, presilhas e arremates inferiores adequados — a lona vertical recebe a rajada de frente, então a fixação conferida na visita técnica gratuita é o ponto principal do fechamento.",
+      },
+      {
+        q: "A visita técnica para medir o fechamento lateral é gratuita?",
+        a: "Sim, a visita técnica é gratuita e sem compromisso. Antes dela, envie fotos do vão e as medidas aproximadas pelo WhatsApp para a empresa indicar a melhor solução e a faixa de preço.",
+      },
+    ],
+  },
 ];
 
 export const getBlogPost = (slug: string) =>
