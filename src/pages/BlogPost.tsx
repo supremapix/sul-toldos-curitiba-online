@@ -99,7 +99,6 @@ const BlogPost = () => {
         title={`${post.title} | Toldos em Curitiba`}
         description={post.description}
         canonical={`https://www.sultoldos.app.br/blog/${post.slug}`}
-        ogImage={`https://www.sultoldos.app.br${post.cover}`}
         structuredData={articleSchema}
       />
       <Helmet>

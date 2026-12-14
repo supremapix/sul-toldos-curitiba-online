@@ -1,0 +1,24 @@
+{
+  "name": "Toldos em Curitiba · Guia de empresas",
+  "short_name": "Toldos Curitiba",
+  "description": "Guia de toldos e coberturas em Curitiba e região metropolitana",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#F4EFE6",
+  "theme_color": "#C8361D",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/favicon.ico",
+      "sizes": "48x48",
+      "type": "image/x-icon"
+    }
+  ]
+}

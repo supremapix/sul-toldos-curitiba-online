@@ -1360,6 +1360,186 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "toldo-para-portaria-de-condominio-em-curitiba",
+    title: "Toldo para portaria de condomínio em Curitiba: guia",
+    description:
+      "Toldo para portaria de condomínio em Curitiba: fixo a partir de R$ 220/m², policarbonato R$ 240/m² e retrátil R$ 250/m². Entrada de pedestres e guarita protegidas.",
+    date: "2026-12-13",
+    dateLabel: "13 de dezembro de 2026",
+    cover: "/assets/blog/capa-toldo-portaria-condominio-curitiba.svg",
+    coverAlt:
+      "Portaria de condomínio em Curitiba com toldo fixo em lona bege protegendo a entrada de pedestres e a guarita, araucárias ao fundo — Toldos em Curitiba, (41) 99800-0366",
+    intro: [
+      "A portaria é o ponto mais usado de qualquer condomínio em Curitiba: moradores, visitantes, entregadores e o porteiro passam por ela o dia inteiro, faça sol ou faça a chuva típica da cidade. Sem cobertura, a entrada de pedestres vira um trecho de calçada molhada, a guarita recebe sol direto e quem espera a liberação do acesso fica exposto.",
+      "Neste guia, mostramos os modelos mais instalados em portarias de condomínios de Curitiba — toldo fixo em lona, cobertura em policarbonato e toldo retrátil — com os preços de referência publicados neste guia. Para a fachada de lojas e comércios, veja também [toldo para fachada comercial com logomarca](/blog/toldo-para-fachada-comercial-com-logomarca-curitiba).",
+    ],
+    sections: [
+      {
+        heading: "Toldo fixo: proteção contínua para a entrada de pedestres",
+        paragraphs: [
+          "O toldo fixo em lona vinílica é o modelo mais comum em portarias porque protege sem precisar de operação: a entrada de pedestres e a frente da guarita ficam cobertas o tempo todo, em qualquer horário e sem depender de alguém abrir ou fechar. Para um ponto de passagem constante, essa simplicidade é a maior vantagem.",
+          "Os toldos fixos partem de R$ 220/m², o menor investimento por metro quadrado entre as opções deste guia. A durabilidade de referência é de 5 a 8 anos para lonas vinílicas Sansuy e de 8 a 12 anos para lonas acrílicas importadas, com limpeza a cada 3 meses.",
+        ],
+        list: [
+          "Melhor para: entrada de pedestres, guarita e área de espera da portaria",
+          "Vantagem: proteção contínua, sem operação e sem manutenção complexa",
+          "Material: lona vinílica ou acrílica, estrutura em aço galvanizado ou alumínio",
+          "Preço de referência: a partir de R$ 220/m²",
+        ],
+      },
+      {
+        heading: "Policarbonato: cobertura clara sem escurecer a guarita",
+        paragraphs: [
+          "Quando a portaria precisa continuar clara — guarita com vidro, câmera de segurança e leitura de documentos no balcão — a cobertura em policarbonato protege da chuva filtrando o sol direto sem escurecer o ambiente. Em Curitiba, com tantos dias nublados, manter a luz natural na portaria faz diferença para quem trabalha nela.",
+          "As coberturas em policarbonato partem de R$ 240/m². A escolha entre chapa compacta e alveolar deve comparar cor, transparência, espessura e fabricante em cada proposta, como detalhamos no artigo [policarbonato alveolar ou compacto: qual escolher](/blog/policarbonato-alveolar-ou-compacto-qual-escolher-curitiba).",
+        ],
+        list: [
+          "Melhor para: guaritas envidraçadas e entradas que precisam de luz natural",
+          "Vantagem: protege da chuva sem escurecer o ambiente",
+          "Material: chapas de policarbonato compacto ou alveolar sobre estrutura metálica",
+          "Preço de referência: a partir de R$ 240/m²",
+        ],
+      },
+      {
+        heading: "Retrátil e cobertura da área de veículos",
+        paragraphs: [
+          "O toldo retrátil articulado aparece em portarias com área de embarque e desembarque, onde o condomínio quer sombra sobre a calçada nos horários de movimento e céu aberto no restante do dia. Os retráteis manuais partem de R$ 250/m² e os automáticos partem de R$ 380/m² — em ventos muito fortes, a regra é recolher a lona.",
+          "Para a entrada de veículos, o projeto precisa respeitar o pé-direito livre da cancela e do portão: a cobertura não pode interferir na abertura nem na altura dos carros. Compare os modelos no guia [toldo retrátil ou fixo: qual escolher em Curitiba](/blog/toldo-retratil-ou-fixo-qual-escolher-curitiba).",
+        ],
+      },
+      {
+        heading: "O que o síndico deve conferir no projeto e na proposta",
+        paragraphs: [
+          "Três pontos decidem o resultado na portaria: a inclinação para a água escoar sem despejar sobre quem passa, a fixação na parede ou na estrutura da guarita conferida na visita técnica gratuita e o acabamento das bordas, que é a parte visível para moradores e visitantes.",
+          "Peça propostas com os mesmos itens — estrutura, lona ou chapas, fixação, arremates, escoamento e instalação — para a assembleia ou o conselho compararem valores equivalentes. Veja a tabela reunida no artigo [quanto custa um toldo em Curitiba](/blog/quanto-custa-toldo-em-curitiba-preco-m2). Se a lateral da portaria também sofre com vento, combine com a [cortina de lona para fechamento lateral](/blog/cortina-de-lona-fechamento-lateral-em-curitiba).",
+        ],
+      },
+      {
+        heading: "Atendimento em Curitiba e na região metropolitana",
+        paragraphs: [
+          "As empresas listadas neste guia atendem condomínios em Curitiba inteira — no Centro, no Batel, no Água Verde, no Portão, no Pinheirinho, no Boqueirão, no CIC e no Santa Felicidade — e nas cidades da região metropolitana, como São José dos Pinhais, Colombo, Pinhais, Araucária e Campo Largo. Cada empresa responde pelo próprio orçamento, prazo e garantia.",
+          "A manutenção segue a rotina simples do guia de [manutenção e limpeza de toldo em Curitiba](/blog/manutencao-e-limpeza-de-toldo-em-curitiba): limpeza a cada 3 meses, com água fria, detergente neutro e escova macia, nunca cloro ou produtos abrasivos.",
+        ],
+      },
+      {
+        heading: "Como pedir o orçamento para a portaria do condomínio",
+        paragraphs: [
+          "O síndico ou a administradora pode começar sem visita: envie fotos da portaria e as medidas aproximadas da entrada pelo WhatsApp, contando o que precisa de cobertura — pedestres, guarita, área de espera ou embarque. Com isso, a empresa indica o modelo e a faixa de preço.",
+          "Depois, confirme na visita técnica gratuita a fixação, a inclinação e o escoamento da água, e peça os prazos separados para medição, fabricação e montagem. Dúvidas gerais estão reunidas na [página de perguntas frequentes](/faq).",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Qual é o melhor toldo para portaria de condomínio?",
+        a: "Para a entrada de pedestres e a guarita, o toldo fixo em lona é o mais usado, por proteger o tempo todo sem operação. O policarbonato é indicado quando a guarita precisa manter a luz natural, e o retrátil, para áreas de embarque com uso em horários específicos.",
+      },
+      {
+        q: "Quanto custa cobrir a portaria de um condomínio em Curitiba?",
+        a: "Os valores de referência deste guia são: toldo fixo em lona vinílica a partir de R$ 220/m², cobertura em policarbonato a partir de R$ 240/m², toldo retrátil manual a partir de R$ 250/m² e automático a partir de R$ 380/m². O preço final varia conforme dimensões, material e fixação.",
+      },
+      {
+        q: "A cobertura pode ficar sobre a entrada de veículos?",
+        a: "Pode, desde que o projeto respeite o pé-direito livre da cancela e do portão e não interfira na abertura. A altura e a fixação são conferidas na visita técnica gratuita antes da fabricação.",
+      },
+      {
+        q: "O toldo da portaria precisa de manutenção?",
+        a: "A rotina é simples: limpeza a cada 3 meses com água fria, detergente neutro e escova macia, nunca cloro ou produtos abrasivos. A durabilidade de referência é de 5 a 8 anos para lonas vinílicas Sansuy e de 8 a 12 anos para lonas acrílicas importadas.",
+      },
+      {
+        q: "A visita técnica para medir a portaria é gratuita?",
+        a: "Sim, a visita técnica é gratuita e sem compromisso. Antes dela, envie fotos da portaria e as medidas aproximadas pelo WhatsApp para a empresa indicar o modelo e a faixa de preço.",
+      },
+    ],
+  },
+  {
+    slug: "toldo-para-food-truck-em-curitiba-retratil",
+    title: "Toldo para food truck em Curitiba: retrátil sob medida",
+    description:
+      "Toldo para food truck em Curitiba: retrátil manual a partir de R$ 250/m² e automático R$ 380/m², fixo R$ 220/m². Sombra para atendimento e mesas, recolhe no transporte.",
+    date: "2026-12-13",
+    dateLabel: "13 de dezembro de 2026",
+    cover: "/assets/blog/capa-toldo-food-truck-curitiba.svg",
+    coverAlt:
+      "Food truck em praça de Curitiba com toldo retrátil articulado aberto sobre a área de atendimento e mesas externas, araucárias ao fundo — Toldos em Curitiba, (41) 99800-0366",
+    intro: [
+      "Quem vende comida na rua em Curitiba conhece o roteiro: sol forte no almoço, chuva que chega no fim da tarde e vento que derruba guardanapo, cardápio e paciência do cliente. No food truck, o toldo não é enfeite — é o que mantém a fila, o balcão de atendimento e as mesas funcionando em qualquer tempo.",
+      "Neste guia, mostramos por que o toldo retrátil articulado é o modelo padrão para food trucks, quando o fixo faz sentido em ponto permanente e os preços de referência publicados neste guia. Para lojas e restaurantes de rua, veja também [toldo para fachada comercial com logomarca](/blog/toldo-para-fachada-comercial-com-logomarca-curitiba).",
+    ],
+    sections: [
+      {
+        heading: "Retrátil articulado: abre no ponto, recolhe no transporte",
+        paragraphs: [
+          "O toldo retrátil articulado é o modelo feito para a operação móvel: aberto, cobre a janela de atendimento, a fila e as primeiras mesas; recolhido junto à lateral do truck, viaja sem ocupar espaço e sem bater em nada. É essa abertura e fechamento rápidos que separam o toldo de food truck de uma cobertura comum.",
+          "Os retráteis manuais partem de R$ 250/m² e os automáticos partem de R$ 380/m², conforme a referência publicada neste guia. Na montagem diária, a regra de uso em Curitiba é clara: em ventos muito fortes, recolha a lona — aberta, ela funciona como uma vela e força os braços articulados e a fixação na lateral do veículo.",
+        ],
+        list: [
+          "Melhor para: food trucks, trailers de comida e pontos móveis de venda",
+          "Vantagem: sombra e proteção no atendimento, recolhido no transporte",
+          "Material: lona acrílica ou vinílica, braços articulados",
+          "Preço de referência: manual a partir de R$ 250/m²; automático a partir de R$ 380/m²",
+        ],
+      },
+      {
+        heading: "Tamanho, projeção e fixação na lateral do truck",
+        paragraphs: [
+          "O projeto começa por duas medidas: o comprimento da lateral de atendimento e a projeção — quanto o toldo avança para fora do truck. Projeção maior cobre mais mesas, mas também recebe mais vento; a empresa avalia esse equilíbrio com o uso real do ponto, se é praça aberta, feira ou estacionamento.",
+          "A fixação na lateral precisa ser conferida no veículo: onde estão os reforços da carroceria, onde passa a janela de atendimento e como a lona recolhida se comporta no deslocamento. Por isso a visita técnica — ou a ida do truck até a empresa — faz parte do orçamento bem feito. Compare os modelos no guia [toldo retrátil ou fixo: qual escolher em Curitiba](/blog/toldo-retratil-ou-fixo-qual-escolher-curitiba).",
+        ],
+      },
+      {
+        heading: "Ponto permanente: quando o fixo ou a cortina entram",
+        paragraphs: [
+          "Food truck que vira ponto permanente — mesmo lugar todos os dias, com mesas fixas — pode combinar o retrátil do atendimento com cobertura fixa sobre a área de mesas. Os toldos fixos em lona vinílica partem de R$ 220/m² e entregam sombra total sem operação.",
+          "Nas noites frias de Curitiba, o fechamento lateral segura o cliente por mais tempo: a [cortina de lona para fechamento lateral](/blog/cortina-de-lona-fechamento-lateral-em-curitiba) protege do vento e o [fechamento vertical em PVC cristal](/blog/fechamento-vertical-pvc-cristal-em-curitiba), a partir de R$ 220/m², protege mantendo a vista da rua.",
+        ],
+      },
+      {
+        heading: "Lona, logomarca e durabilidade no uso diário",
+        paragraphs: [
+          "A lona do food truck trabalha todos os dias, abre e fecha, pega sol, chuva e fumaça da cozinha — por isso o material importa mais que em um toldo residencial. A durabilidade de referência é de 5 a 8 anos para lonas vinílicas Sansuy e de 8 a 12 anos para lonas acrílicas importadas.",
+          "A lona também é mídia: com a logomarca aplicada, o toldo aberto vira a fachada do ponto e aparece em toda foto do cliente. A limpeza segue a rotina de [manutenção e limpeza de toldo em Curitiba](/blog/manutencao-e-limpeza-de-toldo-em-curitiba): a cada 3 meses, água fria, detergente neutro e escova macia, nunca cloro ou produtos abrasivos. Quando a lona cansar, a [troca de lona do toldo](/blog/troca-de-lona-de-toldo-em-curitiba-quando-trocar) renova o conjunto sem trocar a estrutura.",
+        ],
+      },
+      {
+        heading: "Atendimento em Curitiba e na região metropolitana",
+        paragraphs: [
+          "As empresas listadas neste guia atendem Curitiba inteira — no Centro, no Batel, no Água Verde, no Portão, no Pinheirinho, no Boqueirão, no CIC e no Santa Felicidade — e as cidades da região metropolitana, como São José dos Pinhais, Colombo, Pinhais, Araucária e Campo Largo, onde feiras e pontos de food truck também acontecem. Cada empresa responde pelo próprio orçamento, prazo e garantia.",
+          "Veja os valores reunidos no artigo [quanto custa um toldo em Curitiba](/blog/quanto-custa-toldo-em-curitiba-preco-m2) para comparar propostas com os mesmos itens incluídos.",
+        ],
+      },
+      {
+        heading: "Como pedir o orçamento do toldo do food truck",
+        paragraphs: [
+          "Envie pelo WhatsApp fotos da lateral de atendimento do truck e as medidas aproximadas de comprimento e altura, contando onde o ponto funciona — praça, feira, estacionamento ou ponto permanente. Com isso, a empresa indica a projeção adequada e a faixa de preço.",
+          "Depois, confirme a fixação na carroceria e peça os prazos separados para medição, fabricação e montagem. Dúvidas gerais estão reunidas na [página de perguntas frequentes](/faq).",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Qual é o melhor toldo para food truck?",
+        a: "O retrátil articulado: aberto, cobre a janela de atendimento, a fila e as mesas; recolhido junto à lateral, viaja sem ocupar espaço. Os manuais partem de R$ 250/m² e os automáticos de R$ 380/m² neste guia.",
+      },
+      {
+        q: "Quanto custa um toldo para food truck em Curitiba?",
+        a: "Os valores de referência deste guia são: retrátil manual a partir de R$ 250/m², retrátil automático a partir de R$ 380/m² e toldo fixo em lona vinílica a partir de R$ 220/m² para área de mesas em ponto permanente. O preço final varia conforme dimensões, lona e fixação.",
+      },
+      {
+        q: "O toldo do food truck aguenta o vento de Curitiba?",
+        a: "Com a fixação correta na carroceria, sim — mas a regra de uso é recolher a lona em ventos muito fortes: aberta, ela funciona como uma vela e força os braços articulados e a fixação na lateral do veículo.",
+      },
+      {
+        q: "Dá para colocar a logomarca na lona do toldo?",
+        a: "Sim: a lona com logomarca transforma o toldo aberto na fachada do ponto. Informe no orçamento que quer a marca aplicada para a empresa incluir esse item na proposta.",
+      },
+      {
+        q: "Como peço o orçamento do toldo do meu food truck?",
+        a: "Envie fotos da lateral de atendimento e as medidas aproximadas pelo WhatsApp, contando onde o ponto funciona. A empresa indica a projeção adequada e a faixa de preço, e a fixação na carroceria é confirmada antes da fabricação.",
+      },
+    ],
+  },
 ];
 
 export const getBlogPost = (slug: string) =>
