@@ -1540,6 +1540,192 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "toldo-para-loja-de-rua-e-vitrine-em-curitiba",
+    title: "Toldo para loja de rua e vitrine em Curitiba: guia",
+    description:
+      "Toldo para loja de rua e vitrine em Curitiba: fixo a partir de R$ 220/m², retrátil R$ 250/m², policarbonato R$ 240/m². Proteja produtos e clientes do sol.",
+    date: "2026-12-14",
+    dateLabel: "14 de dezembro de 2026",
+    cover: "/assets/blog/capa-toldo-loja-vitrine-curitiba.svg",
+    coverAlt:
+      "Loja de rua em Curitiba com toldo fixo em lona vermelha sobre a vitrine e a calçada, produtos expostos protegidos do sol, araucárias ao fundo — Toldos em Curitiba, (41) 99800-0366",
+    intro: [
+      "Na loja de rua em Curitiba, a vitrine vende antes do vendedor: é ela que faz quem passa pela calçada parar, olhar e entrar. O problema é que o mesmo sol que ilumina a vitrine desbota tecido, esquenta o interior e cria reflexo no vidro — e, quando a chuva típica da cidade chega, a entrada vira um trecho molhado que afasta o cliente.",
+      "Neste guia, mostramos os modelos mais instalados em lojas de rua e vitrines de Curitiba — toldo fixo em lona, retrátil articulado e cobertura em policarbonato — com os preços de referência publicados neste guia. Para a identidade da fachada, veja também [toldo para fachada comercial com logomarca](/blog/toldo-para-fachada-comercial-com-logomarca-curitiba).",
+    ],
+    sections: [
+      {
+        heading: "Toldo fixo: a vitrine protegida o dia inteiro",
+        paragraphs: [
+          "O toldo fixo em lona vinílica é o modelo mais comum em lojas de rua porque protege sem operação: a vitrine, a entrada e o trecho de calçada em frente à loja ficam cobertos o tempo todo, inclusive fora do horário comercial, quando o sol da manhã ou da tarde continua incidindo nos produtos expostos.",
+          "Os toldos fixos partem de R$ 220/m², o menor investimento por metro quadrado entre as opções deste guia. A durabilidade de referência é de 5 a 8 anos para lonas vinílicas Sansuy e de 8 a 12 anos para lonas acrílicas importadas, com limpeza a cada 3 meses.",
+        ],
+        list: [
+          "Melhor para: vitrines, entradas de loja e calçada em frente ao ponto",
+          "Vantagem: proteção contínua de produtos e clientes, sem operação",
+          "Material: lona vinílica ou acrílica, estrutura em aço galvanizado ou alumínio",
+          "Preço de referência: a partir de R$ 220/m²",
+        ],
+      },
+      {
+        heading: "Retrátil articulado: sombra quando a loja precisa",
+        paragraphs: [
+          "Lojas que querem sol na vitrine em parte do dia — ou que precisam liberar a fachada em determinados horários — usam o toldo retrátil articulado: aberto, cobre vitrine e calçada; recolhido, deixa a fachada livre e o vidro exposto. Os retráteis manuais partem de R$ 250/m² e os automáticos partem de R$ 380/m².",
+          "O cuidado diário em Curitiba é o vento: em rajadas muito fortes, a regra é recolher a lona, que aberta funciona como uma vela e força os braços articulados. Compare os modelos no guia [toldo retrátil ou fixo: qual escolher em Curitiba](/blog/toldo-retratil-ou-fixo-qual-escolher-curitiba).",
+        ],
+        list: [
+          "Melhor para: lojas que alternam vitrine ao sol e à sombra",
+          "Vantagem: fachada livre com o toldo recolhido",
+          "Material: lona acrílica ou vinílica, braços articulados",
+          "Preço de referência: manual a partir de R$ 250/m²; automático a partir de R$ 380/m²",
+        ],
+      },
+      {
+        heading: "Policarbonato e o reflexo no vidro da vitrine",
+        paragraphs: [
+          "Quando a loja precisa manter a luz natural entrando — papelarias, lojas de decoração, óticas — a cobertura em policarbonato protege da chuva filtrando o sol direto sem escurecer o interior. As coberturas em policarbonato partem de R$ 240/m², e a escolha entre chapa compacta e alveolar deve comparar cor, transparência, espessura e fabricante em cada proposta.",
+          "Veja a comparação completa no artigo [policarbonato alveolar ou compacto: qual escolher](/blog/policarbonato-alveolar-ou-compacto-qual-escolher-curitiba). Em qualquer modelo, a inclinação e o escoamento precisam jogar a água para longe da entrada, nunca sobre quem passa na calçada.",
+        ],
+      },
+      {
+        heading: "Calçada, medidas e o que conferir na proposta",
+        paragraphs: [
+          "O projeto da loja de rua começa por três medidas: a largura da fachada, a altura de instalação e quanto o toldo pode avançar sobre a calçada sem atrapalhar a passagem de pedestres. A fixação na parede ou na estrutura da fachada é conferida na visita técnica gratuita.",
+          "Peça propostas com os mesmos itens — estrutura, lona ou chapas, fixação, arremates, escoamento e instalação — para comparar valores equivalentes. Veja a tabela reunida no artigo [quanto custa um toldo em Curitiba](/blog/quanto-custa-toldo-em-curitiba-preco-m2) e, se o ponto vende comida, o guia de [toldo para food truck em Curitiba](/blog/toldo-para-food-truck-em-curitiba-retratil).",
+        ],
+      },
+      {
+        heading: "Atendimento em Curitiba e na região metropolitana",
+        paragraphs: [
+          "As empresas listadas neste guia atendem lojas em Curitiba inteira — no Centro, no Batel, no Água Verde, no Portão, no Pinheirinho, no Boqueirão, no CIC e no Santa Felicidade — e nas cidades da região metropolitana, como São José dos Pinhais, Colombo, Pinhais, Araucária e Campo Largo. Cada empresa responde pelo próprio orçamento, prazo e garantia.",
+          "A manutenção segue a rotina simples do guia de [manutenção e limpeza de toldo em Curitiba](/blog/manutencao-e-limpeza-de-toldo-em-curitiba): limpeza a cada 3 meses, com água fria, detergente neutro e escova macia, nunca cloro ou produtos abrasivos — vitrine limpa e toldo limpo vendem juntos.",
+        ],
+      },
+      {
+        heading: "Como pedir o orçamento para a sua loja",
+        paragraphs: [
+          "Comece sem visita: envie fotos da fachada e as medidas aproximadas de largura e altura pelo WhatsApp, contando o que precisa de proteção — vitrine, entrada, calçada ou tudo junto. Com isso, a empresa indica o modelo e a faixa de preço.",
+          "Depois, confirme na visita técnica gratuita a fixação, a inclinação e o escoamento da água, e peça os prazos separados para medição, fabricação e montagem. Dúvidas gerais estão reunidas na [página de perguntas frequentes](/faq).",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Qual é o melhor toldo para loja de rua e vitrine?",
+        a: "Para proteção contínua de vitrine, entrada e calçada, o toldo fixo em lona é o mais usado. O retrátil articulado atende lojas que querem liberar a fachada em parte do dia, e o policarbonato, as que precisam manter a luz natural no interior.",
+      },
+      {
+        q: "Quanto custa um toldo para loja em Curitiba?",
+        a: "Os valores de referência deste guia são: toldo fixo em lona vinílica a partir de R$ 220/m², cobertura em policarbonato a partir de R$ 240/m², toldo retrátil manual a partir de R$ 250/m² e automático a partir de R$ 380/m². O preço final varia conforme dimensões, material e fixação.",
+      },
+      {
+        q: "O toldo pode avançar sobre a calçada em frente à loja?",
+        a: "O avanço é definido no projeto a partir da largura da fachada, da altura de instalação e da passagem de pedestres. A empresa avalia essas medidas na visita técnica gratuita antes da fabricação.",
+      },
+      {
+        q: "O toldo ajuda a proteger os produtos da vitrine?",
+        a: "Sim: ao barrar o sol direto sobre o vidro, o toldo reduz o desbotamento de tecidos e produtos expostos, o aquecimento do interior e o reflexo que dificulta ver a vitrine da calçada.",
+      },
+      {
+        q: "A visita técnica para medir a fachada é gratuita?",
+        a: "Sim, a visita técnica é gratuita e sem compromisso. Antes dela, envie fotos da fachada e as medidas aproximadas pelo WhatsApp para a empresa indicar o modelo e a faixa de preço.",
+      },
+    ],
+  },
+  {
+    slug: "cobertura-para-estacionamento-de-empresa-em-curitiba",
+    title: "Cobertura para estacionamento de empresa em Curitiba",
+    description:
+      "Cobertura para estacionamento de empresa em Curitiba: fixo a partir de R$ 220/m², policarbonato R$ 240/m². Carros protegidos de sol, chuva e granizo.",
+    date: "2026-12-14",
+    dateLabel: "14 de dezembro de 2026",
+    cover: "/assets/blog/capa-cobertura-estacionamento-empresa-curitiba.svg",
+    coverAlt:
+      "Estacionamento de empresa em Curitiba com cobertura em lona clara sobre estrutura metálica protegendo fileira de carros, prédio comercial e araucárias ao fundo — Toldos em Curitiba, (41) 99800-0366",
+    intro: [
+      "Em Curitiba, o estacionamento descoberto cobra seu preço todos os dias: sol que esquenta o interior dos carros, chuva que molha quem chega e sai, e as pancadas de granizo que a cidade conhece bem. Para a empresa, a cobertura do estacionamento é conforto para o cliente, cuidado com o funcionário e proteção para a frota — tudo no mesmo investimento.",
+      "Neste guia, mostramos as opções mais instaladas em estacionamentos de empresas de Curitiba — cobertura fixa em lona sobre estrutura metálica e cobertura em policarbonato — com os preços de referência publicados neste guia. Para a entrada de pedestres, veja também [toldo para portaria de condomínio em Curitiba](/blog/toldo-para-portaria-de-condominio-em-curitiba).",
+    ],
+    sections: [
+      {
+        heading: "Cobertura fixa em lona: a fileira inteira protegida",
+        paragraphs: [
+          "A cobertura fixa em lona vinílica sobre estrutura metálica é a solução mais comum em estacionamentos empresariais: uma estrutura contínua cobre a fileira de vagas inteira, sem operação diária e com o menor investimento por metro quadrado. Os toldos e coberturas fixos partem de R$ 220/m² neste guia.",
+          "A durabilidade de referência é de 5 a 8 anos para lonas vinílicas Sansuy e de 8 a 12 anos para lonas acrílicas importadas, com limpeza a cada 3 meses. Quando a lona cansar, a [troca de lona do toldo](/blog/troca-de-lona-de-toldo-em-curitiba-quando-trocar) renova a cobertura sem trocar a estrutura, com economia de até 50% em relação a uma cobertura nova.",
+        ],
+        list: [
+          "Melhor para: vagas de clientes, funcionários e frota da empresa",
+          "Vantagem: proteção contínua de sol, chuva e granizo, sem operação",
+          "Material: lona vinílica ou acrílica, estrutura em aço galvanizado ou alumínio",
+          "Preço de referência: a partir de R$ 220/m²",
+        ],
+      },
+      {
+        heading: "Policarbonato: cobertura clara para o estacionamento",
+        paragraphs: [
+          "Quando o estacionamento fica junto a janelas, recepção ou área de circulação de pessoas, a cobertura em policarbonato protege os carros filtrando o sol direto sem escurecer o entorno. As coberturas em policarbonato partem de R$ 240/m².",
+          "A escolha entre chapa compacta e alveolar deve comparar cor, transparência, espessura e fabricante em cada proposta, como detalhamos no artigo [policarbonato alveolar ou compacto: qual escolher](/blog/policarbonato-alveolar-ou-compacto-qual-escolher-curitiba). Para garagens residenciais, veja [cobertura para garagem em Curitiba: policarbonato ou lona](/blog/cobertura-para-garagem-em-curitiba-policarbonato-ou-lona).",
+        ],
+        list: [
+          "Melhor para: estacionamentos junto a janelas e áreas de circulação",
+          "Vantagem: protege os carros sem escurecer o ambiente",
+          "Material: chapas de policarbonato compacto ou alveolar sobre estrutura metálica",
+          "Preço de referência: a partir de R$ 240/m²",
+        ],
+      },
+      {
+        heading: "Estrutura, pé-direito e escoamento da água",
+        paragraphs: [
+          "Três decisões definem o projeto: onde os pilares podem ficar sem atrapalhar a manobra e a abertura das portas, o pé-direito livre para os veículos que usam o estacionamento — inclusive vans e utilitários da frota — e a inclinação para a água escoar sem despejar sobre as vagas nem sobre quem caminha.",
+          "Esses pontos são conferidos na visita técnica gratuita, com as medidas reais do terreno. Compare os modelos no guia [toldo retrátil ou fixo: qual escolher em Curitiba](/blog/toldo-retratil-ou-fixo-qual-escolher-curitiba) — em estacionamento, a cobertura fixa é a regra, porque ninguém recolhe toldo de fileira de vagas todos os dias.",
+        ],
+      },
+      {
+        heading: "O que a empresa deve conferir na proposta",
+        paragraphs: [
+          "Peça propostas com os mesmos itens — estrutura, pilares, lona ou chapas, fixação, arremates, escoamento e instalação — para comparar valores equivalentes entre empresas. Veja a tabela reunida no artigo [quanto custa um toldo em Curitiba](/blog/quanto-custa-toldo-em-curitiba-preco-m2).",
+          "Se o estacionamento também recebe clientes a pé, combine a cobertura das vagas com proteção no caminho até a entrada: o guia de [toldo para loja de rua e vitrine em Curitiba](/blog/toldo-para-loja-de-rua-e-vitrine-em-curitiba) mostra as opções para fachada e calçada.",
+        ],
+      },
+      {
+        heading: "Atendimento em Curitiba e na região metropolitana",
+        paragraphs: [
+          "As empresas listadas neste guia atendem empresas em Curitiba inteira — no Centro, no Batel, no Água Verde, no Portão, no Pinheirinho, no Boqueirão, no CIC e no Santa Felicidade — e nas cidades da região metropolitana, como São José dos Pinhais, Colombo, Pinhais, Araucária e Campo Largo. Cada empresa responde pelo próprio orçamento, prazo e garantia.",
+          "A manutenção segue a rotina simples do guia de [manutenção e limpeza de toldo em Curitiba](/blog/manutencao-e-limpeza-de-toldo-em-curitiba): limpeza a cada 3 meses, com água fria, detergente neutro e escova macia, nunca cloro ou produtos abrasivos.",
+        ],
+      },
+      {
+        heading: "Como pedir o orçamento da cobertura do estacionamento",
+        paragraphs: [
+          "Comece sem visita: envie fotos do estacionamento e as medidas aproximadas da área pelo WhatsApp, contando quantas vagas quer cobrir e que veículos usam o local. Com isso, a empresa indica a estrutura e a faixa de preço.",
+          "Depois, confirme na visita técnica gratuita pilares, pé-direito e escoamento, e peça os prazos separados para medição, fabricação e montagem. Dúvidas gerais estão reunidas na [página de perguntas frequentes](/faq).",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Qual é a melhor cobertura para estacionamento de empresa?",
+        a: "A cobertura fixa em lona vinílica sobre estrutura metálica é a mais instalada: cobre a fileira de vagas inteira, sem operação diária. O policarbonato é indicado quando o estacionamento fica junto a janelas ou áreas de circulação que precisam de luz natural.",
+      },
+      {
+        q: "Quanto custa cobrir o estacionamento de uma empresa em Curitiba?",
+        a: "Os valores de referência deste guia são: cobertura fixa em lona vinílica a partir de R$ 220/m² e cobertura em policarbonato a partir de R$ 240/m². O preço final varia conforme a área, a estrutura, os pilares e o material escolhido.",
+      },
+      {
+        q: "A cobertura protege os carros de granizo?",
+        a: "Sim: a cobertura fixa protege os veículos de sol, chuva e granizo, além de manter o interior dos carros mais fresco nos dias de sol forte em Curitiba.",
+      },
+      {
+        q: "Os pilares atrapalham a manobra no estacionamento?",
+        a: "Não quando o projeto é bem feito: a posição dos pilares, o pé-direito livre e o escoamento da água são definidos a partir das medidas reais do terreno, conferidas na visita técnica gratuita.",
+      },
+      {
+        q: "A visita técnica para medir o estacionamento é gratuita?",
+        a: "Sim, a visita técnica é gratuita e sem compromisso. Antes dela, envie fotos e as medidas aproximadas da área pelo WhatsApp para a empresa indicar a estrutura e a faixa de preço.",
+      },
+    ],
+  },
 ];
 
 export const getBlogPost = (slug: string) =>
