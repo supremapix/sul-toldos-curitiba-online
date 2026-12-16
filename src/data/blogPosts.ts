@@ -1726,6 +1726,192 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "toldo-para-area-de-lazer-de-condominio-em-curitiba",
+    title: "Toldo para área de lazer de condomínio em Curitiba",
+    description:
+      "Toldo para área de lazer de condomínio em Curitiba: fixo a partir de R$ 220/m², retrátil R$ 250/m², policarbonato R$ 240/m². Sombra para deck e piscina.",
+    date: "2026-12-15",
+    dateLabel: "15 de dezembro de 2026",
+    cover: "/assets/blog/capa-toldo-area-lazer-condominio-curitiba.svg",
+    coverAlt:
+      "Área de lazer de condomínio em Curitiba com toldo retrátil em lona clara sobre deck de madeira com mesas e espreguiçadeiras ao lado da piscina, araucárias ao fundo — Toldos em Curitiba, (41) 99800-0366",
+    intro: [
+      "A área de lazer é o cartão de visitas do condomínio em Curitiba — e também o espaço que mais sofre com o clima da cidade: sol forte no deck ao meio-dia, chuva repentina no fim da tarde e vento que atravessa o espaço aberto entre as torres. Sem sombra e sem cobertura, mesas, espreguiçadeiras e o entorno da piscina ficam vazios justamente nos horários de maior uso.",
+      "Neste guia, mostramos os modelos mais instalados em áreas de lazer de condomínios de Curitiba — toldo retrátil articulado, cobertura fixa em lona e cobertura em policarbonato — com os preços de referência publicados neste guia. Para a entrada do condomínio, veja também [toldo para portaria de condomínio em Curitiba](/blog/toldo-para-portaria-de-condominio-em-curitiba).",
+    ],
+    sections: [
+      {
+        heading: "Retrátil articulado: sombra sob demanda no deck",
+        paragraphs: [
+          "O toldo retrátil articulado é o modelo mais usado sobre decks e áreas de convivência porque a sombra acompanha o uso: aberto, cobre mesas e espreguiçadeiras nas horas de sol; recolhido, libera o céu para quem quer sol junto à piscina e reduz a exposição da lona ao vento. Os retráteis manuais partem de R$ 250/m² e os automáticos partem de R$ 380/m².",
+          "Em condomínio, o cuidado decisivo é a operação: é preciso definir quem abre e recolhe o toldo e em quais condições de vento ele deve ficar recolhido, já que a lona aberta funciona como uma vela e força os braços articulados. Compare os modelos no guia [toldo retrátil ou fixo: qual escolher em Curitiba](/blog/toldo-retratil-ou-fixo-qual-escolher-curitiba).",
+        ],
+        list: [
+          "Melhor para: deck da piscina, mesas de convivência e áreas de descanso",
+          "Vantagem: sombra quando o condomínio precisa, céu livre quando não precisa",
+          "Material: lona acrílica ou vinílica, braços articulados",
+          "Preço de referência: manual a partir de R$ 250/m²; automático a partir de R$ 380/m²",
+        ],
+      },
+      {
+        heading: "Cobertura fixa em lona: proteção permanente da área comum",
+        paragraphs: [
+          "Onde a área de lazer precisa de proteção o tempo todo — churrasqueira coletiva, salão de festas externo, espaço de jogos — a cobertura fixa em lona vinílica sobre estrutura metálica resolve sem operação diária: ninguém precisa abrir ou recolher nada, e o mobiliário fica protegido de sol e chuva inclusive durante a semana, quando o uso é menor.",
+          "Os toldos e coberturas fixos partem de R$ 220/m², o menor investimento por metro quadrado entre as opções deste guia. A durabilidade de referência é de 5 a 8 anos para lonas vinílicas Sansuy e de 8 a 12 anos para lonas acrílicas importadas, com limpeza a cada 3 meses. Para o espaço gourmet coletivo, veja [toldo para área gourmet e churrasqueira em Curitiba](/blog/toldo-para-area-gourmet-e-churrasqueira-curitiba).",
+        ],
+        list: [
+          "Melhor para: churrasqueira coletiva, salão externo e áreas de uso permanente",
+          "Vantagem: proteção contínua, sem operação e sem depender de zelador ou síndico",
+          "Material: lona vinílica ou acrílica, estrutura em aço galvanizado ou alumínio",
+          "Preço de referência: a partir de R$ 220/m²",
+        ],
+      },
+      {
+        heading: "Policarbonato: cobertura clara sem escurecer a área de lazer",
+        paragraphs: [
+          "Quando a cobertura fica junto a janelas de apartamentos, à academia ou a ambientes que dependem de luz natural, a cobertura em policarbonato protege da chuva filtrando o sol direto sem escurecer o entorno. As coberturas em policarbonato partem de R$ 240/m².",
+          "A escolha entre chapa compacta e alveolar deve comparar cor, transparência, espessura e fabricante em cada proposta, como detalhamos no artigo [policarbonato alveolar ou compacto: qual escolher](/blog/policarbonato-alveolar-ou-compacto-qual-escolher-curitiba). Para a piscina em si, veja [toldo para piscina em Curitiba: retrátil ou fixo](/blog/toldo-para-piscina-em-curitiba-retratil-ou-fixo).",
+        ],
+      },
+      {
+        heading: "O que o condomínio deve conferir na proposta",
+        paragraphs: [
+          "Peça propostas com os mesmos itens — estrutura, lona ou chapas, fixação, arremates, escoamento da água e instalação — para comparar valores equivalentes entre empresas. A fixação em parede, laje ou pilares existentes e o caminho da água da chuva são conferidos na visita técnica gratuita.",
+          "Como a compra é coletiva, vale registrar em ata o modelo escolhido, a área coberta e as condições de manutenção, e pedir os prazos separados para medição, fabricação e montagem. Veja a tabela reunida no artigo [quanto custa um toldo em Curitiba](/blog/quanto-custa-toldo-em-curitiba-preco-m2).",
+        ],
+      },
+      {
+        heading: "Atendimento em Curitiba e na região metropolitana",
+        paragraphs: [
+          "As empresas listadas neste guia atendem condomínios em Curitiba inteira — no Centro, no Batel, no Água Verde, no Portão, no Pinheirinho, no Boqueirão, no CIC e no Santa Felicidade — e nas cidades da região metropolitana, como São José dos Pinhais, Colombo, Pinhais, Araucária e Campo Largo. Cada empresa responde pelo próprio orçamento, prazo e garantia.",
+          "A manutenção segue a rotina simples do guia de [manutenção e limpeza de toldo em Curitiba](/blog/manutencao-e-limpeza-de-toldo-em-curitiba): limpeza a cada 3 meses, com água fria, detergente neutro e escova macia, nunca cloro ou produtos abrasivos. Quando a lona cansar, a [troca de lona do toldo](/blog/troca-de-lona-de-toldo-em-curitiba-quando-trocar) renova a cobertura sem trocar a estrutura, com economia de até 50% em relação a uma cobertura nova.",
+        ],
+      },
+      {
+        heading: "Como pedir o orçamento para o condomínio",
+        paragraphs: [
+          "Comece sem visita: envie fotos da área de lazer e as medidas aproximadas do deck ou do espaço a cobrir pelo WhatsApp, contando o uso principal — piscina, churrasqueira coletiva, salão externo ou tudo junto. Com isso, a empresa indica o modelo e a faixa de preço.",
+          "Depois, confirme na visita técnica gratuita a fixação, a inclinação e o escoamento da água, e leve a proposta completa para a assembleia ou para o conselho. Dúvidas gerais estão reunidas na [página de perguntas frequentes](/faq).",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Qual é o melhor toldo para a área de lazer do condomínio?",
+        a: "Sobre o deck e as mesas de convivência, o toldo retrátil articulado é o mais usado, porque a sombra acompanha o uso. Para churrasqueira coletiva e salão externo, a cobertura fixa em lona protege sem operação diária. O policarbonato atende os pontos que precisam manter a luz natural.",
+      },
+      {
+        q: "Quanto custa cobrir a área de lazer de um condomínio em Curitiba?",
+        a: "Os valores de referência deste guia são: cobertura fixa em lona vinílica a partir de R$ 220/m², cobertura em policarbonato a partir de R$ 240/m², toldo retrátil manual a partir de R$ 250/m² e automático a partir de R$ 380/m². O preço final varia conforme a área, a estrutura e a fixação.",
+      },
+      {
+        q: "Quem opera o toldo retrátil no condomínio?",
+        a: "É preciso definir em regra interna quem abre e recolhe o toldo e em quais condições de vento ele deve ficar recolhido, já que a lona aberta funciona como uma vela e força os braços articulados. Onde não há quem opere, a cobertura fixa é a escolha mais segura.",
+      },
+      {
+        q: "A cobertura pode ficar junto às janelas dos apartamentos?",
+        a: "Sim, e nesses pontos o policarbonato costuma ser indicado: ele protege da chuva filtrando o sol direto sem escurecer os ambientes vizinhos. A fixação e o escoamento da água são conferidos na visita técnica gratuita.",
+      },
+      {
+        q: "A visita técnica para medir a área de lazer é gratuita?",
+        a: "Sim, a visita técnica é gratuita e sem compromisso. Antes dela, envie fotos da área e as medidas aproximadas pelo WhatsApp para a empresa indicar o modelo e a faixa de preço.",
+      },
+    ],
+  },
+  {
+    slug: "cobertura-para-passagem-e-corredor-externo-em-curitiba",
+    title: "Cobertura para passagem e corredor externo em Curitiba",
+    description:
+      "Cobertura para passagem e corredor externo em Curitiba: policarbonato a partir de R$ 240/m², fixo em lona R$ 220/m². Corredor lateral seco e iluminado.",
+    date: "2026-12-15",
+    dateLabel: "15 de dezembro de 2026",
+    cover: "/assets/blog/capa-cobertura-passagem-corredor-externo-curitiba.svg",
+    coverAlt:
+      "Passagem lateral de casa em Curitiba com cobertura translúcida de policarbonato sobre estrutura metálica escura, piso de pedra molhado de chuva e araucárias ao fundo — Toldos em Curitiba, (41) 99800-0366",
+    intro: [
+      "O corredor lateral é o caminho mais usado — e mais esquecido — da casa em Curitiba: é por ele que se chega à lavanderia, à edícula, ao quintal e à garagem dos fundos. Sem cobertura, cada chuva típica da cidade transforma a passagem em piso escorregadio, parede respingada e roupa molhada no varal do caminho.",
+      "Neste guia, mostramos as opções mais instaladas em passagens e corredores externos de Curitiba — cobertura em policarbonato e cobertura fixa em lona — com os preços de referência publicados neste guia. Para a garagem no fim do corredor, veja também [cobertura para garagem em Curitiba: policarbonato ou lona](/blog/cobertura-para-garagem-em-curitiba-policarbonato-ou-lona).",
+    ],
+    sections: [
+      {
+        heading: "Policarbonato: corredor seco sem perder a luz",
+        paragraphs: [
+          "A cobertura em policarbonato é a solução mais instalada em corredores laterais porque resolve os dois problemas ao mesmo tempo: barra a chuva e mantém a luz natural chegando às janelas e portas que abrem para a passagem. Corredor coberto com material opaco escurece os cômodos vizinhos; o policarbonato filtra o sol direto sem apagar o ambiente.",
+          "As coberturas em policarbonato partem de R$ 240/m². A escolha entre chapa compacta e alveolar deve comparar cor, transparência, espessura e fabricante em cada proposta, como detalhamos no artigo [policarbonato alveolar ou compacto: qual escolher](/blog/policarbonato-alveolar-ou-compacto-qual-escolher-curitiba).",
+        ],
+        list: [
+          "Melhor para: corredor lateral com janelas e portas dos cômodos",
+          "Vantagem: passagem seca e iluminada, sem escurecer a casa",
+          "Material: chapas de policarbonato compacto ou alveolar sobre estrutura metálica",
+          "Preço de referência: a partir de R$ 240/m²",
+        ],
+      },
+      {
+        heading: "Cobertura fixa em lona: sombra total na passagem",
+        paragraphs: [
+          "Onde a passagem não tem janelas importantes — corredor de serviço, caminho até a edícula, lateral de muro — a cobertura fixa em lona vinílica entrega sombra total com o menor investimento por metro quadrado. Os toldos e coberturas fixos partem de R$ 220/m² neste guia.",
+          "A durabilidade de referência é de 5 a 8 anos para lonas vinílicas Sansuy e de 8 a 12 anos para lonas acrílicas importadas, com limpeza a cada 3 meses. Quando a lona cansar, a [troca de lona do toldo](/blog/troca-de-lona-de-toldo-em-curitiba-quando-trocar) renova a cobertura sem trocar a estrutura, com economia de até 50% em relação a uma cobertura nova.",
+        ],
+        list: [
+          "Melhor para: corredor de serviço e passagem sem janelas dos cômodos",
+          "Vantagem: sombra total e menor investimento por metro quadrado",
+          "Material: lona vinílica ou acrílica, estrutura em aço galvanizado ou alumínio",
+          "Preço de referência: a partir de R$ 220/m²",
+        ],
+      },
+      {
+        heading: "Inclinação, escoamento e largura da passagem",
+        paragraphs: [
+          "Três decisões definem o projeto do corredor: a inclinação da cobertura, para a água escoar sem empoçar sobre as chapas ou a lona; o destino dessa água, que não pode despejar sobre o vizinho nem sobre a própria passagem; e a largura coberta, que deve proteger o caminho inteiro sem avançar além do necessário sobre o muro.",
+          "A fixação na parede da casa, em pilares ou nos dois lados é conferida na visita técnica gratuita, com as medidas reais do corredor. Se a lateral também precisa de fechamento contra vento e chuva de lado, veja o guia de [cortina de lona e fechamento lateral em Curitiba](/blog/cortina-de-lona-fechamento-lateral-em-curitiba).",
+        ],
+      },
+      {
+        heading: "Passagem coberta também protege parede, piso e varal",
+        paragraphs: [
+          "Além do conforto de caminhar seco, a cobertura do corredor reduz o respingo de chuva na parede lateral, o lodo e o escorregamento do piso e a umidade que sobe para os cômodos vizinhos. Quem usa a passagem como área de serviço ganha ainda um varal protegido, que seca a roupa mesmo nos dias de garoa curitibana.",
+          "Compare os modelos no guia [toldo retrátil ou fixo: qual escolher em Curitiba](/blog/toldo-retratil-ou-fixo-qual-escolher-curitiba) — em corredor, a cobertura fixa é a regra, porque a passagem precisa estar protegida todos os dias, sem operação. Veja a tabela reunida no artigo [quanto custa um toldo em Curitiba](/blog/quanto-custa-toldo-em-curitiba-preco-m2).",
+        ],
+      },
+      {
+        heading: "Atendimento em Curitiba e na região metropolitana",
+        paragraphs: [
+          "As empresas listadas neste guia atendem casas em Curitiba inteira — no Centro, no Batel, no Água Verde, no Portão, no Pinheirinho, no Boqueirão, no CIC e no Santa Felicidade — e nas cidades da região metropolitana, como São José dos Pinhais, Colombo, Pinhais, Araucária e Campo Largo. Cada empresa responde pelo próprio orçamento, prazo e garantia.",
+          "A manutenção segue a rotina simples do guia de [manutenção e limpeza de toldo em Curitiba](/blog/manutencao-e-limpeza-de-toldo-em-curitiba): limpeza a cada 3 meses, com água fria, detergente neutro e escova macia, nunca cloro ou produtos abrasivos.",
+        ],
+      },
+      {
+        heading: "Como pedir o orçamento da cobertura da passagem",
+        paragraphs: [
+          "Comece sem visita: envie fotos do corredor e as medidas aproximadas de comprimento e largura pelo WhatsApp, contando o que a passagem liga — lavanderia, edícula, quintal ou garagem. Com isso, a empresa indica o material e a faixa de preço.",
+          "Depois, confirme na visita técnica gratuita a fixação, a inclinação e o escoamento da água, e peça os prazos separados para medição, fabricação e montagem. Dúvidas gerais estão reunidas na [página de perguntas frequentes](/faq).",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Qual é a melhor cobertura para corredor lateral e passagem externa?",
+        a: "O policarbonato é o mais instalado, porque barra a chuva mantendo a luz natural das janelas e portas que abrem para a passagem. Onde não há janelas importantes, a cobertura fixa em lona entrega sombra total com menor investimento por metro quadrado.",
+      },
+      {
+        q: "Quanto custa cobrir uma passagem ou corredor externo em Curitiba?",
+        a: "Os valores de referência deste guia são: cobertura fixa em lona vinílica a partir de R$ 220/m² e cobertura em policarbonato a partir de R$ 240/m². O preço final varia conforme o comprimento, a largura, a estrutura e a fixação.",
+      },
+      {
+        q: "A cobertura do corredor escurece os cômodos da casa?",
+        a: "Com policarbonato, não: as chapas filtram o sol direto e mantêm a luz natural chegando às janelas da passagem. A cobertura em lona, por ser opaca, é indicada para corredores de serviço sem janelas importantes.",
+      },
+      {
+        q: "Para onde vai a água da chuva da cobertura da passagem?",
+        a: "A inclinação e o destino da água são definidos no projeto para não despejar sobre o vizinho nem sobre a própria passagem. Esses pontos são conferidos na visita técnica gratuita, com as medidas reais do corredor.",
+      },
+      {
+        q: "A visita técnica para medir o corredor é gratuita?",
+        a: "Sim, a visita técnica é gratuita e sem compromisso. Antes dela, envie fotos do corredor e as medidas aproximadas pelo WhatsApp para a empresa indicar o material e a faixa de preço.",
+      },
+    ],
+  },
 ];
 
 export const getBlogPost = (slug: string) =>
