@@ -1,3 +1,4 @@
+import { homeGalleryPhotos } from "@/data/heroPhotos";
 import PolycarbonateGuide from "@/components/PolycarbonateGuide";
 import PartnerDirectory from '@/components/PartnerDirectory';
 import ProjectGuide from '@/components/ProjectGuide';
@@ -54,7 +55,7 @@ const Index = () => {
         service="toldos comerciais e coberturas"
       />
       
-      <SiteLayout>
+      <SiteLayout photoHero={{ photos: homeGalleryPhotos, items: ["Toldos em Curitiba", "Fachadas", "Coberturas", "Proteção solar", "Empresas independentes"] }}>
         <Hero />
         <PartnerDirectory />
         <ProjectGuide />

@@ -1,3 +1,4 @@
+import { blogHeroPhoto } from "@/data/heroPhotos";
 import { Link } from "react-router-dom";
 import EnhancedSEO from "@/components/EnhancedSEO";
 import SiteLayout from "@/components/SiteLayout";
@@ -13,7 +14,7 @@ const BlogHub = () => {
         ogImage="https://www.sultoldos.app.br/share-toldos.jpg"
       />
 
-      <SiteLayout mainClassName="sul-inner-page">
+      <SiteLayout photoHero={{ photos: blogPosts.map(blogHeroPhoto), items: ["Blog de toldos em Curitiba", "Guias de escolha", "Materiais", "Orçamento"] }} mainClassName="sul-inner-page">
         <section className="sul-inner-hero py-20 border-b border-border">
           <div className="max-w-[1200px] mx-auto px-6 text-center">
             <span className="inline-block bg-[#F2B705] text-[#1C1F22] font-sans font-extrabold text-[10px] md:text-xs tracking-[0.2em] uppercase px-3 py-1.5 mb-6 rounded-[2px]">

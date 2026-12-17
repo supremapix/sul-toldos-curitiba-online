@@ -92,7 +92,7 @@ const FaqPage = () => {
         <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
       </Helmet>
 
-      <SiteLayout mainClassName="sul-inner-page">
+      <SiteLayout photoHero={{ items: ["Dúvidas técnicas", "Orçamento", "Instalação", "Manutenção de toldos"] }} mainClassName="sul-inner-page">
 
         {/* Hero */}
         <section className="sul-inner-hero py-20 bg-[#1C1F22] text-[#F4EFE6] border-b border-border">

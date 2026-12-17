@@ -4,6 +4,9 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
+    "predev": "node scripts/photo-hero-covers.mjs",
+    "prebuild": "node scripts/photo-hero-covers.mjs",
+    "prebuild:dev": "node scripts/photo-hero-covers.mjs",
     "dev": "vite --host 0.0.0.0 --port 3000",
     "build": "vite build && vite build --ssr src/entry-server.tsx --outDir .ssr && node scripts/prerender.mjs",
     "build:dev": "vite build --mode development",

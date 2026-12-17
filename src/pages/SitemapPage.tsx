@@ -53,7 +53,7 @@ const SitemapPage = () => {
         <link rel="canonical" href="https://www.sultoldos.app.br/mapa-do-site" />
       </Helmet>
 
-      <SiteLayout mainClassName="sul-inner-page">
+      <SiteLayout photoHero={{ items: ["Diretório de localidades", "Cidades da Região Metropolitana", "Bairros de Curitiba", "Guias de toldos"] }} mainClassName="sul-inner-page">
 
         <div className="sul-inner-hero py-20 bg-[#1C1F22] text-[#F4EFE6] border-b border-border">
           <div className="max-w-[1200px] mx-auto px-6 text-center">
