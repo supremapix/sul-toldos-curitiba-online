@@ -49,7 +49,7 @@ export default function AtendimentoQuadrinhos() {
 
   return <>
     <EnhancedSEO title={title} description={description} canonical={canonical} ogImage={ogImage} structuredData={structuredData} />
-    <SiteLayout mainClassName="sul-hq">
+    <SiteLayout photoHero={{ photos: scenes.map((scene) => ({ src: imageRoot + "/" + scene.id + ".webp", alt: scene.alt, caption: "História fictícia · ilustração gerada por IA" })), items: ["Do orçamento à instalação", "Fotos e medidas", "Visita e proposta", "Uso e manutenção"] }} mainClassName="sul-hq">
       <header className="sul-hq-intro">
         <p className="sul-eyebrow">GUIA ILUSTRADO · CURITIBA E REGIÃO</p>
         <h1 id="sul-hq-title">{title}</h1>

@@ -1,3 +1,4 @@
+import { blogHeroPhoto } from "@/data/heroPhotos";
 import { Link, useParams } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
 import EnhancedSEO from "@/components/EnhancedSEO";
@@ -107,7 +108,7 @@ const BlogPost = () => {
         </script>
       </Helmet>
 
-      <SiteLayout mainClassName="sul-inner-page">
+      <SiteLayout mainClassName="sul-inner-page" photoHero={{ photos: [blogHeroPhoto(post)], items: [post.title, "Guia de toldos em Curitiba"] }}>
         <article>
           <section className="sul-inner-hero py-16 border-b border-border">
             <div className="max-w-[900px] mx-auto px-6 text-center">

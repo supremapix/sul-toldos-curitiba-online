@@ -1,3 +1,4 @@
+import { localityGalleryPhotos } from "@/data/heroPhotos";
 import LocalHistoryGuide, { getLocalPlaceName } from "@/components/LocalHistoryGuide";
 import PolycarbonateGuide from "@/components/PolycarbonateGuide";
 import { useParams } from "react-router-dom";
@@ -141,13 +142,13 @@ const BairroPage = () => {
         service={`toldos no ${bairroName}`}
       />
 
-      <SiteLayout mainClassName="sul-inner-page">
+      <SiteLayout mainClassName="sul-inner-page" photoHero={{ photos: localityGalleryPhotos(currentBairro.image), items: [`Toldos em ${bairroName}`, "Fachadas comerciais", "Coberturas", "Lonas sob medida"] }}>
         
           {/* Hero */}
           <section className="sul-inner-hero py-20 bg-[#1C1F22] text-[#F4EFE6] border-b border-border">
             <div className="max-w-[1200px] mx-auto px-6">
-              <div className="grid lg:grid-cols-12 gap-12 items-center">
-                <div className="lg:col-span-7">
+              <div className="max-w-4xl">
+                <div className="">
                   <span className="inline-block bg-[#F2B705] text-[#1C1F22] font-sans font-extrabold text-[10px] md:text-xs tracking-[0.2em] uppercase px-3 py-1.5 mb-6 rounded-[2px]">
                     PROJETOS CORPORATIVOS EM {municipality.toUpperCase()} — {bairroName.toUpperCase()}
                   </span>
@@ -198,15 +199,7 @@ const BairroPage = () => {
                   </div>
                 </div>
 
-                <div className="lg:col-span-5 relative min-h-[300px] overflow-hidden rounded-[2px] border border-white/10 aspect-video lg:aspect-auto lg:h-[450px]">
-                  <img 
-                    src={currentBairro.image} 
-                    alt={`Toldos Comerciais no ${bairroName}`}
-                    className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 hover:scale-105"
-                    loading="eager"
-                    referrerPolicy="no-referrer"
-                  />
-                </div>
+                
               </div>
             </div>
           </section>
