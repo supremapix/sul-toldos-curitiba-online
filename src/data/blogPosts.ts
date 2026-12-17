@@ -1912,6 +1912,192 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "toldo-para-academia-em-curitiba-area-externa",
+    title: "Toldo para academia em Curitiba: área externa",
+    description:
+      "Toldo para academia em Curitiba: retrátil a partir de R$ 250/m², fixo R$ 220/m², policarbonato R$ 240/m². Sombra para treino funcional e área externa.",
+    date: "2026-12-16",
+    dateLabel: "16 de dezembro de 2026",
+    cover: "/assets/blog/capa-toldo-academia-curitiba.svg",
+    coverAlt:
+      "Área externa de academia em Curitiba com toldo retrátil em lona clara sobre espaço de treino funcional com kettlebells e cordas, araucárias ao fundo — Toldos em Curitiba, (41) 99800-0366",
+    intro: [
+      "A área externa virou parte do treino em Curitiba: funcional, mobilidade, alongamento e aulas coletivas ao ar livre atraem alunos — mas o sol forte do meio-dia e a chuva repentina esvaziam o espaço justamente nos horários de pico. Sem sombra e sem cobertura, o metro quadrado externo da academia rende só uma parte do dia.",
+      "Neste guia, mostramos os modelos mais instalados em academias de Curitiba — toldo retrátil articulado, cobertura fixa em lona e cobertura em policarbonato — com os preços de referência publicados neste guia. Para a fachada da academia, veja também [toldo para fachada comercial com logomarca em Curitiba](/blog/toldo-para-fachada-comercial-com-logomarca-curitiba).",
+    ],
+    sections: [
+      {
+        heading: "Retrátil articulado: sombra sob demanda na área de treino",
+        paragraphs: [
+          "O toldo retrátil articulado é o modelo mais usado sobre áreas de treino externo porque a sombra acompanha a grade de aulas: aberto, protege alunos e equipamentos nas horas de sol; recolhido, libera o céu para treinos no fim da tarde e reduz a exposição da lona ao vento. Os retráteis manuais partem de R$ 250/m² e os automáticos partem de R$ 380/m².",
+          "Na academia, o cuidado decisivo é a operação: é preciso definir quem abre e recolhe o toldo e em quais condições de vento ele deve ficar recolhido, já que a lona aberta funciona como uma vela e força os braços articulados. Compare os modelos no guia [toldo retrátil ou fixo: qual escolher em Curitiba](/blog/toldo-retratil-ou-fixo-qual-escolher-curitiba).",
+        ],
+        list: [
+          "Melhor para: treino funcional, mobilidade e aulas coletivas ao ar livre",
+          "Vantagem: sombra quando a aula precisa, céu livre quando não precisa",
+          "Material: lona acrílica ou vinílica, braços articulados",
+          "Preço de referência: manual a partir de R$ 250/m²; automático a partir de R$ 380/m²",
+        ],
+      },
+      {
+        heading: "Cobertura fixa em lona: área externa utilizável o dia todo",
+        paragraphs: [
+          "Onde a área externa precisa de proteção o tempo todo — espaço de equipamentos, espera de alunos e circulação entre blocos — a cobertura fixa em lona vinílica sobre estrutura metálica resolve sem operação diária: ninguém precisa abrir ou recolher nada, e aparelhos e piso ficam protegidos de sol e chuva inclusive fora do horário das aulas.",
+          "Os toldos e coberturas fixos partem de R$ 220/m², o menor investimento por metro quadrado entre as opções deste guia. A durabilidade de referência é de 5 a 8 anos para lonas vinílicas Sansuy e de 8 a 12 anos para lonas acrílicas importadas, com limpeza a cada 3 meses. Para áreas de convivência, veja [toldo para área de lazer de condomínio em Curitiba](/blog/toldo-para-area-de-lazer-de-condominio-em-curitiba).",
+        ],
+        list: [
+          "Melhor para: área de equipamentos, espera e circulação externa",
+          "Vantagem: proteção contínua, sem operação e sem depender da equipe",
+          "Material: lona vinílica ou acrílica, estrutura em aço galvanizado ou alumínio",
+          "Preço de referência: a partir de R$ 220/m²",
+        ],
+      },
+      {
+        heading: "Policarbonato: cobertura clara junto às janelas da academia",
+        paragraphs: [
+          "Quando a cobertura fica junto a janelas do salão de musculação ou de salas de aula que dependem de luz natural, a cobertura em policarbonato protege da chuva filtrando o sol direto sem escurecer o interior. As coberturas em policarbonato partem de R$ 240/m².",
+          "A escolha entre chapa compacta e alveolar deve comparar cor, transparência, espessura e fabricante em cada proposta, como detalhamos no artigo [policarbonato alveolar ou compacto: qual escolher](/blog/policarbonato-alveolar-ou-compacto-qual-escolher-curitiba).",
+        ],
+      },
+      {
+        heading: "O que a academia deve conferir na proposta",
+        paragraphs: [
+          "Peça propostas com os mesmos itens — estrutura, lona ou chapas, fixação, arremates, escoamento da água e instalação — para comparar valores equivalentes entre empresas. A fixação em parede, laje ou pilares existentes e o caminho da água da chuva são conferidos na visita técnica gratuita.",
+          "Como o uso é comercial e intenso, vale registrar o modelo escolhido, a área coberta e as condições de manutenção, e pedir os prazos separados para medição, fabricação e montagem. Veja a tabela reunida no artigo [quanto custa um toldo em Curitiba](/blog/quanto-custa-toldo-em-curitiba-preco-m2).",
+        ],
+      },
+      {
+        heading: "Atendimento em Curitiba e na região metropolitana",
+        paragraphs: [
+          "As empresas listadas neste guia atendem academias em Curitiba inteira — no Centro, no Batel, no Água Verde, no Portão, no Pinheirinho, no Boqueirão, no CIC e no Santa Felicidade — e nas cidades da região metropolitana, como São José dos Pinhais, Colombo, Pinhais, Araucária e Campo Largo. Cada empresa responde pelo próprio orçamento, prazo e garantia.",
+          "A manutenção segue a rotina simples do guia de [manutenção e limpeza de toldo em Curitiba](/blog/manutencao-e-limpeza-de-toldo-em-curitiba): limpeza a cada 3 meses, com água fria, detergente neutro e escova macia, nunca cloro ou produtos abrasivos. Quando a lona cansar, a [troca de lona do toldo](/blog/troca-de-lona-de-toldo-em-curitiba-quando-trocar) renova a cobertura sem trocar a estrutura, com economia de até 50% em relação a uma cobertura nova.",
+        ],
+      },
+      {
+        heading: "Como pedir o orçamento para a academia",
+        paragraphs: [
+          "Comece sem visita: envie fotos da área externa e as medidas aproximadas do espaço a cobrir pelo WhatsApp, contando o uso principal — funcional, aulas coletivas, equipamentos ou convivência. Com isso, a empresa indica o modelo e a faixa de preço.",
+          "Depois, confirme na visita técnica gratuita a fixação, a inclinação e o escoamento da água, e peça os prazos separados para medição, fabricação e montagem. Dúvidas gerais estão reunidas na [página de perguntas frequentes](/faq).",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Qual é o melhor toldo para a área externa da academia?",
+        a: "Sobre a área de treino, o toldo retrátil articulado é o mais usado, porque a sombra acompanha a grade de aulas. Para equipamentos, espera e circulação, a cobertura fixa em lona protege sem operação diária. O policarbonato atende os pontos que precisam manter a luz natural.",
+      },
+      {
+        q: "Quanto custa cobrir a área externa de uma academia em Curitiba?",
+        a: "Os valores de referência deste guia são: cobertura fixa em lona vinílica a partir de R$ 220/m², cobertura em policarbonato a partir de R$ 240/m², toldo retrátil manual a partir de R$ 250/m² e automático a partir de R$ 380/m². O preço final varia conforme a área, a estrutura e a fixação.",
+      },
+      {
+        q: "Quem opera o toldo retrátil na academia?",
+        a: "É preciso definir em regra interna quem abre e recolhe o toldo e em quais condições de vento ele deve ficar recolhido, já que a lona aberta funciona como uma vela e força os braços articulados. Onde não há quem opere, a cobertura fixa é a escolha mais segura.",
+      },
+      {
+        q: "A cobertura pode ficar junto às janelas do salão?",
+        a: "Sim, e nesses pontos o policarbonato costuma ser indicado: ele protege da chuva filtrando o sol direto sem escurecer os ambientes vizinhos. A fixação e o escoamento da água são conferidos na visita técnica gratuita.",
+      },
+      {
+        q: "A visita técnica para medir a área externa é gratuita?",
+        a: "Sim, a visita técnica é gratuita e sem compromisso. Antes dela, envie fotos da área e as medidas aproximadas pelo WhatsApp para a empresa indicar o modelo e a faixa de preço.",
+      },
+    ],
+  },
+  {
+    slug: "cobertura-para-lavanderia-e-area-de-servico-em-curitiba",
+    title: "Cobertura para lavanderia e área de serviço em Curitiba",
+    description:
+      "Cobertura para lavanderia e área de serviço em Curitiba: policarbonato a partir de R$ 240/m², fixo em lona R$ 220/m². Varal e tanque protegidos da chuva.",
+    date: "2026-12-16",
+    dateLabel: "16 de dezembro de 2026",
+    cover: "/assets/blog/capa-cobertura-lavanderia-area-servico-curitiba.svg",
+    coverAlt:
+      "Lavanderia e área de serviço de casa em Curitiba com cobertura translúcida de policarbonato sobre tanque, máquina de lavar e varal com roupas, araucárias ao fundo — Toldos em Curitiba, (41) 99800-0366",
+    intro: [
+      "A lavanderia e a área de serviço trabalham todos os dias — e em Curitiba a chuva aparece sem avisar. Sem cobertura, o varal vira corrida para recolher roupa, o tanque e a máquina ficam expostos ao respingo e o piso da área de serviço vive molhado e escorregadio.",
+      "Neste guia, mostramos as opções mais instaladas em lavanderias e áreas de serviço de Curitiba — cobertura em policarbonato e cobertura fixa em lona — com os preços de referência publicados neste guia. Para a passagem que leva à lavanderia, veja também [cobertura para passagem e corredor externo em Curitiba](/blog/cobertura-para-passagem-e-corredor-externo-em-curitiba).",
+    ],
+    sections: [
+      {
+        heading: "Policarbonato: varal seco sem perder a luz",
+        paragraphs: [
+          "A cobertura em policarbonato é a solução mais instalada em áreas de serviço porque resolve os dois problemas ao mesmo tempo: barra a chuva sobre tanque, máquina e varal e mantém a luz natural que ajuda a roupa a secar e ilumina a cozinha e os cômodos vizinhos. Área de serviço coberta com material opaco escurece a casa e deixa o varal úmido por mais tempo.",
+          "As coberturas em policarbonato partem de R$ 240/m². A escolha entre chapa compacta e alveolar deve comparar cor, transparência, espessura e fabricante em cada proposta, como detalhamos no artigo [policarbonato alveolar ou compacto: qual escolher](/blog/policarbonato-alveolar-ou-compacto-qual-escolher-curitiba).",
+        ],
+        list: [
+          "Melhor para: lavanderia e área de serviço com janelas dos cômodos",
+          "Vantagem: varal protegido e iluminado, sem escurecer a casa",
+          "Material: chapas de policarbonato compacto ou alveolar sobre estrutura metálica",
+          "Preço de referência: a partir de R$ 240/m²",
+        ],
+      },
+      {
+        heading: "Cobertura fixa em lona: sombra total na área de serviço",
+        paragraphs: [
+          "Onde a área de serviço não tem janelas importantes — fundos da casa, lateral de muro, edícula — a cobertura fixa em lona vinílica entrega sombra total com o menor investimento por metro quadrado. Os toldos e coberturas fixos partem de R$ 220/m² neste guia.",
+          "A durabilidade de referência é de 5 a 8 anos para lonas vinílicas Sansuy e de 8 a 12 anos para lonas acrílicas importadas, com limpeza a cada 3 meses. Quando a lona cansar, a [troca de lona do toldo](/blog/troca-de-lona-de-toldo-em-curitiba-quando-trocar) renova a cobertura sem trocar a estrutura, com economia de até 50% em relação a uma cobertura nova.",
+        ],
+        list: [
+          "Melhor para: área de serviço sem janelas dos cômodos e fundos da casa",
+          "Vantagem: sombra total e menor investimento por metro quadrado",
+          "Material: lona vinílica ou acrílica, estrutura em aço galvanizado ou alumínio",
+          "Preço de referência: a partir de R$ 220/m²",
+        ],
+      },
+      {
+        heading: "Inclinação, escoamento e altura do varal",
+        paragraphs: [
+          "Três decisões definem o projeto da área de serviço: a inclinação da cobertura, para a água escoar sem empoçar sobre as chapas ou a lona; o destino dessa água, que não pode despejar sobre o vizinho nem sobre a própria área; e a altura livre, que deve acomodar o varal de teto ou de chão sem encostar na roupa estendida.",
+          "A fixação na parede da casa, em pilares ou nos dois lados é conferida na visita técnica gratuita, com as medidas reais do espaço. Se a lateral também precisa de fechamento contra vento e chuva de lado, veja o guia de [cortina de lona e fechamento lateral em Curitiba](/blog/cortina-de-lona-fechamento-lateral-em-curitiba).",
+        ],
+      },
+      {
+        heading: "Área de serviço coberta também protege tanque, máquina e piso",
+        paragraphs: [
+          "Além de salvar a roupa da chuva, a cobertura reduz o respingo na parede, protege tanque e máquina da exposição direta ao tempo e diminui o lodo e o escorregamento do piso. Quem lava roupa em dias de garoa curitibana ganha um varal que continua secando protegido.",
+          "Compare os modelos no guia [toldo retrátil ou fixo: qual escolher em Curitiba](/blog/toldo-retratil-ou-fixo-qual-escolher-curitiba) — em área de serviço, a cobertura fixa é a regra, porque o espaço precisa estar protegido todos os dias, sem operação. Veja a tabela reunida no artigo [quanto custa um toldo em Curitiba](/blog/quanto-custa-toldo-em-curitiba-preco-m2).",
+        ],
+      },
+      {
+        heading: "Atendimento em Curitiba e na região metropolitana",
+        paragraphs: [
+          "As empresas listadas neste guia atendem casas em Curitiba inteira — no Centro, no Batel, no Água Verde, no Portão, no Pinheirinho, no Boqueirão, no CIC e no Santa Felicidade — e nas cidades da região metropolitana, como São José dos Pinhais, Colombo, Pinhais, Araucária e Campo Largo. Cada empresa responde pelo próprio orçamento, prazo e garantia.",
+          "A manutenção segue a rotina simples do guia de [manutenção e limpeza de toldo em Curitiba](/blog/manutencao-e-limpeza-de-toldo-em-curitiba): limpeza a cada 3 meses, com água fria, detergente neutro e escova macia, nunca cloro ou produtos abrasivos.",
+        ],
+      },
+      {
+        heading: "Como pedir o orçamento da cobertura da área de serviço",
+        paragraphs: [
+          "Comece sem visita: envie fotos da lavanderia e as medidas aproximadas de comprimento e largura pelo WhatsApp, contando o que o espaço reúne — tanque, máquina, varal e circulação. Com isso, a empresa indica o material e a faixa de preço.",
+          "Depois, confirme na visita técnica gratuita a fixação, a inclinação, a altura do varal e o escoamento da água, e peça os prazos separados para medição, fabricação e montagem. Dúvidas gerais estão reunidas na [página de perguntas frequentes](/faq).",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Qual é a melhor cobertura para lavanderia e área de serviço?",
+        a: "O policarbonato é o mais instalado, porque barra a chuva sobre tanque, máquina e varal mantendo a luz natural que ajuda a roupa a secar. Onde não há janelas importantes, a cobertura fixa em lona entrega sombra total com menor investimento por metro quadrado.",
+      },
+      {
+        q: "Quanto custa cobrir a lavanderia ou a área de serviço em Curitiba?",
+        a: "Os valores de referência deste guia são: cobertura fixa em lona vinílica a partir de R$ 220/m² e cobertura em policarbonato a partir de R$ 240/m². O preço final varia conforme o comprimento, a largura, a estrutura e a fixação.",
+      },
+      {
+        q: "A cobertura da área de serviço escurece os cômodos da casa?",
+        a: "Com policarbonato, não: as chapas filtram o sol direto e mantêm a luz natural chegando às janelas vizinhas e ao varal. A cobertura em lona, por ser opaca, é indicada para áreas de serviço sem janelas importantes.",
+      },
+      {
+        q: "Para onde vai a água da chuva da cobertura da lavanderia?",
+        a: "A inclinação e o destino da água são definidos no projeto para não despejar sobre o vizinho nem sobre a própria área de serviço. Esses pontos são conferidos na visita técnica gratuita, com as medidas reais do espaço.",
+      },
+      {
+        q: "A visita técnica para medir a área de serviço é gratuita?",
+        a: "Sim, a visita técnica é gratuita e sem compromisso. Antes dela, envie fotos do espaço e as medidas aproximadas pelo WhatsApp para a empresa indicar o material e a faixa de preço.",
+      },
+    ],
+  },
 ];
 
 export const getBlogPost = (slug: string) =>

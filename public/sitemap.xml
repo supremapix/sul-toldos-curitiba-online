@@ -11,7 +11,7 @@
   <!-- Blog -->
   <url>
     <loc>https://www.sultoldos.app.br/blog</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -136,6 +136,19 @@
   <url>
     <loc>https://www.sultoldos.app.br/blog/cobertura-para-passagem-e-corredor-externo-em-curitiba</loc>
     <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://www.sultoldos.app.br/blog/toldo-para-academia-em-curitiba-area-externa</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.sultoldos.app.br/blog/cobertura-para-lavanderia-e-area-de-servico-em-curitiba</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
