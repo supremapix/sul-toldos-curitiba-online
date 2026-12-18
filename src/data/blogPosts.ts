@@ -2098,6 +2098,192 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "toldo-para-clinica-e-consultorio-em-curitiba",
+    title: "Toldo para clínica e consultório em Curitiba",
+    description:
+      "Toldo para clínica e consultório em Curitiba: retrátil a partir de R$ 250/m², fixo R$ 220/m², policarbonato R$ 240/m². Sombra na espera e na entrada.",
+    date: "2026-12-17",
+    dateLabel: "17 de dezembro de 2026",
+    cover: "/assets/blog/capa-toldo-clinica-consultorio-curitiba.svg",
+    coverAlt:
+      "Entrada de clínica em Curitiba com toldo retrátil em lona clara sobre área de espera externa com bancos e plantas, araucárias ao fundo — Toldos em Curitiba, (41) 99800-0366",
+    intro: [
+      "A primeira impressão de uma clínica começa antes da recepção: paciente que espera no sol, chega molhado da chuva ou não encontra sombra na entrada já entra desconfortável na consulta. Em Curitiba, onde o tempo muda no mesmo dia, a entrada e a área de espera externa pedem cobertura pensada para o fluxo de pessoas — sem escurecer o interior e sem atrapalhar a fachada.",
+      "Neste guia, mostramos os modelos mais instalados em clínicas e consultórios de Curitiba — toldo retrátil articulado, cobertura fixa em lona e cobertura em policarbonato — com os preços de referência publicados neste guia. Para a fachada com a marca da clínica, veja também [toldo para fachada comercial com logomarca em Curitiba](/blog/toldo-para-fachada-comercial-com-logomarca-curitiba).",
+    ],
+    sections: [
+      {
+        heading: "Retrátil articulado: sombra na espera sem fechar a fachada",
+        paragraphs: [
+          "O toldo retrátil articulado é o modelo mais usado sobre entradas e áreas de espera externas porque a sombra acompanha o movimento do dia: aberto nos horários de pico e de sol forte, recolhido quando a clínica fecha ou quando o vento aperta. Os retráteis manuais partem de R$ 250/m² e os automáticos partem de R$ 380/m².",
+          "Na clínica, o cuidado decisivo é a operação: é preciso definir quem abre e recolhe o toldo e em quais condições de vento ele deve ficar recolhido, já que a lona aberta funciona como uma vela e força os braços articulados. Compare os modelos no guia [toldo retrátil ou fixo: qual escolher em Curitiba](/blog/toldo-retratil-ou-fixo-qual-escolher-curitiba).",
+        ],
+        list: [
+          "Melhor para: entrada, espera externa e janelas de salas de atendimento",
+          "Vantagem: sombra quando precisa, fachada livre quando não precisa",
+          "Material: lona acrílica ou vinílica, braços articulados",
+          "Preço de referência: manual a partir de R$ 250/m²; automático a partir de R$ 380/m²",
+        ],
+      },
+      {
+        heading: "Cobertura fixa em lona: proteção contínua na entrada",
+        paragraphs: [
+          "Onde a entrada precisa de proteção o tempo todo — desembarque de pacientes, acesso de ambulância, rampa e circulação entre blocos — a cobertura fixa em lona vinílica sobre estrutura metálica resolve sem operação diária: ninguém precisa abrir ou recolher nada, e pacientes, acompanhantes e equipe ficam protegidos de sol e chuva inclusive fora do horário de atendimento.",
+          "Os toldos e coberturas fixos partem de R$ 220/m², o menor investimento por metro quadrado entre as opções deste guia. A durabilidade de referência é de 5 a 8 anos para lonas vinílicas Sansuy e de 8 a 12 anos para lonas acrílicas importadas, com limpeza a cada 3 meses. Para áreas de convivência, veja [toldo para área de lazer de condomínio em Curitiba](/blog/toldo-para-area-de-lazer-de-condominio-em-curitiba).",
+        ],
+        list: [
+          "Melhor para: entrada principal, rampa de acesso e circulação entre blocos",
+          "Vantagem: proteção contínua, sem operação e sem depender da equipe",
+          "Material: lona vinílica ou acrílica, estrutura em aço galvanizado ou alumínio",
+          "Preço de referência: a partir de R$ 220/m²",
+        ],
+      },
+      {
+        heading: "Policarbonato: cobertura clara junto às janelas",
+        paragraphs: [
+          "Quando a cobertura fica junto a janelas de consultórios e salas de exame que dependem de luz natural, a cobertura em policarbonato protege da chuva filtrando o sol direto sem escurecer o interior. As coberturas em policarbonato partem de R$ 240/m².",
+          "A escolha entre chapa compacta e alveolar deve comparar cor, transparência, espessura e fabricante em cada proposta, como detalhamos no artigo [policarbonato alveolar ou compacto: qual escolher](/blog/policarbonato-alveolar-ou-compacto-qual-escolher-curitiba).",
+        ],
+      },
+      {
+        heading: "O que a clínica deve conferir na proposta",
+        paragraphs: [
+          "Peça propostas com os mesmos itens — estrutura, lona ou chapas, fixação, arremates, escoamento da água e instalação — para comparar valores equivalentes entre empresas. A fixação em parede, laje ou pilares existentes e o caminho da água da chuva são conferidos na visita técnica gratuita.",
+          "Como o uso é de saúde e o fluxo é intenso, vale registrar o modelo escolhido, a área coberta e as condições de manutenção, e pedir os prazos separados para medição, fabricação e montagem. Veja a tabela reunida no artigo [quanto custa um toldo em Curitiba](/blog/quanto-custa-toldo-em-curitiba-preco-m2).",
+        ],
+      },
+      {
+        heading: "Atendimento em Curitiba e na região metropolitana",
+        paragraphs: [
+          "As empresas listadas neste guia atendem clínicas e consultórios em Curitiba inteira — no Centro, no Batel, no Água Verde, no Portão, no Pinheirinho, no Boqueirão, no CIC e no Santa Felicidade — e nas cidades da região metropolitana, como São José dos Pinhais, Colombo, Pinhais, Araucária e Campo Largo. Cada empresa responde pelo próprio orçamento, prazo e garantia.",
+          "A manutenção segue a rotina simples do guia de [manutenção e limpeza de toldo em Curitiba](/blog/manutencao-e-limpeza-de-toldo-em-curitiba): limpeza a cada 3 meses, com água fria, detergente neutro e escova macia, nunca cloro ou produtos abrasivos. Quando a lona cansar, a [troca de lona do toldo](/blog/troca-de-lona-de-toldo-em-curitiba-quando-trocar) renova a cobertura sem trocar a estrutura, com economia de até 50% em relação a uma cobertura nova.",
+        ],
+      },
+      {
+        heading: "Como pedir o orçamento para a clínica",
+        paragraphs: [
+          "Comece sem visita: envie fotos da entrada e da área de espera e as medidas aproximadas do espaço a cobrir pelo WhatsApp, contando o uso principal — espera, desembarque, rampa ou circulação. Com isso, a empresa indica o modelo e a faixa de preço.",
+          "Depois, confirme na visita técnica gratuita a fixação, a inclinação e o escoamento da água, e peça os prazos separados para medição, fabricação e montagem. Dúvidas gerais estão reunidas na [página de perguntas frequentes](/faq).",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Qual é o melhor toldo para a entrada da clínica?",
+        a: "Sobre a entrada e a espera externa, o toldo retrátil articulado é o mais usado, porque a sombra acompanha o movimento do dia. Para desembarque, rampa e circulação, a cobertura fixa em lona protege sem operação diária. O policarbonato atende os pontos que precisam manter a luz natural.",
+      },
+      {
+        q: "Quanto custa cobrir a entrada de uma clínica em Curitiba?",
+        a: "Os valores de referência deste guia são: cobertura fixa em lona vinílica a partir de R$ 220/m², cobertura em policarbonato a partir de R$ 240/m², toldo retrátil manual a partir de R$ 250/m² e automático a partir de R$ 380/m². O preço final varia conforme a área, a estrutura e a fixação.",
+      },
+      {
+        q: "Quem opera o toldo retrátil na clínica?",
+        a: "É preciso definir em regra interna quem abre e recolhe o toldo e em quais condições de vento ele deve ficar recolhido, já que a lona aberta funciona como uma vela e força os braços articulados. Onde não há quem opere, a cobertura fixa é a escolha mais segura.",
+      },
+      {
+        q: "A cobertura pode ficar junto às janelas dos consultórios?",
+        a: "Sim, e nesses pontos o policarbonato costuma ser indicado: ele protege da chuva filtrando o sol direto sem escurecer os ambientes vizinhos. A fixação e o escoamento da água são conferidos na visita técnica gratuita.",
+      },
+      {
+        q: "A visita técnica para medir a entrada é gratuita?",
+        a: "Sim, a visita técnica é gratuita e sem compromisso. Antes dela, envie fotos do espaço e as medidas aproximadas pelo WhatsApp para a empresa indicar o material e a faixa de preço.",
+      },
+    ],
+  },
+  {
+    slug: "cobertura-para-deposito-e-area-de-maquinas-em-curitiba",
+    title: "Cobertura para depósito e área de máquinas em Curitiba",
+    description:
+      "Cobertura para depósito e área de máquinas em Curitiba: policarbonato a partir de R$ 240/m², fixa em lona R$ 220/m². Proteja estoque, gerador e equipamentos.",
+    date: "2026-12-17",
+    dateLabel: "17 de dezembro de 2026",
+    cover: "/assets/blog/capa-cobertura-deposito-maquinas-curitiba.svg",
+    coverAlt:
+      "Pátio de empresa em Curitiba com cobertura fixa em policarbonato sobre depósito externo com gerador, máquinas e caixas de estoque organizadas — Toldos em Curitiba, (41) 99800-0366",
+    intro: [
+      "Depósito externo, casa de máquinas e área do gerador costumam ser os pontos mais esquecidos da empresa — até a primeira chuva forte molhar estoque, enferrujar equipamento ou interromper uma operação. Em Curitiba, cobrir essas áreas com a estrutura certa protege o patrimônio o ano inteiro, sem precisar construir um galpão novo.",
+      "Neste guia, mostramos as soluções mais instaladas em depósitos e áreas de máquinas de Curitiba — cobertura em policarbonato, cobertura fixa em lona e fechamento lateral em PVC cristal — com os preços de referência publicados neste guia. Para circulação entre blocos, veja também [cobertura para passagem e corredor externo em Curitiba](/blog/cobertura-para-passagem-e-corredor-externo-em-curitiba).",
+    ],
+    sections: [
+      {
+        heading: "Policarbonato: cobertura resistente para a área de máquinas",
+        paragraphs: [
+          "A cobertura em policarbonato é a mais indicada sobre gerador, compressores e casa de máquinas porque protege da chuva mantendo ventilação e luz natural no ambiente de trabalho, sem reter o calor como uma cobertura totalmente fechada faria. As coberturas em policarbonato partem de R$ 240/m².",
+          "A escolha entre chapa compacta e alveolar deve comparar resistência, cor, transparência, espessura e fabricante em cada proposta, como detalhamos no artigo [policarbonato alveolar ou compacto: qual escolher](/blog/policarbonato-alveolar-ou-compacto-qual-escolher-curitiba). A inclinação e o escoamento da água são definidos no projeto para não despejar sobre equipamentos nem sobre a circulação.",
+        ],
+        list: [
+          "Melhor para: casa de máquinas, gerador, compressores e depósito coberto",
+          "Vantagem: proteção da chuva com luz natural e ventilação preservadas",
+          "Material: policarbonato alveolar ou compacto, estrutura metálica",
+          "Preço de referência: a partir de R$ 240/m²",
+        ],
+      },
+      {
+        heading: "Cobertura fixa em lona: depósito externo protegido o dia todo",
+        paragraphs: [
+          "Onde o depósito guarda estoque, paletes e materiais que entram e saem o dia todo, a cobertura fixa em lona vinílica sobre estrutura metálica protege sem operação diária e com o menor investimento por metro quadrado deste guia: os fixos partem de R$ 220/m².",
+          "A durabilidade de referência é de 5 a 8 anos para lonas vinílicas Sansuy e de 8 a 12 anos para lonas acrílicas importadas, com limpeza a cada 3 meses. Para veículos da empresa, veja [cobertura para estacionamento de empresa em Curitiba](/blog/cobertura-para-estacionamento-de-empresa-em-curitiba).",
+        ],
+        list: [
+          "Melhor para: estoque externo, paletes, carga e descarga coberta",
+          "Vantagem: proteção contínua, sem operação e sem depender da equipe",
+          "Material: lona vinílica ou acrílica, estrutura em aço galvanizado ou alumínio",
+          "Preço de referência: a partir de R$ 220/m²",
+        ],
+      },
+      {
+        heading: "Fechamento lateral em PVC cristal: vento e chuva de lado",
+        paragraphs: [
+          "Quando o problema não é só a chuva de cima, mas o vento com chuva que entra pela lateral do depósito, o fechamento vertical em PVC cristal protege o estoque sem fechar o ambiente de vez: ele é transparente, pode ser enrolado nos dias bons e mantém a luz natural. Os fechamentos em PVC cristal partem de R$ 220/m².",
+          "O fechamento lateral combina com a cobertura de policarbonato ou de lona e é detalhado no artigo [fechamento vertical em PVC cristal em Curitiba](/blog/fechamento-vertical-pvc-cristal-em-curitiba) e no guia de [cortina de lona e fechamento lateral em Curitiba](/blog/cortina-de-lona-fechamento-lateral-em-curitiba).",
+        ],
+      },
+      {
+        heading: "O que a empresa deve conferir na proposta",
+        paragraphs: [
+          "Peça propostas com os mesmos itens — estrutura, lona ou chapas, fixação, arremates, escoamento da água e instalação — para comparar valores equivalentes entre empresas. Altura livre para empilhadeira e caminhão, vão sem pilares no meio da circulação e caminho da água da chuva são conferidos na visita técnica gratuita.",
+          "Vale registrar o modelo escolhido, a área coberta e as condições de manutenção, e pedir os prazos separados para medição, fabricação e montagem. Veja a tabela reunida no artigo [quanto custa um toldo em Curitiba](/blog/quanto-custa-toldo-em-curitiba-preco-m2).",
+        ],
+      },
+      {
+        heading: "Atendimento em Curitiba e na região metropolitana",
+        paragraphs: [
+          "As empresas listadas neste guia atendem depósitos e áreas técnicas em Curitiba inteira — no Centro, no Batel, no Água Verde, no Portão, no Pinheirinho, no Boqueirão, no CIC e no Santa Felicidade — e nas cidades da região metropolitana, como São José dos Pinhais, Colombo, Pinhais, Araucária e Campo Largo. Cada empresa responde pelo próprio orçamento, prazo e garantia.",
+          "A manutenção segue a rotina simples do guia de [manutenção e limpeza de toldo em Curitiba](/blog/manutencao-e-limpeza-de-toldo-em-curitiba): limpeza a cada 3 meses, com água fria, detergente neutro e escova macia, nunca cloro ou produtos abrasivos. Quando a lona cansar, a [troca de lona do toldo](/blog/troca-de-lona-de-toldo-em-curitiba-quando-trocar) renova a cobertura sem trocar a estrutura, com economia de até 50% em relação a uma cobertura nova.",
+        ],
+      },
+      {
+        heading: "Como pedir o orçamento para o depósito",
+        paragraphs: [
+          "Comece sem visita: envie fotos do depósito ou da área de máquinas e as medidas aproximadas do espaço a cobrir pelo WhatsApp, contando o que fica guardado ali — estoque, gerador, máquinas ou carga e descarga. Com isso, a empresa indica o modelo e a faixa de preço.",
+          "Depois, confirme na visita técnica gratuita a fixação, a altura livre, a inclinação e o escoamento da água, e peça os prazos separados para medição, fabricação e montagem. Dúvidas gerais estão reunidas na [página de perguntas frequentes](/faq).",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Qual é a melhor cobertura para a área de máquinas?",
+        a: "O policarbonato costuma ser o mais indicado sobre gerador e máquinas, porque protege da chuva mantendo luz natural e ventilação. Para estoque e carga e descarga, a cobertura fixa em lona protege o dia todo com menor investimento por metro quadrado.",
+      },
+      {
+        q: "Quanto custa cobrir um depósito externo em Curitiba?",
+        a: "Os valores de referência deste guia são: cobertura fixa em lona vinílica a partir de R$ 220/m², fechamento vertical em PVC cristal a partir de R$ 220/m² e cobertura em policarbonato a partir de R$ 240/m². O preço final varia conforme a área, a estrutura, a altura e a fixação.",
+      },
+      {
+        q: "A cobertura atrapalha a ventilação do gerador?",
+        a: "Não, quando o projeto mantém as laterais abertas ou usa fechamento que pode ser enrolado. A ventilação e a saída de gases do gerador são conferidas na visita técnica gratuita antes da instalação.",
+      },
+      {
+        q: "Dá para fechar a lateral do depósito contra vento e chuva?",
+        a: "Sim, com fechamento vertical em PVC cristal, que é transparente, mantém a luz natural e pode ser enrolado nos dias bons. Ele parte de R$ 220/m² e combina com a cobertura de policarbonato ou de lona.",
+      },
+      {
+        q: "A visita técnica para medir o depósito é gratuita?",
+        a: "Sim, a visita técnica é gratuita e sem compromisso. Antes dela, envie fotos do espaço e as medidas aproximadas pelo WhatsApp para a empresa indicar o material e a faixa de preço.",
+      },
+    ],
+  },
 ];
 
 export const getBlogPost = (slug: string) =>
