@@ -2284,6 +2284,192 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "toldo-para-pet-shop-e-banho-e-tosa-em-curitiba",
+    title: "Toldo para pet shop e banho e tosa em Curitiba",
+    description:
+      "Toldo para pet shop e banho e tosa em Curitiba: retrátil a partir de R$ 250/m², fixo R$ 220/m² e PVC cristal R$ 220/m². Sombra na espera e na entrada.",
+    date: "2026-12-18",
+    dateLabel: "18 de dezembro de 2026",
+    cover: "/assets/blog/capa-toldo-pet-shop-curitiba.svg",
+    coverAlt:
+      "Fachada de pet shop em Curitiba com toldo retrátil em lona sobre área de espera externa com tutores e cães, araucárias ao fundo — Toldos em Curitiba, (41) 99800-0366",
+    intro: [
+      "Quem leva o cachorro para o banho sabe: a espera na calçada, no sol forte ou na chuva, estressa o pet e o tutor antes mesmo do atendimento começar. Em Curitiba, onde o tempo muda no mesmo dia, a entrada e a área de espera do pet shop pedem cobertura pensada para o fluxo de tutores e animais — sem escurecer a vitrine e sem atrapalhar a entrada e a saída dos pets.",
+      "Neste guia, mostramos os modelos mais instalados em pet shops e serviços de banho e tosa de Curitiba — toldo retrátil articulado, cobertura fixa em lona e fechamento lateral em PVC cristal — com os preços de referência publicados neste guia. Para a fachada com a marca da loja, veja também [toldo para fachada comercial com logomarca em Curitiba](/blog/toldo-para-fachada-comercial-com-logomarca-curitiba).",
+    ],
+    sections: [
+      {
+        heading: "Retrátil articulado: sombra na espera sem fechar a vitrine",
+        paragraphs: [
+          "O toldo retrátil articulado é o modelo mais usado sobre a entrada e a área de espera externa do pet shop porque a sombra acompanha o movimento do dia: aberto nos horários de pico de banho e tosa e de sol forte, recolhido quando a loja fecha ou quando o vento aperta. Os retráteis manuais partem de R$ 250/m² e os automáticos partem de R$ 380/m².",
+          "Na operação da loja, o cuidado decisivo é definir quem abre e recolhe o toldo e em quais condições de vento ele deve ficar recolhido, já que a lona aberta funciona como uma vela e força os braços articulados. Compare os modelos no guia [toldo retrátil ou fixo: qual escolher em Curitiba](/blog/toldo-retratil-ou-fixo-qual-escolher-curitiba).",
+        ],
+        list: [
+          "Melhor para: entrada, espera externa de tutores e vitrine da loja",
+          "Vantagem: sombra quando precisa, fachada livre quando não precisa",
+          "Material: lona acrílica ou vinílica, braços articulados",
+          "Preço de referência: manual a partir de R$ 250/m²; automático a partir de R$ 380/m²",
+        ],
+      },
+      {
+        heading: "Cobertura fixa em lona: proteção contínua na entrada e na saída",
+        paragraphs: [
+          "Onde a entrada precisa de proteção o tempo todo — embarque e desembarque dos pets, entrega de ração e circulação entre a loja e o banho e tosa — a cobertura fixa em lona vinílica sobre estrutura metálica resolve sem operação diária: ninguém precisa abrir ou recolher nada, e tutores, pets e equipe ficam protegidos de sol e chuva inclusive fora do horário de atendimento.",
+          "Os toldos e coberturas fixos partem de R$ 220/m², o menor investimento por metro quadrado entre as opções deste guia. A durabilidade de referência é de 5 a 8 anos para lonas vinílicas Sansuy e de 8 a 12 anos para lonas acrílicas importadas, com limpeza a cada 3 meses. Para lojas de rua em geral, veja [toldo para loja de rua e vitrine em Curitiba](/blog/toldo-para-loja-de-rua-e-vitrine-em-curitiba).",
+        ],
+        list: [
+          "Melhor para: entrada principal, embarque dos pets e circulação coberta",
+          "Vantagem: proteção contínua, sem operação e sem depender da equipe",
+          "Material: lona vinílica ou acrílica, estrutura em aço galvanizado ou alumínio",
+          "Preço de referência: a partir de R$ 220/m²",
+        ],
+      },
+      {
+        heading: "Fechamento lateral em PVC cristal: espera protegida do vento",
+        paragraphs: [
+          "Quando a área de espera fica na lateral ou no fundo da loja, o vento com chuva entra de lado e molha tutores e pets mesmo com cobertura por cima. O fechamento vertical em PVC cristal protege esse ponto sem fechar o ambiente de vez: ele é transparente, pode ser enrolado nos dias bons e mantém a luz natural e a visão da rua. Os fechamentos em PVC cristal partem de R$ 220/m².",
+          "O fechamento lateral combina com o toldo retrátil ou com a cobertura fixa e é detalhado no artigo [fechamento vertical em PVC cristal em Curitiba](/blog/fechamento-vertical-pvc-cristal-em-curitiba) e no guia de [cortina de lona e fechamento lateral em Curitiba](/blog/cortina-de-lona-fechamento-lateral-em-curitiba).",
+        ],
+      },
+      {
+        heading: "O que o pet shop deve conferir na proposta",
+        paragraphs: [
+          "Peça propostas com os mesmos itens — estrutura, lona ou fechamento, fixação, arremates, escoamento da água e instalação — para comparar valores equivalentes entre empresas. A fixação em parede, marquise ou pilares existentes, a altura livre para a circulação de tutores com pets no colo ou na guia e o caminho da água da chuva são conferidos na visita técnica gratuita.",
+          "Como o fluxo de animais é intenso, vale registrar o modelo escolhido, a área coberta e as condições de manutenção, e pedir os prazos separados para medição, fabricação e montagem. Veja a tabela reunida no artigo [quanto custa um toldo em Curitiba](/blog/quanto-custa-toldo-em-curitiba-preco-m2).",
+        ],
+      },
+      {
+        heading: "Atendimento em Curitiba e na região metropolitana",
+        paragraphs: [
+          "As empresas listadas neste guia atendem pet shops em Curitiba inteira — no Centro, no Batel, no Água Verde, no Portão, no Pinheirinho, no Boqueirão, no CIC e no Santa Felicidade — e nas cidades da região metropolitana, como São José dos Pinhais, Colombo, Pinhais, Araucária e Campo Largo. Cada empresa responde pelo próprio orçamento, prazo e garantia.",
+          "A manutenção segue a rotina simples do guia de [manutenção e limpeza de toldo em Curitiba](/blog/manutencao-e-limpeza-de-toldo-em-curitiba): limpeza a cada 3 meses, com água fria, detergente neutro e escova macia, nunca cloro ou produtos abrasivos — cuidado importante num ambiente frequentado por animais. Quando a lona cansar, a [troca de lona do toldo](/blog/troca-de-lona-de-toldo-em-curitiba-quando-trocar) renova a cobertura sem trocar a estrutura, com economia de até 50% em relação a uma cobertura nova.",
+        ],
+      },
+      {
+        heading: "Como pedir o orçamento para o pet shop",
+        paragraphs: [
+          "Comece sem visita: envie fotos da entrada e da área de espera e as medidas aproximadas do espaço a cobrir pelo WhatsApp, contando o uso principal — espera de tutores, embarque dos pets ou circulação entre loja e banho e tosa. Com isso, a empresa indica o modelo e a faixa de preço.",
+          "Depois, confirme na visita técnica gratuita a fixação, a inclinação e o escoamento da água, e peça os prazos separados para medição, fabricação e montagem. Dúvidas gerais estão reunidas na [página de perguntas frequentes](/faq).",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Qual é o melhor toldo para a entrada do pet shop?",
+        a: "Sobre a entrada e a espera externa, o toldo retrátil articulado é o mais usado, porque a sombra acompanha o movimento do dia. Para embarque dos pets e circulação, a cobertura fixa em lona protege sem operação diária. O fechamento em PVC cristal atende as laterais expostas ao vento com chuva.",
+      },
+      {
+        q: "Quanto custa cobrir a espera de um pet shop em Curitiba?",
+        a: "Os valores de referência deste guia são: cobertura fixa em lona vinílica a partir de R$ 220/m², fechamento vertical em PVC cristal a partir de R$ 220/m², toldo retrátil manual a partir de R$ 250/m² e automático a partir de R$ 380/m². O preço final varia conforme a área, a estrutura e a fixação.",
+      },
+      {
+        q: "Quem opera o toldo retrátil no pet shop?",
+        a: "É preciso definir em regra interna quem abre e recolhe o toldo e em quais condições de vento ele deve ficar recolhido, já que a lona aberta funciona como uma vela e força os braços articulados. Onde não há quem opere, a cobertura fixa é a escolha mais segura.",
+      },
+      {
+        q: "Dá para proteger a espera do vento e da chuva de lado?",
+        a: "Sim, com fechamento vertical em PVC cristal, que é transparente, mantém a luz natural e a visão da rua e pode ser enrolado nos dias bons. Ele parte de R$ 220/m² e combina com o toldo retrátil ou com a cobertura fixa.",
+      },
+      {
+        q: "A visita técnica para medir a entrada é gratuita?",
+        a: "Sim, a visita técnica é gratuita e sem compromisso. Antes dela, envie fotos do espaço e as medidas aproximadas pelo WhatsApp para a empresa indicar o material e a faixa de preço.",
+      },
+    ],
+  },
+  {
+    slug: "cobertura-para-quadra-esportiva-em-curitiba",
+    title: "Cobertura para quadra esportiva em Curitiba",
+    description:
+      "Cobertura para quadra esportiva em Curitiba: policarbonato a partir de R$ 240/m² e cobertura fixa em lona R$ 220/m². Jogo protegido de sol e chuva.",
+    date: "2026-12-18",
+    dateLabel: "18 de dezembro de 2026",
+    cover: "/assets/blog/capa-cobertura-quadra-esportiva-curitiba.svg",
+    coverAlt:
+      "Quadra esportiva de escola em Curitiba com cobertura em policarbonato sobre estrutura metálica, alunos ao fundo e araucárias no entorno — Toldos em Curitiba, (41) 99800-0366",
+    intro: [
+      "Aula de educação física cancelada pela chuva, treino interrompido pelo sol forte e quadra inutilizada por semanas no inverno: quem administra escola, clube ou condomínio em Curitiba conhece esse roteiro. Cobrir a quadra esportiva com a estrutura certa devolve o espaço ao uso o ano inteiro, sem precisar construir um ginásio fechado.",
+      "Neste guia, mostramos as soluções mais instaladas em quadras esportivas de Curitiba — cobertura em policarbonato e cobertura fixa em lona sobre estrutura metálica — com os preços de referência publicados neste guia. Para outras áreas de convivência do condomínio, veja também [toldo para área de lazer de condomínio em Curitiba](/blog/toldo-para-area-de-lazer-de-condominio-em-curitiba).",
+    ],
+    sections: [
+      {
+        heading: "Policarbonato: cobertura clara para jogar o dia todo",
+        paragraphs: [
+          "A cobertura em policarbonato é a mais indicada sobre a quadra porque protege da chuva mantendo a luz natural sobre o piso de jogo, sem escurecer o ambiente nem exigir iluminação acesa durante o dia. As coberturas em policarbonato partem de R$ 240/m².",
+          "A escolha entre chapa compacta e alveolar deve comparar resistência, cor, transparência, espessura e fabricante em cada proposta, como detalhamos no artigo [policarbonato alveolar ou compacto: qual escolher](/blog/policarbonato-alveolar-ou-compacto-qual-escolher-curitiba). A inclinação e o escoamento da água são definidos no projeto para não despejar sobre a quadra nem sobre a circulação do entorno.",
+        ],
+        list: [
+          "Melhor para: quadras de escolas, clubes e condomínios com uso diurno intenso",
+          "Vantagem: proteção da chuva com luz natural sobre o piso de jogo",
+          "Material: policarbonato alveolar ou compacto, estrutura metálica",
+          "Preço de referência: a partir de R$ 240/m²",
+        ],
+      },
+      {
+        heading: "Cobertura fixa em lona: quadra protegida com menor investimento",
+        paragraphs: [
+          "Onde a prioridade é proteger a quadra de sol e chuva com o menor investimento por metro quadrado, a cobertura fixa em lona vinílica sobre estrutura metálica resolve sem operação diária: ninguém precisa abrir ou recolher nada, e o espaço fica disponível para aulas, treinos e eventos em qualquer tempo. Os toldos e coberturas fixos partem de R$ 220/m².",
+          "A durabilidade de referência é de 5 a 8 anos para lonas vinílicas Sansuy e de 8 a 12 anos para lonas acrílicas importadas, com limpeza a cada 3 meses. Para cobrir outras áreas externas da escola ou do condomínio, veja [cobertura para terraço em Curitiba](/blog/cobertura-para-terraco-em-curitiba-policarbonato-ou-lona).",
+        ],
+        list: [
+          "Melhor para: quadras de condomínios, escolas e espaços de treino",
+          "Vantagem: proteção contínua, sem operação e sem depender da equipe",
+          "Material: lona vinílica ou acrílica, estrutura em aço galvanizado ou alumínio",
+          "Preço de referência: a partir de R$ 220/m²",
+        ],
+      },
+      {
+        heading: "Estrutura e vão livre: o que define o projeto da quadra",
+        paragraphs: [
+          "Diferente de uma entrada ou de uma varanda, a quadra exige vão livre sem pilares no meio da área de jogo e altura suficiente para a trajetória da bola. Por isso o projeto define a estrutura — pilares laterais, tesouras e fixação — a partir das medidas reais da quadra e do uso previsto: futsal, vôlei, basquete ou uso poliesportivo.",
+          "Altura livre, posição dos pilares fora da área de jogo, inclinação da cobertura e caminho da água da chuva são conferidos na visita técnica gratuita, antes de qualquer valor fechado. Para áreas de máquinas e apoio, veja [cobertura para depósito e área de máquinas em Curitiba](/blog/cobertura-para-deposito-e-area-de-maquinas-em-curitiba).",
+        ],
+      },
+      {
+        heading: "O que a escola ou o condomínio deve conferir na proposta",
+        paragraphs: [
+          "Peça propostas com os mesmos itens — estrutura, lona ou chapas, fixação, arremates, escoamento da água e instalação — para comparar valores equivalentes entre empresas. Em condomínios e escolas, vale apresentar a proposta com o modelo, a área coberta e as condições de manutenção registrados para aprovação em assembleia ou pela direção.",
+          "Peça também os prazos separados para medição, fabricação e montagem, para programar a obra sem interromper o calendário de aulas e treinos. Veja a tabela reunida no artigo [quanto custa um toldo em Curitiba](/blog/quanto-custa-toldo-em-curitiba-preco-m2).",
+        ],
+      },
+      {
+        heading: "Atendimento em Curitiba e na região metropolitana",
+        paragraphs: [
+          "As empresas listadas neste guia atendem escolas, clubes e condomínios em Curitiba inteira — no Centro, no Batel, no Água Verde, no Portão, no Pinheirinho, no Boqueirão, no CIC e no Santa Felicidade — e nas cidades da região metropolitana, como São José dos Pinhais, Colombo, Pinhais, Araucária e Campo Largo. Cada empresa responde pelo próprio orçamento, prazo e garantia.",
+          "A manutenção segue a rotina simples do guia de [manutenção e limpeza de toldo em Curitiba](/blog/manutencao-e-limpeza-de-toldo-em-curitiba): limpeza a cada 3 meses, com água fria, detergente neutro e escova macia, nunca cloro ou produtos abrasivos. Quando a lona cansar, a [troca de lona do toldo](/blog/troca-de-lona-de-toldo-em-curitiba-quando-trocar) renova a cobertura sem trocar a estrutura, com economia de até 50% em relação a uma cobertura nova.",
+        ],
+      },
+      {
+        heading: "Como pedir o orçamento para a quadra",
+        paragraphs: [
+          "Comece sem visita: envie fotos da quadra e as medidas aproximadas do espaço a cobrir pelo WhatsApp, contando o uso principal — aulas, treinos, eventos ou lazer dos moradores. Com isso, a empresa indica o modelo e a faixa de preço.",
+          "Depois, confirme na visita técnica gratuita a estrutura, a altura livre, a inclinação e o escoamento da água, e peça os prazos separados para medição, fabricação e montagem. Dúvidas gerais estão reunidas na [página de perguntas frequentes](/faq).",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Qual é a melhor cobertura para uma quadra esportiva?",
+        a: "O policarbonato costuma ser o mais indicado, porque protege da chuva mantendo a luz natural sobre o piso de jogo. Para menor investimento por metro quadrado, a cobertura fixa em lona protege a quadra o dia todo sem operação diária.",
+      },
+      {
+        q: "Quanto custa cobrir uma quadra esportiva em Curitiba?",
+        a: "Os valores de referência deste guia são: cobertura fixa em lona vinílica a partir de R$ 220/m² e cobertura em policarbonato a partir de R$ 240/m². O preço final varia conforme a área, a altura, a estrutura e a fixação.",
+      },
+      {
+        q: "A cobertura precisa de pilares no meio da quadra?",
+        a: "Não. O projeto de quadra prevê vão livre, com pilares laterais fora da área de jogo e altura suficiente para a trajetória da bola. A estrutura e a fixação são conferidas na visita técnica gratuita.",
+      },
+      {
+        q: "A quadra coberta continua clara durante o dia?",
+        a: "Com policarbonato, sim: a cobertura protege da chuva filtrando o sol direto e mantém a luz natural sobre o piso. Com lona, o ambiente fica sombreado, o que também reduz o calor sobre a área de jogo.",
+      },
+      {
+        q: "A visita técnica para medir a quadra é gratuita?",
+        a: "Sim, a visita técnica é gratuita e sem compromisso. Antes dela, envie fotos do espaço e as medidas aproximadas pelo WhatsApp para a empresa indicar o material e a faixa de preço.",
+      },
+    ],
+  },
 ];
 
 export const getBlogPost = (slug: string) =>
