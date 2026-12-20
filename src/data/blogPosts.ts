@@ -2470,6 +2470,192 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "toldo-para-floricultura-e-viveiro-em-curitiba",
+    title: "Toldo para floricultura e viveiro em Curitiba",
+    description:
+      "Toldo para floricultura e viveiro em Curitiba: policarbonato a partir de R$ 240/m², cobertura fixa R$ 220/m² e retrátil R$ 250/m². Plantas protegidas.",
+    date: "2026-12-19",
+    dateLabel: "19 de dezembro de 2026",
+    cover: "/assets/blog/capa-toldo-floricultura-curitiba.svg",
+    coverAlt:
+      "Viveiro de plantas em Curitiba com cobertura transparente de policarbonato sobre bancadas de flores e mudas, araucárias ao fundo — Toldos em Curitiba, (41) 99800-0366",
+    intro: [
+      "Planta em viveiro vive de luz — mas sol direto o dia todo queima folha, desidrata muda e murcha flor antes da venda, enquanto a chuva forte encharca bancada e espanta o cliente. Em Curitiba, onde o tempo vira no mesmo dia, a cobertura certa para floricultura e viveiro precisa filtrar o sol, barrar a chuva e manter o ambiente claro e ventilado para plantas e clientes.",
+      "Neste guia, mostramos as soluções mais instaladas em floriculturas e viveiros de Curitiba — cobertura em policarbonato, cobertura fixa em lona, toldo retrátil na entrada e fechamento lateral em PVC cristal — com os preços de referência publicados neste guia. Para a fachada com a marca da loja, veja também [toldo para fachada comercial com logomarca em Curitiba](/blog/toldo-para-fachada-comercial-com-logomarca-curitiba).",
+    ],
+    sections: [
+      {
+        heading: "Policarbonato: luz filtrada sobre as bancadas de plantas",
+        paragraphs: [
+          "A cobertura em policarbonato é a mais indicada sobre a área de exposição e cultivo porque protege da chuva mantendo a luz natural sobre as bancadas, sem escurecer o viveiro nem exigir iluminação acesa durante o dia. A chapa filtra o sol direto que queima folhas sensíveis e mantém o ambiente claro para o cliente escolher as plantas. As coberturas em policarbonato partem de R$ 240/m².",
+          "A escolha entre chapa compacta e alveolar deve comparar resistência, cor, transparência, espessura e fabricante em cada proposta, como detalhamos no artigo [policarbonato alveolar ou compacto: qual escolher](/blog/policarbonato-alveolar-ou-compacto-qual-escolher-curitiba). A inclinação e o escoamento da água são definidos no projeto para a água da chuva não pingar sobre as bancadas nem sobre a circulação dos clientes.",
+        ],
+        list: [
+          "Melhor para: área de exposição, cultivo e bancadas de mudas e flores",
+          "Vantagem: chuva barrada e luz natural filtrada sobre as plantas",
+          "Material: policarbonato alveolar ou compacto, estrutura metálica",
+          "Preço de referência: a partir de R$ 240/m²",
+        ],
+      },
+      {
+        heading: "Cobertura fixa em lona: atendimento e estoque protegidos",
+        paragraphs: [
+          "Sobre a área de atendimento, o caixa, o estoque de vasos, substratos e insumos, a cobertura fixa em lona vinílica sobre estrutura metálica protege de sol e chuva sem operação diária: ninguém precisa abrir ou recolher nada, e clientes e equipe circulam cobertos inclusive fora do horário de atendimento. Os toldos e coberturas fixos partem de R$ 220/m², o menor investimento por metro quadrado entre as opções deste guia.",
+          "A durabilidade de referência é de 5 a 8 anos para lonas vinílicas Sansuy e de 8 a 12 anos para lonas acrílicas importadas, com limpeza a cada 3 meses. Para outras áreas externas do negócio, veja [cobertura para terraço em Curitiba](/blog/cobertura-para-terraco-em-curitiba-policarbonato-ou-lona).",
+        ],
+        list: [
+          "Melhor para: atendimento, caixa, estoque e circulação de clientes",
+          "Vantagem: proteção contínua, sem operação e sem depender da equipe",
+          "Material: lona vinílica ou acrílica, estrutura em aço galvanizado ou alumínio",
+          "Preço de referência: a partir de R$ 220/m²",
+        ],
+      },
+      {
+        heading: "Retrátil na entrada e PVC cristal nas laterais",
+        paragraphs: [
+          "Na entrada da loja, o toldo retrátil articulado dá sombra sobre a vitrine e as plantas de destaque sem escurecer a fachada: aberto nos horários de sol forte e de maior movimento, recolhido quando a loja fecha ou quando o vento aperta. Os retráteis manuais partem de R$ 250/m² e os automáticos partem de R$ 380/m². Compare os modelos no guia [toldo retrátil ou fixo: qual escolher em Curitiba](/blog/toldo-retratil-ou-fixo-qual-escolher-curitiba).",
+          "Nas laterais abertas do viveiro, o vento com chuva entra de lado e molha bancadas e clientes mesmo com cobertura por cima. O fechamento vertical em PVC cristal protege esse ponto sem fechar o ambiente de vez: ele é transparente, mantém a luz e a ventilação quando enrolado e parte de R$ 220/m². O tema é detalhado no artigo [fechamento vertical em PVC cristal em Curitiba](/blog/fechamento-vertical-pvc-cristal-em-curitiba).",
+        ],
+      },
+      {
+        heading: "O que a floricultura deve conferir na proposta",
+        paragraphs: [
+          "Peça propostas com os mesmos itens — estrutura, chapas ou lona, fixação, arremates, escoamento da água e instalação — para comparar valores equivalentes entre empresas. A fixação em parede, pilares existentes ou estrutura nova, a altura livre sobre as bancadas e o caminho da água da chuva são conferidos na visita técnica gratuita.",
+          "Como cada planta pede um nível de luz, vale registrar no projeto quais áreas ficam sob policarbonato, quais sob lona e quais permanecem abertas, e pedir os prazos separados para medição, fabricação e montagem. Veja a tabela reunida no artigo [quanto custa um toldo em Curitiba](/blog/quanto-custa-toldo-em-curitiba-preco-m2).",
+        ],
+      },
+      {
+        heading: "Atendimento em Curitiba e na região metropolitana",
+        paragraphs: [
+          "As empresas listadas neste guia atendem floriculturas e viveiros em Curitiba inteira — no Centro, no Batel, no Água Verde, no Portão, no Pinheirinho, no Boqueirão, no CIC e no Santa Felicidade — e nas cidades da região metropolitana, como São José dos Pinhais, Colombo, Pinhais, Araucária e Campo Largo. Cada empresa responde pelo próprio orçamento, prazo e garantia.",
+          "A manutenção segue a rotina simples do guia de [manutenção e limpeza de toldo em Curitiba](/blog/manutencao-e-limpeza-de-toldo-em-curitiba): limpeza a cada 3 meses, com água fria, detergente neutro e escova macia, nunca cloro ou produtos abrasivos. Quando a lona cansar, a [troca de lona do toldo](/blog/troca-de-lona-de-toldo-em-curitiba-quando-trocar) renova a cobertura sem trocar a estrutura, com economia de até 50% em relação a uma cobertura nova.",
+        ],
+      },
+      {
+        heading: "Como pedir o orçamento para a floricultura",
+        paragraphs: [
+          "Comece sem visita: envie fotos das bancadas, da entrada e das laterais do viveiro e as medidas aproximadas do espaço a cobrir pelo WhatsApp, contando quais áreas precisam de luz filtrada e quais precisam de sombra total. Com isso, a empresa indica o material e a faixa de preço de cada trecho.",
+          "Depois, confirme na visita técnica gratuita a fixação, a inclinação e o escoamento da água, e peça os prazos separados para medição, fabricação e montagem. Dúvidas gerais estão reunidas na [página de perguntas frequentes](/faq).",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Qual é a melhor cobertura para um viveiro de plantas?",
+        a: "Sobre bancadas e área de cultivo, o policarbonato costuma ser o mais indicado, porque barra a chuva mantendo a luz natural filtrada sobre as plantas. Sobre atendimento, caixa e estoque, a cobertura fixa em lona protege o dia todo sem operação diária.",
+      },
+      {
+        q: "Quanto custa cobrir uma floricultura em Curitiba?",
+        a: "Os valores de referência deste guia são: cobertura fixa em lona vinílica a partir de R$ 220/m², fechamento vertical em PVC cristal a partir de R$ 220/m², cobertura em policarbonato a partir de R$ 240/m², toldo retrátil manual a partir de R$ 250/m² e automático a partir de R$ 380/m². O preço final varia conforme a área, a estrutura e a fixação.",
+      },
+      {
+        q: "O policarbonato escurece o viveiro?",
+        a: "Não. A cobertura em policarbonato mantém a luz natural sobre as bancadas, filtrando o sol direto que queima folhas sensíveis. A escolha da chapa — compacta ou alveolar, cor e transparência — é feita em cada proposta conforme o nível de luz que as plantas pedem.",
+      },
+      {
+        q: "Dá para proteger as laterais do viveiro do vento com chuva?",
+        a: "Sim, com fechamento vertical em PVC cristal, que é transparente, mantém a luz natural e pode ser enrolado nos dias bons para ventilar o ambiente. Ele parte de R$ 220/m² e combina com a cobertura em policarbonato ou em lona.",
+      },
+      {
+        q: "A visita técnica para medir a floricultura é gratuita?",
+        a: "Sim, a visita técnica é gratuita e sem compromisso. Antes dela, envie fotos do espaço e as medidas aproximadas pelo WhatsApp para a empresa indicar o material e a faixa de preço.",
+      },
+    ],
+  },
+  {
+    slug: "cobertura-para-area-de-recreacao-infantil-em-curitiba",
+    title: "Cobertura para área de recreação infantil em Curitiba",
+    description:
+      "Cobertura para área de recreação infantil em Curitiba: policarbonato a partir de R$ 240/m² e cobertura fixa em lona R$ 220/m². Recreio protegido o ano todo.",
+    date: "2026-12-19",
+    dateLabel: "19 de dezembro de 2026",
+    cover: "/assets/blog/capa-cobertura-recreacao-infantil-curitiba.svg",
+    coverAlt:
+      "Playground de escola em Curitiba com cobertura ampla de policarbonato sobre brinquedos coloridos e piso emborrachado, araucárias no entorno — Toldos em Curitiba, (41) 99800-0366",
+    intro: [
+      "Recreio cancelado pela chuva, playground fervendo no sol do meio-dia e brinquedos inutilizados por semanas no inverno: quem administra escola, creche ou condomínio em Curitiba conhece esse roteiro. Cobrir a área de recreação infantil com a estrutura certa devolve o espaço às crianças o ano inteiro, com sombra, piso seco e luz natural.",
+      "Neste guia, mostramos as soluções mais instaladas em áreas de recreação infantil de Curitiba — cobertura em policarbonato e cobertura fixa em lona sobre estrutura metálica — com os preços de referência publicados neste guia. Para a quadra ao lado, veja também [cobertura para quadra esportiva em Curitiba](/blog/cobertura-para-quadra-esportiva-em-curitiba).",
+    ],
+    sections: [
+      {
+        heading: "Policarbonato: recreio claro e protegido da chuva",
+        paragraphs: [
+          "A cobertura em policarbonato é a mais indicada sobre o playground porque protege da chuva mantendo a luz natural sobre os brinquedos, sem escurecer o ambiente nem exigir iluminação acesa durante o dia. O sol direto sobre escorregadores e piso emborrachado também diminui, o que deixa a brincadeira mais confortável nos dias quentes. As coberturas em policarbonato partem de R$ 240/m².",
+          "A escolha entre chapa compacta e alveolar deve comparar resistência, cor, transparência, espessura e fabricante em cada proposta, como detalhamos no artigo [policarbonato alveolar ou compacto: qual escolher](/blog/policarbonato-alveolar-ou-compacto-qual-escolher-curitiba). A inclinação e o escoamento da água são definidos no projeto para não despejar sobre o playground nem sobre a circulação do entorno.",
+        ],
+        list: [
+          "Melhor para: playgrounds de escolas, creches e condomínios com uso diurno intenso",
+          "Vantagem: proteção da chuva com luz natural sobre os brinquedos",
+          "Material: policarbonato alveolar ou compacto, estrutura metálica",
+          "Preço de referência: a partir de R$ 240/m²",
+        ],
+      },
+      {
+        heading: "Cobertura fixa em lona: sombra total com menor investimento",
+        paragraphs: [
+          "Onde a prioridade é sombra total sobre os brinquedos com o menor investimento por metro quadrado, a cobertura fixa em lona vinílica sobre estrutura metálica resolve sem operação diária: ninguém precisa abrir ou recolher nada, e o espaço fica disponível para recreio, festas e atividades em qualquer tempo. Os toldos e coberturas fixos partem de R$ 220/m².",
+          "A durabilidade de referência é de 5 a 8 anos para lonas vinílicas Sansuy e de 8 a 12 anos para lonas acrílicas importadas, com limpeza a cada 3 meses. Para outras áreas de convivência do condomínio, veja [toldo para área de lazer de condomínio em Curitiba](/blog/toldo-para-area-de-lazer-de-condominio-em-curitiba).",
+        ],
+        list: [
+          "Melhor para: playgrounds, pátios de recreio e áreas de festa infantil",
+          "Vantagem: sombra contínua, sem operação e sem depender da equipe",
+          "Material: lona vinílica ou acrílica, estrutura em aço galvanizado ou alumínio",
+          "Preço de referência: a partir de R$ 220/m²",
+        ],
+      },
+      {
+        heading: "Vão livre e pilares fora da área de brincadeira",
+        paragraphs: [
+          "Diferente de uma varanda ou de uma entrada, a área de recreação exige vão livre, sem pilares no meio do caminho das crianças, e altura suficiente sobre os brinquedos mais altos. Por isso o projeto define a estrutura — pilares laterais, tesouras e fixação — a partir das medidas reais do espaço e da posição de cada brinquedo.",
+          "Altura livre, posição dos pilares fora da área de brincadeira e de circulação, inclinação da cobertura e caminho da água da chuva são conferidos na visita técnica gratuita, antes de qualquer valor fechado. Para áreas de apoio e depósito, veja [cobertura para depósito e área de máquinas em Curitiba](/blog/cobertura-para-deposito-e-area-de-maquinas-em-curitiba).",
+        ],
+      },
+      {
+        heading: "O que a escola ou o condomínio deve conferir na proposta",
+        paragraphs: [
+          "Peça propostas com os mesmos itens — estrutura, lona ou chapas, fixação, arremates, escoamento da água e instalação — para comparar valores equivalentes entre empresas. Em condomínios e escolas, vale apresentar a proposta com o modelo, a área coberta e as condições de manutenção registrados para aprovação em assembleia ou pela direção.",
+          "Peça também os prazos separados para medição, fabricação e montagem, para programar a obra nas férias ou nos fins de semana, sem interromper o calendário de aulas. Veja a tabela reunida no artigo [quanto custa um toldo em Curitiba](/blog/quanto-custa-toldo-em-curitiba-preco-m2).",
+        ],
+      },
+      {
+        heading: "Atendimento em Curitiba e na região metropolitana",
+        paragraphs: [
+          "As empresas listadas neste guia atendem escolas, creches e condomínios em Curitiba inteira — no Centro, no Batel, no Água Verde, no Portão, no Pinheirinho, no Boqueirão, no CIC e no Santa Felicidade — e nas cidades da região metropolitana, como São José dos Pinhais, Colombo, Pinhais, Araucária e Campo Largo. Cada empresa responde pelo próprio orçamento, prazo e garantia.",
+          "A manutenção segue a rotina simples do guia de [manutenção e limpeza de toldo em Curitiba](/blog/manutencao-e-limpeza-de-toldo-em-curitiba): limpeza a cada 3 meses, com água fria, detergente neutro e escova macia, nunca cloro ou produtos abrasivos. Quando a lona cansar, a [troca de lona do toldo](/blog/troca-de-lona-de-toldo-em-curitiba-quando-trocar) renova a cobertura sem trocar a estrutura, com economia de até 50% em relação a uma cobertura nova.",
+        ],
+      },
+      {
+        heading: "Como pedir o orçamento para a área de recreação",
+        paragraphs: [
+          "Comece sem visita: envie fotos do playground e as medidas aproximadas do espaço a cobrir pelo WhatsApp, contando o uso principal — recreio diário, festas ou atividades ao ar livre. Com isso, a empresa indica o modelo e a faixa de preço.",
+          "Depois, confirme na visita técnica gratuita a estrutura, a altura livre, a posição dos pilares, a inclinação e o escoamento da água, e peça os prazos separados para medição, fabricação e montagem. Dúvidas gerais estão reunidas na [página de perguntas frequentes](/faq).",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Qual é a melhor cobertura para uma área de recreação infantil?",
+        a: "O policarbonato costuma ser o mais indicado, porque protege da chuva mantendo a luz natural sobre os brinquedos. Para sombra total com menor investimento por metro quadrado, a cobertura fixa em lona protege o espaço o dia todo sem operação diária.",
+      },
+      {
+        q: "Quanto custa cobrir um playground em Curitiba?",
+        a: "Os valores de referência deste guia são: cobertura fixa em lona vinílica a partir de R$ 220/m² e cobertura em policarbonato a partir de R$ 240/m². O preço final varia conforme a área, a altura, a estrutura e a fixação.",
+      },
+      {
+        q: "A cobertura precisa de pilares no meio do playground?",
+        a: "Não. O projeto prevê vão livre, com pilares laterais fora da área de brincadeira e de circulação das crianças e altura suficiente sobre os brinquedos mais altos. A estrutura e a fixação são conferidas na visita técnica gratuita.",
+      },
+      {
+        q: "A área coberta continua clara durante o dia?",
+        a: "Com policarbonato, sim: a cobertura protege da chuva filtrando o sol direto e mantém a luz natural sobre os brinquedos. Com lona, o ambiente fica totalmente sombreado, o que também reduz o calor sobre o piso e os brinquedos.",
+      },
+      {
+        q: "A visita técnica para medir a área de recreação é gratuita?",
+        a: "Sim, a visita técnica é gratuita e sem compromisso. Antes dela, envie fotos do espaço e as medidas aproximadas pelo WhatsApp para a empresa indicar o material e a faixa de preço.",
+      },
+    ],
+  },
 ];
 
 export const getBlogPost = (slug: string) =>
