@@ -2656,6 +2656,192 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "toldo-para-restaurante-e-lanchonete-em-curitiba",
+    title: "Toldo para restaurante e lanchonete em Curitiba",
+    description:
+      "Toldo para restaurante e lanchonete em Curitiba: retrátil a partir de R$ 250/m², fixo R$ 220/m² e PVC cristal R$ 220/m². Mais mesas protegidas o ano todo.",
+    date: "2026-12-20",
+    dateLabel: "20 de dezembro de 2026",
+    cover: "/assets/blog/capa-toldo-restaurante-curitiba.svg",
+    coverAlt:
+      "Restaurante em Curitiba com toldo retrátil bege aberto sobre mesas externas na calçada, clientes almoçando à sombra e araucárias ao fundo — Toldos em Curitiba, (41) 99800-0366",
+    intro: [
+      "Mesa externa é mesa a mais — mas só rende quando o cliente consegue ficar nela. Sol forte no almoço, garoa no meio da tarde e vento com chuva no jantar esvaziam a calçada e o deck de restaurantes e lanchonetes em Curitiba, onde o tempo muda no mesmo dia. O toldo certo transforma a área externa em salão protegido o ano inteiro.",
+      "Neste guia, mostramos as soluções mais instaladas em restaurantes e lanchonetes de Curitiba — toldo retrátil sobre as mesas, cobertura fixa para decks e áreas maiores e fechamento lateral em PVC cristal — com os preços de referência publicados neste guia. Para a fachada com a marca da casa, veja também [toldo para fachada comercial com logomarca em Curitiba](/blog/toldo-para-fachada-comercial-com-logomarca-curitiba).",
+    ],
+    sections: [
+      {
+        heading: "Retrátil sobre as mesas: sombra na medida do movimento",
+        paragraphs: [
+          "Sobre mesas de calçada e decks, o toldo retrátil articulado é o mais instalado: aberto nos horários de sol forte e de maior movimento, recolhido quando a casa fecha ou quando o vento aperta. Ele não escurece a fachada nem o salão interno, porque a lona some quando recolhida. Os retráteis manuais partem de R$ 250/m² e os automáticos partem de R$ 380/m².",
+          "O automático faz sentido em casas com muitas mesas e equipe enxuta: um comando abre ou recolhe todas as peças ao mesmo tempo, sem tirar o garçom do atendimento. Compare os modelos no guia [toldo retrátil ou fixo: qual escolher em Curitiba](/blog/toldo-retratil-ou-fixo-qual-escolher-curitiba).",
+        ],
+        list: [
+          "Melhor para: mesas de calçada, decks e varandas de atendimento",
+          "Vantagem: sombra só quando precisa, fachada livre quando recolhido",
+          "Material: lona vinílica ou acrílica, braços articulados em alumínio",
+          "Preço de referência: manual a partir de R$ 250/m²; automático a partir de R$ 380/m²",
+        ],
+      },
+      {
+        heading: "Cobertura fixa: área externa que vira salão definitivo",
+        paragraphs: [
+          "Quando a área externa é grande — deck dos fundos, quintal ou estacionamento convertido em salão —, a cobertura fixa em lona vinílica sobre estrutura metálica protege de sol e chuva sem operação diária: ninguém precisa abrir ou recolher nada, e o espaço recebe mesas, eventos e reservas em qualquer tempo. Os toldos e coberturas fixos partem de R$ 220/m², o menor investimento por metro quadrado entre as opções deste guia.",
+          "A durabilidade de referência é de 5 a 8 anos para lonas vinílicas Sansuy e de 8 a 12 anos para lonas acrílicas importadas, com limpeza a cada 3 meses. Para áreas de preparo e apoio, veja [cobertura para depósito e área de máquinas em Curitiba](/blog/cobertura-para-deposito-e-area-de-maquinas-em-curitiba).",
+        ],
+        list: [
+          "Melhor para: decks grandes, quintais e áreas de eventos da casa",
+          "Vantagem: proteção contínua, sem operação e sem depender da equipe",
+          "Material: lona vinílica ou acrílica, estrutura em aço galvanizado ou alumínio",
+          "Preço de referência: a partir de R$ 220/m²",
+        ],
+      },
+      {
+        heading: "PVC cristal nas laterais: chuva de lado não fecha a casa",
+        paragraphs: [
+          "Com cobertura por cima, o que ainda molha a mesa é o vento com chuva entrando de lado. O fechamento vertical em PVC cristal resolve esse ponto sem fechar o ambiente de vez: ele é transparente, mantém a luz e a vista da rua, pode ser enrolado nos dias bons e parte de R$ 220/m².",
+          "A combinação retrátil por cima + PVC cristal nas laterais é a mais comum em restaurantes de rua movimentada, porque protege o almoço e o jantar sem transformar a calçada em ambiente fechado. O tema é detalhado no artigo [fechamento vertical em PVC cristal em Curitiba](/blog/fechamento-vertical-pvc-cristal-em-curitiba).",
+        ],
+      },
+      {
+        heading: "O que o restaurante deve conferir na proposta",
+        paragraphs: [
+          "Peça propostas com os mesmos itens — estrutura, lona, braços ou fixação, arremates, escoamento da água e instalação — para comparar valores equivalentes entre empresas. Altura livre sobre as mesas, passagem de garçons, fixação em fachada ou estrutura própria e o caminho da água da chuva são conferidos na visita técnica gratuita.",
+          "Em imóveis alugados, vale confirmar com o locador e com a proposta quais fixações são permitidas e registrar prazos separados para medição, fabricação e montagem, para programar a obra nos dias de menor movimento. Veja a tabela reunida no artigo [quanto custa um toldo em Curitiba](/blog/quanto-custa-toldo-em-curitiba-preco-m2).",
+        ],
+      },
+      {
+        heading: "Atendimento em Curitiba e na região metropolitana",
+        paragraphs: [
+          "As empresas listadas neste guia atendem restaurantes e lanchonetes em Curitiba inteira — no Centro, no Batel, no Água Verde, no Portão, no Pinheirinho, no Boqueirão, no CIC e no Santa Felicidade — e nas cidades da região metropolitana, como São José dos Pinhais, Colombo, Pinhais, Araucária e Campo Largo. Cada empresa responde pelo próprio orçamento, prazo e garantia.",
+          "A manutenção segue a rotina simples do guia de [manutenção e limpeza de toldo em Curitiba](/blog/manutencao-e-limpeza-de-toldo-em-curitiba): limpeza a cada 3 meses, com água fria, detergente neutro e escova macia, nunca cloro ou produtos abrasivos. Quando a lona cansar, a [troca de lona do toldo](/blog/troca-de-lona-de-toldo-em-curitiba-quando-trocar) renova a cobertura sem trocar a estrutura, com economia de até 50% em relação a uma cobertura nova.",
+        ],
+      },
+      {
+        heading: "Como pedir o orçamento para o restaurante",
+        paragraphs: [
+          "Comece sem visita: envie fotos da calçada, do deck ou da área externa e as medidas aproximadas do espaço a cobrir pelo WhatsApp, contando quantas mesas a área recebe e em quais horários o sol e a chuva mais atrapalham. Com isso, a empresa indica o modelo e a faixa de preço de cada trecho.",
+          "Depois, confirme na visita técnica gratuita a fixação, a altura livre, a inclinação e o escoamento da água, e peça os prazos separados para medição, fabricação e montagem. Dúvidas gerais estão reunidas na [página de perguntas frequentes](/faq).",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Qual é o melhor toldo para mesas externas de restaurante?",
+        a: "O retrátil articulado é o mais instalado sobre mesas de calçada e decks, porque dá sombra nos horários de movimento e recolhe quando a casa fecha. Para áreas externas grandes e definitivas, a cobertura fixa em lona protege o tempo todo sem operação diária.",
+      },
+      {
+        q: "Quanto custa um toldo para restaurante em Curitiba?",
+        a: "Os valores de referência deste guia são: cobertura fixa em lona vinílica a partir de R$ 220/m², fechamento vertical em PVC cristal a partir de R$ 220/m², toldo retrátil manual a partir de R$ 250/m² e automático a partir de R$ 380/m². O preço final varia conforme a área, a estrutura e a fixação.",
+      },
+      {
+        q: "Dá para proteger as mesas da chuva que entra de lado?",
+        a: "Sim, com fechamento vertical em PVC cristal, que é transparente, mantém a luz e a vista da rua e pode ser enrolado nos dias bons. Ele parte de R$ 220/m² e combina com o toldo retrátil ou com a cobertura fixa.",
+      },
+      {
+        q: "O toldo pode levar a logomarca do restaurante?",
+        a: "Sim. A lona pode receber a logomarca e as cores da casa com impressão digital UV, o que transforma o toldo em parte da fachada e da identidade do restaurante. As condições são definidas em cada proposta.",
+      },
+      {
+        q: "A visita técnica para medir a área externa é gratuita?",
+        a: "Sim, a visita técnica é gratuita e sem compromisso. Antes dela, envie fotos do espaço e as medidas aproximadas pelo WhatsApp para a empresa indicar o modelo e a faixa de preço.",
+      },
+    ],
+  },
+  {
+    slug: "cobertura-para-oficina-mecanica-em-curitiba",
+    title: "Cobertura para oficina mecânica em Curitiba",
+    description:
+      "Cobertura para oficina mecânica em Curitiba: policarbonato a partir de R$ 240/m² e cobertura fixa em lona R$ 220/m². Pátio de trabalho protegido o ano todo.",
+    date: "2026-12-20",
+    dateLabel: "20 de dezembro de 2026",
+    cover: "/assets/blog/capa-cobertura-oficina-mecanica-curitiba.svg",
+    coverAlt:
+      "Oficina mecânica em Curitiba com cobertura ampla de policarbonato sobre elevadores e carros em manutenção, mecânicos trabalhando sob luz natural — Toldos em Curitiba, (41) 99800-0366",
+    intro: [
+      "Oficina que depende do tempo perde dia de trabalho: carro aguardando no pátio descoberto toma chuva, o mecânico não usa a área externa no sol forte e a fila de serviços trava dentro do galpão. Cobrir o pátio e ampliar a área de trabalho com a estrutura certa devolve esses metros à produção, com luz natural e piso seco o ano inteiro em Curitiba.",
+      "Neste guia, mostramos as soluções mais instaladas em oficinas mecânicas de Curitiba — cobertura em policarbonato sobre a área de trabalho e cobertura fixa em lona para pátio e espera — com os preços de referência publicados neste guia. Para áreas de apoio e estoque, veja também [cobertura para depósito e área de máquinas em Curitiba](/blog/cobertura-para-deposito-e-area-de-maquinas-em-curitiba).",
+    ],
+    sections: [
+      {
+        heading: "Policarbonato: luz natural sobre elevadores e bancadas",
+        paragraphs: [
+          "Sobre a área de trabalho, a cobertura em policarbonato é a mais indicada porque protege da chuva mantendo a luz natural sobre elevadores, bancadas e veículos em manutenção, sem escurecer a oficina nem exigir iluminação acesa durante o dia. As coberturas em policarbonato partem de R$ 240/m².",
+          "A escolha entre chapa compacta e alveolar deve comparar resistência, cor, transparência, espessura e fabricante em cada proposta, como detalhamos no artigo [policarbonato alveolar ou compacto: qual escolher](/blog/policarbonato-alveolar-ou-compacto-qual-escolher-curitiba). A inclinação e o escoamento da água são definidos no projeto para não despejar sobre a circulação de carros e clientes.",
+        ],
+        list: [
+          "Melhor para: área de elevadores, bancadas e boxes de trabalho",
+          "Vantagem: chuva barrada e luz natural sobre o serviço",
+          "Material: policarbonato alveolar ou compacto, estrutura metálica",
+          "Preço de referência: a partir de R$ 240/m²",
+        ],
+      },
+      {
+        heading: "Cobertura fixa em lona: pátio e espera com menor investimento",
+        paragraphs: [
+          "Sobre o pátio de espera, a área de entrega de veículos e o estoque externo, a cobertura fixa em lona vinílica sobre estrutura metálica protege de sol e chuva sem operação diária, com o menor investimento por metro quadrado entre as opções deste guia. Os toldos e coberturas fixos partem de R$ 220/m².",
+          "A durabilidade de referência é de 5 a 8 anos para lonas vinílicas Sansuy e de 8 a 12 anos para lonas acrílicas importadas, com limpeza a cada 3 meses. Para a entrada de clientes e veículos, veja [cobertura para estacionamento de empresa em Curitiba](/blog/cobertura-para-estacionamento-de-empresa-em-curitiba).",
+        ],
+        list: [
+          "Melhor para: pátio de espera, entrega de veículos e estoque externo",
+          "Vantagem: proteção contínua, sem operação e sem depender da equipe",
+          "Material: lona vinílica ou acrílica, estrutura em aço galvanizado ou alumínio",
+          "Preço de referência: a partir de R$ 220/m²",
+        ],
+      },
+      {
+        heading: "Vão livre e altura para elevadores e circulação de carros",
+        paragraphs: [
+          "Diferente de uma varanda, a oficina exige vão livre amplo, sem pilares no caminho dos carros, e altura suficiente sobre os elevadores e veículos altos. Por isso o projeto define a estrutura — pilares laterais, tesouras e fixação — a partir das medidas reais do pátio e do fluxo de entrada e saída dos veículos.",
+          "Altura livre, posição dos pilares fora da circulação, inclinação da cobertura e caminho da água da chuva são conferidos na visita técnica gratuita, antes de qualquer valor fechado. Para corredores e acessos laterais, veja [cobertura para passagem e corredor externo em Curitiba](/blog/cobertura-para-passagem-e-corredor-externo-em-curitiba).",
+        ],
+      },
+      {
+        heading: "O que a oficina deve conferir na proposta",
+        paragraphs: [
+          "Peça propostas com os mesmos itens — estrutura, chapas ou lona, fixação, arremates, escoamento da água e instalação — para comparar valores equivalentes entre empresas. Em galpões alugados, vale confirmar com o locador quais fixações são permitidas e registrar a área coberta e as condições de manutenção na proposta.",
+          "Peça também os prazos separados para medição, fabricação e montagem, para programar a obra sem parar a oficina — montagens podem ser combinadas em fins de semana ou fora do horário de pico, conforme cada empresa. Veja a tabela reunida no artigo [quanto custa um toldo em Curitiba](/blog/quanto-custa-toldo-em-curitiba-preco-m2).",
+        ],
+      },
+      {
+        heading: "Atendimento em Curitiba e na região metropolitana",
+        paragraphs: [
+          "As empresas listadas neste guia atendem oficinas mecânicas em Curitiba inteira — no Centro, no Batel, no Água Verde, no Portão, no Pinheirinho, no Boqueirão, no CIC e no Santa Felicidade — e nas cidades da região metropolitana, como São José dos Pinhais, Colombo, Pinhais, Araucária e Campo Largo. Cada empresa responde pelo próprio orçamento, prazo e garantia.",
+          "A manutenção segue a rotina simples do guia de [manutenção e limpeza de toldo em Curitiba](/blog/manutencao-e-limpeza-de-toldo-em-curitiba): limpeza a cada 3 meses, com água fria, detergente neutro e escova macia, nunca cloro ou produtos abrasivos. Quando a lona cansar, a [troca de lona do toldo](/blog/troca-de-lona-de-toldo-em-curitiba-quando-trocar) renova a cobertura sem trocar a estrutura, com economia de até 50% em relação a uma cobertura nova.",
+        ],
+      },
+      {
+        heading: "Como pedir o orçamento para a oficina",
+        paragraphs: [
+          "Comece sem visita: envie fotos do pátio e da área de trabalho e as medidas aproximadas do espaço a cobrir pelo WhatsApp, contando quantos veículos a área recebe e onde ficam os elevadores. Com isso, a empresa indica o material e a faixa de preço de cada trecho.",
+          "Depois, confirme na visita técnica gratuita a estrutura, a altura livre, a posição dos pilares, a inclinação e o escoamento da água, e peça os prazos separados para medição, fabricação e montagem. Dúvidas gerais estão reunidas na [página de perguntas frequentes](/faq).",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Qual é a melhor cobertura para uma oficina mecânica?",
+        a: "Sobre elevadores e bancadas, o policarbonato costuma ser o mais indicado, porque barra a chuva mantendo a luz natural sobre o trabalho. Sobre pátio de espera e entrega de veículos, a cobertura fixa em lona protege o dia todo com menor investimento por metro quadrado.",
+      },
+      {
+        q: "Quanto custa cobrir o pátio de uma oficina em Curitiba?",
+        a: "Os valores de referência deste guia são: cobertura fixa em lona vinílica a partir de R$ 220/m² e cobertura em policarbonato a partir de R$ 240/m². O preço final varia conforme a área, a altura, a estrutura e a fixação.",
+      },
+      {
+        q: "A cobertura precisa de pilares no meio do pátio?",
+        a: "Não. O projeto prevê vão livre, com pilares laterais fora da circulação de carros e clientes e altura suficiente sobre elevadores e veículos altos. A estrutura e a fixação são conferidas na visita técnica gratuita.",
+      },
+      {
+        q: "A área coberta continua clara durante o dia?",
+        a: "Com policarbonato, sim: a cobertura protege da chuva filtrando o sol direto e mantém a luz natural sobre elevadores e bancadas. Com lona, o ambiente fica totalmente sombreado, o que também reduz o calor sobre os veículos em espera.",
+      },
+      {
+        q: "A visita técnica para medir a oficina é gratuita?",
+        a: "Sim, a visita técnica é gratuita e sem compromisso. Antes dela, envie fotos do espaço e as medidas aproximadas pelo WhatsApp para a empresa indicar o material e a faixa de preço.",
+      },
+    ],
+  },
 ];
 
 export const getBlogPost = (slug: string) =>
