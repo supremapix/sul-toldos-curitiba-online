@@ -2842,6 +2842,192 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "toldo-para-igreja-e-salao-de-eventos-em-curitiba",
+    title: "Toldo para igreja e salão de eventos em Curitiba",
+    description:
+      "Toldo para igreja e salão de eventos em Curitiba: cobertura fixa a partir de R$ 220/m², retrátil R$ 250/m² e policarbonato R$ 240/m². Convivência protegida.",
+    date: "2026-12-21",
+    dateLabel: "21 de dezembro de 2026",
+    cover: "/assets/blog/capa-toldo-igreja-salao-eventos-curitiba.svg",
+    coverAlt:
+      "Igreja em Curitiba com toldo fixo bege amplo sobre a entrada e a área de convivência externa, fiéis conversando à sombra e araucárias ao fundo — Toldos em Curitiba, (41) 99800-0366",
+    intro: [
+      "A conversa depois do culto, a fila da festa junina, o casamento que sai da cerimônia para o salão: igreja e salão de eventos vivem da área externa tanto quanto do espaço interno. Sol forte ao meio-dia e a garoa típica de Curitiba esvaziam pátios, entradas e áreas de convivência justamente nos horários de maior movimento.",
+      "Neste guia, mostramos as soluções mais instaladas em igrejas e salões de eventos de Curitiba — cobertura fixa sobre a entrada e o pátio, toldo retrátil para áreas de uso variável e cobertura em policarbonato para corredores e acessos — com os preços de referência publicados neste guia. Para áreas de alimentação, veja também [toldo para restaurante e lanchonete em Curitiba](/blog/toldo-para-restaurante-e-lanchonete-em-curitiba).",
+    ],
+    sections: [
+      {
+        heading: "Cobertura fixa na entrada: recepção protegida em qualquer tempo",
+        paragraphs: [
+          "Sobre a porta principal, a escadaria e o pátio de chegada, a cobertura fixa em lona vinílica sobre estrutura metálica protege quem chega e quem sai sem operação diária: ninguém precisa abrir ou recolher nada antes do culto ou da festa. Os toldos e coberturas fixos partem de R$ 220/m², o menor investimento por metro quadrado entre as opções deste guia.",
+          "A durabilidade de referência é de 5 a 8 anos para lonas vinílicas Sansuy e de 8 a 12 anos para lonas acrílicas importadas, com limpeza a cada 3 meses. Para halls e portarias de uso coletivo, veja também [toldo para portaria de condomínio em Curitiba](/blog/toldo-para-portaria-de-condominio-em-curitiba).",
+        ],
+        list: [
+          "Melhor para: entrada principal, escadarias e pátios de convivência",
+          "Vantagem: proteção contínua, sem operação e sem depender da equipe",
+          "Material: lona vinílica ou acrílica, estrutura em aço galvanizado ou alumínio",
+          "Preço de referência: a partir de R$ 220/m²",
+        ],
+      },
+      {
+        heading: "Retrátil para salão de eventos: sombra só quando o evento pede",
+        paragraphs: [
+          "No salão de eventos, o uso muda a cada fim de semana: festa ao ar livre num sábado, cerimônia coberta no outro. O toldo retrátil articulado acompanha essa variação — aberto sobre o jardim e as mesas, recolhido quando o espaço precisa ficar livre ou quando o vento aperta. Os retráteis manuais partem de R$ 250/m² e os automáticos partem de R$ 380/m².",
+          "O automático faz sentido em salões com equipe enxuta: um comando abre ou recolhe todas as peças ao mesmo tempo. Compare os modelos no guia [toldo retrátil ou fixo: qual escolher em Curitiba](/blog/toldo-retratil-ou-fixo-qual-escolher-curitiba).",
+        ],
+        list: [
+          "Melhor para: jardins de eventos, decks e áreas de festa ao ar livre",
+          "Vantagem: sombra na medida do evento, espaço livre quando recolhido",
+          "Material: lona vinílica ou acrílica, braços articulados em alumínio",
+          "Preço de referência: manual a partir de R$ 250/m²; automático a partir de R$ 380/m²",
+        ],
+      },
+      {
+        heading: "Policarbonato em corredores e acessos: luz natural o dia todo",
+        paragraphs: [
+          "Corredores entre o templo e o salão, acessos à secretaria e passagens para o estacionamento pedem cobertura que barre a chuva sem escurecer o caminho. A cobertura em policarbonato cumpre esse papel mantendo a luz natural, e parte de R$ 240/m².",
+          "A escolha entre chapa compacta e alveolar deve comparar resistência, cor, transparência, espessura e fabricante em cada proposta, como detalhamos no artigo [policarbonato alveolar ou compacto: qual escolher](/blog/policarbonato-alveolar-ou-compacto-qual-escolher-curitiba). Para trechos curtos entre blocos, veja [cobertura para passagem e corredor externo em Curitiba](/blog/cobertura-para-passagem-e-corredor-externo-em-curitiba).",
+        ],
+      },
+      {
+        heading: "O que a igreja ou o salão deve conferir na proposta",
+        paragraphs: [
+          "Peça propostas com os mesmos itens — estrutura, lona ou chapas, fixação, arremates, escoamento da água e instalação — para comparar valores equivalentes entre empresas. Altura livre sobre portas e escadarias, posição dos pilares fora da circulação e o caminho da água da chuva são conferidos na visita técnica gratuita.",
+          "Em templos tombados ou imóveis alugados, vale confirmar antes quais fixações são permitidas e registrar prazos separados para medição, fabricação e montagem, para programar a obra entre os dias de culto e os eventos já marcados. Veja a tabela reunida no artigo [quanto custa um toldo em Curitiba](/blog/quanto-custa-toldo-em-curitiba-preco-m2).",
+        ],
+      },
+      {
+        heading: "Atendimento em Curitiba e na região metropolitana",
+        paragraphs: [
+          "As empresas listadas neste guia atendem igrejas e salões de eventos em Curitiba inteira — no Centro, no Batel, no Água Verde, no Portão, no Pinheirinho, no Boqueirão, no CIC e no Santa Felicidade — e nas cidades da região metropolitana, como São José dos Pinhais, Colombo, Pinhais, Araucária e Campo Largo. Cada empresa responde pelo próprio orçamento, prazo e garantia.",
+          "A manutenção segue a rotina simples do guia de [manutenção e limpeza de toldo em Curitiba](/blog/manutencao-e-limpeza-de-toldo-em-curitiba): limpeza a cada 3 meses, com água fria, detergente neutro e escova macia, nunca cloro ou produtos abrasivos. Quando a lona cansar, a [troca de lona do toldo](/blog/troca-de-lona-de-toldo-em-curitiba-quando-trocar) renova a cobertura sem trocar a estrutura, com economia de até 50% em relação a uma cobertura nova.",
+        ],
+      },
+      {
+        heading: "Como pedir o orçamento para a igreja ou o salão",
+        paragraphs: [
+          "Comece sem visita: envie fotos da entrada, do pátio ou do jardim e as medidas aproximadas do espaço a cobrir pelo WhatsApp, contando quantas pessoas a área recebe nos dias de maior movimento. Com isso, a empresa indica o modelo e a faixa de preço de cada trecho.",
+          "Depois, confirme na visita técnica gratuita a fixação, a altura livre, a inclinação e o escoamento da água, e peça os prazos separados para medição, fabricação e montagem. Dúvidas gerais estão reunidas na [página de perguntas frequentes](/faq).",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Qual é o melhor toldo para a entrada de uma igreja?",
+        a: "A cobertura fixa em lona vinílica sobre estrutura metálica é a mais instalada em entradas e pátios de convivência, porque protege o tempo todo sem operação diária. Ela parte de R$ 220/m² e recebe fiéis e convidados em qualquer tempo.",
+      },
+      {
+        q: "Quanto custa cobrir o pátio de um salão de eventos em Curitiba?",
+        a: "Os valores de referência deste guia são: cobertura fixa em lona vinílica a partir de R$ 220/m², cobertura em policarbonato a partir de R$ 240/m², toldo retrátil manual a partir de R$ 250/m² e automático a partir de R$ 380/m². O preço final varia conforme a área, a estrutura e a fixação.",
+      },
+      {
+        q: "Dá para cobrir o corredor entre o templo e o salão sem escurecer?",
+        a: "Sim, com cobertura em policarbonato, que barra a chuva mantendo a luz natural sobre o caminho. Ela parte de R$ 240/m² e é muito usada em corredores, acessos e passagens entre blocos.",
+      },
+      {
+        q: "A montagem pode ser feita sem atrapalhar cultos e eventos?",
+        a: "Sim. Os prazos de medição, fabricação e montagem são registrados separados na proposta, para programar a obra nos dias sem culto ou evento. Montagens em fins de semana ou fora do horário também podem ser combinadas, conforme cada empresa.",
+      },
+      {
+        q: "A visita técnica para medir a área da igreja é gratuita?",
+        a: "Sim, a visita técnica é gratuita e sem compromisso. Antes dela, envie fotos do espaço e as medidas aproximadas pelo WhatsApp para a empresa indicar o modelo e a faixa de preço.",
+      },
+    ],
+  },
+  {
+    slug: "cobertura-para-canil-e-area-pet-em-curitiba",
+    title: "Cobertura para canil e área pet em Curitiba",
+    description:
+      "Cobertura para canil e área pet em Curitiba: policarbonato a partir de R$ 240/m² e cobertura fixa em lona R$ 220/m². Baias e recreação protegidas o ano todo.",
+    date: "2026-12-21",
+    dateLabel: "21 de dezembro de 2026",
+    cover: "/assets/blog/capa-cobertura-canil-area-pet-curitiba.svg",
+    coverAlt:
+      "Canil em Curitiba com cobertura de policarbonato sobre as baias externas e a área de recreação gramada, cães brincando à sombra e cuidador ao fundo — Toldos em Curitiba, (41) 99800-0366",
+    intro: [
+      "Cão hospedado não pode ficar preso na baia porque o pátio está molhado, nem a creche pet funciona com a área de recreação sob sol forte ao meio-dia. Em Curitiba, onde chuva e sol se alternam no mesmo dia, cobrir baias externas e a área de brincadeira é o que mantém a rotina do canil e do hotel pet funcionando o ano inteiro.",
+      "Neste guia, mostramos as soluções mais instaladas em canis, hotéis pet e creches para cães de Curitiba — cobertura em policarbonato sobre as baias e a recreação e cobertura fixa em lona para áreas de apoio — com os preços de referência publicados neste guia. Para o atendimento ao público, veja também [toldo para pet shop e banho e tosa em Curitiba](/blog/toldo-para-pet-shop-e-banho-e-tosa-em-curitiba).",
+    ],
+    sections: [
+      {
+        heading: "Policarbonato sobre as baias: seco, claro e ventilado",
+        paragraphs: [
+          "Sobre as baias externas e o corredor de manejo, a cobertura em policarbonato é a mais indicada porque protege da chuva mantendo a luz natural e a sensação de ambiente aberto, sem escurecer o espaço dos animais. As coberturas em policarbonato partem de R$ 240/m².",
+          "A escolha entre chapa compacta e alveolar deve comparar resistência, cor, transparência, espessura e fabricante em cada proposta, como detalhamos no artigo [policarbonato alveolar ou compacto: qual escolher](/blog/policarbonato-alveolar-ou-compacto-qual-escolher-curitiba). A inclinação e o escoamento da água são definidos no projeto para não despejar sobre as baias nem sobre a circulação dos cuidadores.",
+        ],
+        list: [
+          "Melhor para: baias externas, corredor de manejo e área de banho de sol",
+          "Vantagem: chuva barrada e luz natural sobre os animais",
+          "Material: policarbonato alveolar ou compacto, estrutura metálica",
+          "Preço de referência: a partir de R$ 240/m²",
+        ],
+      },
+      {
+        heading: "Cobertura fixa em lona: recreação sombreada com menor investimento",
+        paragraphs: [
+          "Sobre a área de recreação, o gramado de brincadeiras e os espaços de apoio, a cobertura fixa em lona vinílica sobre estrutura metálica cria sombra contínua sem operação diária, com o menor investimento por metro quadrado entre as opções deste guia. Os toldos e coberturas fixos partem de R$ 220/m².",
+          "A durabilidade de referência é de 5 a 8 anos para lonas vinílicas Sansuy e de 8 a 12 anos para lonas acrílicas importadas, com limpeza a cada 3 meses. Para jardins e áreas abertas de uso coletivo, veja [cobertura para área de recreação infantil em Curitiba](/blog/cobertura-para-area-de-recreacao-infantil-em-curitiba).",
+        ],
+        list: [
+          "Melhor para: área de recreação, gramado de brincadeiras e apoio",
+          "Vantagem: sombra contínua, sem operação e sem depender da equipe",
+          "Material: lona vinílica ou acrílica, estrutura em aço galvanizado ou alumínio",
+          "Preço de referência: a partir de R$ 220/m²",
+        ],
+      },
+      {
+        heading: "Altura, vão livre e escoamento pensados para os animais",
+        paragraphs: [
+          "Diferente de uma varanda residencial, o canil pede altura que não abafe o ambiente, vão livre sem pilares no meio da área de brincadeira e escoamento que não jogue a água da chuva sobre as baias. Por isso o projeto define estrutura, inclinação e calhas a partir das medidas reais do terreno e da rotina de limpeza do espaço.",
+          "Altura livre, posição dos pilares fora da circulação, inclinação da cobertura e caminho da água são conferidos na visita técnica gratuita, antes de qualquer valor fechado. Para acessos laterais e corredores de serviço, veja [cobertura para passagem e corredor externo em Curitiba](/blog/cobertura-para-passagem-e-corredor-externo-em-curitiba).",
+        ],
+      },
+      {
+        heading: "O que o canil deve conferir na proposta",
+        paragraphs: [
+          "Peça propostas com os mesmos itens — estrutura, chapas ou lona, fixação, arremates, escoamento da água e instalação — para comparar valores equivalentes entre empresas. Em imóveis alugados, vale confirmar com o locador quais fixações são permitidas e registrar a área coberta e as condições de manutenção na proposta.",
+          "Peça também os prazos separados para medição, fabricação e montagem, para programar a obra sem fechar o canil — montagens podem ser combinadas em dias de menor hospedagem, conforme cada empresa. Veja a tabela reunida no artigo [quanto custa um toldo em Curitiba](/blog/quanto-custa-toldo-em-curitiba-preco-m2).",
+        ],
+      },
+      {
+        heading: "Atendimento em Curitiba e na região metropolitana",
+        paragraphs: [
+          "As empresas listadas neste guia atendem canis, hotéis pet e creches para cães em Curitiba inteira — no Centro, no Batel, no Água Verde, no Portão, no Pinheirinho, no Boqueirão, no CIC e no Santa Felicidade — e nas cidades da região metropolitana, como São José dos Pinhais, Colombo, Pinhais, Araucária e Campo Largo. Cada empresa responde pelo próprio orçamento, prazo e garantia.",
+          "A manutenção segue a rotina simples do guia de [manutenção e limpeza de toldo em Curitiba](/blog/manutencao-e-limpeza-de-toldo-em-curitiba): limpeza a cada 3 meses, com água fria, detergente neutro e escova macia, nunca cloro ou produtos abrasivos. Quando a lona cansar, a [troca de lona do toldo](/blog/troca-de-lona-de-toldo-em-curitiba-quando-trocar) renova a cobertura sem trocar a estrutura, com economia de até 50% em relação a uma cobertura nova.",
+        ],
+      },
+      {
+        heading: "Como pedir o orçamento para o canil",
+        paragraphs: [
+          "Comece sem visita: envie fotos das baias e da área de recreação e as medidas aproximadas do espaço a cobrir pelo WhatsApp, contando quantos cães o espaço recebe por dia. Com isso, a empresa indica o material e a faixa de preço de cada trecho.",
+          "Depois, confirme na visita técnica gratuita a estrutura, a altura livre, a posição dos pilares, a inclinação e o escoamento da água, e peça os prazos separados para medição, fabricação e montagem. Dúvidas gerais estão reunidas na [página de perguntas frequentes](/faq).",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Qual é a melhor cobertura para um canil?",
+        a: "Sobre as baias e o corredor de manejo, o policarbonato costuma ser o mais indicado, porque barra a chuva mantendo a luz natural. Sobre a área de recreação, a cobertura fixa em lona cria sombra contínua com menor investimento por metro quadrado.",
+      },
+      {
+        q: "Quanto custa cobrir as baias e a área pet em Curitiba?",
+        a: "Os valores de referência deste guia são: cobertura fixa em lona vinílica a partir de R$ 220/m² e cobertura em policarbonato a partir de R$ 240/m². O preço final varia conforme a área, a altura, a estrutura e a fixação.",
+      },
+      {
+        q: "A cobertura deixa a área das baias escura?",
+        a: "Com policarbonato, não: a cobertura protege da chuva filtrando o sol direto e mantém a luz natural sobre as baias. Com lona, o ambiente fica totalmente sombreado, o que também reduz o calor na área de recreação.",
+      },
+      {
+        q: "A cobertura precisa de pilares no meio da área de brincadeira?",
+        a: "Não. O projeto prevê vão livre, com pilares laterais fora da circulação dos cães e dos cuidadores. A estrutura e a fixação são conferidas na visita técnica gratuita.",
+      },
+      {
+        q: "A visita técnica para medir o canil é gratuita?",
+        a: "Sim, a visita técnica é gratuita e sem compromisso. Antes dela, envie fotos do espaço e as medidas aproximadas pelo WhatsApp para a empresa indicar o material e a faixa de preço.",
+      },
+    ],
+  },
 ];
 
 export const getBlogPost = (slug: string) =>
