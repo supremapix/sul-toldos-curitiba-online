@@ -3028,6 +3028,206 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "toldo-para-escola-e-creche-em-curitiba",
+    title: "Toldo para escola e creche em Curitiba",
+    description:
+      "Toldo para escola e creche em Curitiba: cobertura fixa a partir de R$ 220/m², retrátil R$ 250/m² e policarbonato R$ 240/m². Pátio e entrada protegidos o ano todo.",
+    date: "2026-12-22",
+    dateLabel: "22 de dezembro de 2026",
+    cover: "/assets/blog/capa-toldo-escola-creche-curitiba.svg",
+    coverAlt:
+      "Escola infantil em Curitiba com toldo fixo bege amplo sobre o pátio externo, crianças brincando e professoras à sombra e araucárias ao fundo — Toldos em Curitiba, (41) 99800-0366",
+    intro: [
+      "Recreio cancelado por causa da garoa, fila de entrada sob sol forte ao meio-dia, pátio inutilizável nas semanas de chuva: escola e creche dependem da área externa tanto quanto da sala de aula. Em Curitiba, onde o tempo muda no mesmo dia, cobrir a entrada, o pátio e a área de brincadeiras é o que mantém a rotina das crianças funcionando o ano inteiro.",
+      "Neste guia, mostramos as soluções mais instaladas em escolas e creches de Curitiba — cobertura fixa sobre o pátio e a entrada, toldo retrátil para áreas de uso variável e cobertura em policarbonato para corredores e acessos — com os preços de referência publicados neste guia. Para áreas de brincadeira ao ar livre, veja também [cobertura para área de recreação infantil em Curitiba](/blog/cobertura-para-area-de-recreacao-infantil-em-curitiba).",
+    ],
+    sections: [
+      {
+        heading: "Cobertura fixa no pátio: recreio protegido em qualquer tempo",
+        paragraphs: [
+          "Sobre o pátio, a quadra descoberta e a área de espera dos pais, a cobertura fixa em lona vinílica sobre estrutura metálica protege sem operação diária: ninguém precisa abrir ou recolher nada entre um recreio e outro. Os toldos e coberturas fixos partem de R$ 220/m², o menor investimento por metro quadrado entre as opções deste guia.",
+          "A durabilidade de referência é de 5 a 8 anos para lonas vinílicas Sansuy e de 8 a 12 anos para lonas acrílicas importadas, com limpeza a cada 3 meses. Para halls e portarias de uso coletivo, veja também [toldo para portaria de condomínio em Curitiba](/blog/toldo-para-portaria-de-condominio-em-curitiba).",
+        ],
+        list: [
+          "Melhor para: pátio, quadra descoberta e área de espera dos pais",
+          "Vantagem: proteção contínua, sem operação e sem depender da equipe",
+          "Material: lona vinílica ou acrílica, estrutura em aço galvanizado ou alumínio",
+          "Preço de referência: a partir de R$ 220/m²",
+        ],
+      },
+      {
+        heading: "Retrátil para áreas de uso variável: sombra só quando a aula pede",
+        paragraphs: [
+          "Na área de atividades ao ar livre, o uso muda ao longo do dia: aula de educação física de manhã, brincadeira livre à tarde, evento com as famílias no fim de semana. O toldo retrátil articulado acompanha essa variação — aberto sobre o espaço, recolhido quando a área precisa ficar livre ou quando o vento aperta. Os retráteis manuais partem de R$ 250/m² e os automáticos partem de R$ 380/m².",
+          "O automático faz sentido em escolas com equipe enxuta: um comando abre ou recolhe todas as peças ao mesmo tempo. Compare os modelos no guia [toldo retrátil ou fixo: qual escolher em Curitiba](/blog/toldo-retratil-ou-fixo-qual-escolher-curitiba).",
+        ],
+        list: [
+          "Melhor para: áreas de atividade ao ar livre, decks e espaços de evento",
+          "Vantagem: sombra na medida da atividade, espaço livre quando recolhido",
+          "Material: lona vinílica ou acrílica, braços articulados em alumínio",
+          "Preço de referência: manual a partir de R$ 250/m²; automático a partir de R$ 380/m²",
+        ],
+      },
+      {
+        heading: "Policarbonato em corredores e acessos: luz natural o dia todo",
+        paragraphs: [
+          "Corredores entre blocos, acessos às salas e passagens para o refeitório pedem cobertura que barre a chuva sem escurecer o caminho das crianças. A cobertura em policarbonato cumpre esse papel mantendo a luz natural, e parte de R$ 240/m².",
+          "A escolha entre chapa compacta e alveolar deve comparar resistência, cor, transparência, espessura e fabricante em cada proposta, como detalhamos no artigo [policarbonato alveolar ou compacto: qual escolher](/blog/policarbonato-alveolar-ou-compacto-qual-escolher-curitiba). Para trechos curtos entre blocos, veja [cobertura para passagem e corredor externo em Curitiba](/blog/cobertura-para-passagem-e-corredor-externo-em-curitiba).",
+        ],
+      },
+      {
+        heading: "Altura, vão livre e segurança pensados para as crianças",
+        paragraphs: [
+          "Diferente de uma varanda residencial, a escola pede altura que não abafe o ambiente, vão livre sem pilares no meio da área de brincadeira e escoamento que não jogue a água da chuva sobre a circulação das crianças. Por isso o projeto define estrutura, inclinação e calhas a partir das medidas reais do pátio e da rotina da escola.",
+          "Altura livre, posição dos pilares fora da circulação, inclinação da cobertura e caminho da água são conferidos na visita técnica gratuita, antes de qualquer valor fechado.",
+        ],
+      },
+      {
+        heading: "O que a escola deve conferir na proposta",
+        paragraphs: [
+          "Peça propostas com os mesmos itens — estrutura, lona ou chapas, fixação, arremates, escoamento da água e instalação — para comparar valores equivalentes entre empresas. Vale registrar prazos separados para medição, fabricação e montagem, para programar a obra nas férias ou nos fins de semana, sem interromper as aulas.",
+          "Em imóveis alugados, confirme antes quais fixações são permitidas. Veja a tabela reunida no artigo [quanto custa um toldo em Curitiba](/blog/quanto-custa-toldo-em-curitiba-preco-m2).",
+        ],
+      },
+      {
+        heading: "Atendimento em Curitiba e na região metropolitana",
+        paragraphs: [
+          "As empresas listadas neste guia atendem escolas e creches em Curitiba inteira — no Centro, no Batel, no Água Verde, no Portão, no Pinheirinho, no Boqueirão, no CIC e no Santa Felicidade — e nas cidades da região metropolitana, como São José dos Pinhais, Colombo, Pinhais, Araucária e Campo Largo. Cada empresa responde pelo próprio orçamento, prazo e garantia.",
+          "A manutenção segue a rotina simples do guia de [manutenção e limpeza de toldo em Curitiba](/blog/manutencao-e-limpeza-de-toldo-em-curitiba): limpeza a cada 3 meses, com água fria, detergente neutro e escova macia, nunca cloro ou produtos abrasivos. Quando a lona cansar, a [troca de lona do toldo](/blog/troca-de-lona-de-toldo-em-curitiba-quando-trocar) renova a cobertura sem trocar a estrutura, com economia de até 50% em relação a uma cobertura nova.",
+        ],
+      },
+      {
+        heading: "Como pedir o orçamento para a escola ou a creche",
+        paragraphs: [
+          "Comece sem visita: envie fotos da entrada, do pátio ou da área de brincadeiras e as medidas aproximadas do espaço a cobrir pelo WhatsApp, contando quantas crianças a área recebe por turno. Com isso, a empresa indica o modelo e a faixa de preço de cada trecho.",
+          "Depois, confirme na visita técnica gratuita a fixação, a altura livre, a inclinação e o escoamento da água, e peça os prazos separados para medição, fabricação e montagem. Dúvidas gerais estão reunidas na [página de perguntas frequentes](/faq).",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Qual é o melhor toldo para o pátio de uma escola?",
+        a: "A cobertura fixa em lona vinílica sobre estrutura metálica é a mais instalada em pátios e áreas de espera, porque protege o tempo todo sem operação diária. Ela parte de R$ 220/m² e mantém recreio e entrada protegidos em qualquer tempo.",
+      },
+      {
+        q: "Quanto custa cobrir o pátio de uma escola em Curitiba?",
+        a: "Os valores de referência deste guia são: cobertura fixa em lona vinílica a partir de R$ 220/m², cobertura em policarbonato a partir de R$ 240/m², toldo retrátil manual a partir de R$ 250/m² e automático a partir de R$ 380/m². O preço final varia conforme a área, a estrutura e a fixação.",
+      },
+      {
+        q: "Dá para cobrir o corredor entre os blocos sem escurecer?",
+        a: "Sim, com cobertura em policarbonato, que barra a chuva mantendo a luz natural sobre o caminho. Ela parte de R$ 240/m² e é muito usada em corredores, acessos e passagens entre blocos.",
+      },
+      {
+        q: "A montagem pode ser feita sem interromper as aulas?",
+        a: "Sim. Os prazos de medição, fabricação e montagem são registrados separados na proposta, para programar a obra nas férias, nos fins de semana ou fora do horário de aula, conforme cada empresa.",
+      },
+      {
+        q: "A visita técnica para medir a área da escola é gratuita?",
+        a: "Sim, a visita técnica é gratuita e sem compromisso. Antes dela, envie fotos do espaço e as medidas aproximadas pelo WhatsApp para a empresa indicar o modelo e a faixa de preço.",
+      },
+    ],
+  },
+  {
+    slug: "cobertura-para-area-de-carga-e-descarga-em-curitiba",
+    title: "Cobertura para área de carga e descarga em Curitiba",
+    description:
+      "Cobertura para área de carga e descarga em Curitiba: estrutura metálica e policarbonato a partir de R$ 240/m² e cobertura fixa em lona R$ 220/m². Doca protegida.",
+    date: "2026-12-22",
+    dateLabel: "22 de dezembro de 2026",
+    cover: "/assets/blog/capa-cobertura-carga-descarga-curitiba.svg",
+    coverAlt:
+      "Área de carga e descarga de empresa em Curitiba com cobertura metálica ampla sobre a doca, caminhão pequeno estacionado e funcionário movimentando caixas à sombra — Toldos em Curitiba, (41) 99800-0366",
+    intro: [
+      "Mercadoria molhada na doca, equipe descarregando sob sol forte e manobra de caminhão interrompida pela chuva: a área de carga e descarga é um dos pontos mais sensíveis da operação de qualquer empresa. Em Curitiba, cobrir a doca e o pátio de manobra é o que mantém recebimento e expedição funcionando em qualquer tempo.",
+      "Neste guia, mostramos as soluções mais instaladas em docas e áreas de carga de Curitiba — cobertura em estrutura metálica com policarbonato ou lona sobre a doca e cobertura fixa para áreas de apoio e armazenagem externa — com os preços de referência publicados neste guia. Para áreas internas de apoio, veja também [cobertura para depósito e área de máquinas em Curitiba](/blog/cobertura-para-deposito-e-area-de-maquinas-em-curitiba).",
+    ],
+    sections: [
+      {
+        heading: "Estrutura metálica sobre a doca: vão livre para a manobra",
+        paragraphs: [
+          "Sobre a doca, a cobertura precisa de pé-direito alto e vão livre, sem pilares no caminho do caminhão, da empilhadeira e da transpalete. A estrutura metálica projetada sob medida cumpre esse papel, com cobertura em policarbonato a partir de R$ 240/m² ou em lona vinílica a partir de R$ 220/m², conforme o trecho e o nível de luz natural desejado.",
+          "A inclinação e o escoamento da água são definidos no projeto para não despejar sobre a área de manobra nem sobre as mercadorias em trânsito. Para pátios de veículos da empresa, veja [cobertura para estacionamento de empresa em Curitiba](/blog/cobertura-para-estacionamento-de-empresa-em-curitiba).",
+        ],
+        list: [
+          "Melhor para: docas, plataformas de recebimento e expedição",
+          "Vantagem: vão livre e pé-direito pensados para caminhões e empilhadeiras",
+          "Material: estrutura metálica, policarbonato ou lona vinílica",
+          "Preço de referência: lona a partir de R$ 220/m²; policarbonato a partir de R$ 240/m²",
+        ],
+      },
+      {
+        heading: "Policarbonato: mercadoria protegida com luz natural",
+        paragraphs: [
+          "Nos trechos em que a equipe confere, separa e etiqueta mercadorias, a cobertura em policarbonato protege da chuva mantendo a luz natural sobre a área de trabalho, o que ajuda na leitura de etiquetas e na conferência das cargas. As coberturas em policarbonato partem de R$ 240/m².",
+          "A escolha entre chapa compacta e alveolar deve comparar resistência, cor, transparência, espessura e fabricante em cada proposta, como detalhamos no artigo [policarbonato alveolar ou compacto: qual escolher](/blog/policarbonato-alveolar-ou-compacto-qual-escolher-curitiba).",
+        ],
+      },
+      {
+        heading: "Cobertura fixa em lona para apoio e armazenagem externa",
+        paragraphs: [
+          "Sobre áreas de apoio, pallets aguardando coleta e espaços de armazenagem externa, a cobertura fixa em lona vinílica sobre estrutura metálica cria proteção contínua sem operação diária, com o menor investimento por metro quadrado entre as opções deste guia. Os toldos e coberturas fixos partem de R$ 220/m².",
+          "A durabilidade de referência é de 5 a 8 anos para lonas vinílicas Sansuy e de 8 a 12 anos para lonas acrílicas importadas, com limpeza a cada 3 meses. Para oficinas e áreas de serviço, veja [cobertura para oficina mecânica em Curitiba](/blog/cobertura-para-oficina-mecanica-em-curitiba).",
+        ],
+        list: [
+          "Melhor para: área de apoio, pallets e armazenagem externa",
+          "Vantagem: proteção contínua, sem operação e sem depender da equipe",
+          "Material: lona vinílica ou acrílica, estrutura em aço galvanizado ou alumínio",
+          "Preço de referência: a partir de R$ 220/m²",
+        ],
+      },
+      {
+        heading: "Altura, escoamento e circulação definidos no projeto",
+        paragraphs: [
+          "A cobertura da doca é dimensionada a partir da altura dos caminhões que a empresa recebe, do raio de manobra e da posição das portas de carga. Altura livre, posição dos pilares fora da circulação, inclinação da cobertura e caminho da água da chuva são conferidos na visita técnica gratuita, antes de qualquer valor fechado.",
+          "Em galpões alugados, vale confirmar com o locador quais fixações são permitidas e registrar a área coberta e as condições de manutenção na proposta.",
+        ],
+      },
+      {
+        heading: "O que a empresa deve conferir na proposta",
+        paragraphs: [
+          "Peça propostas com os mesmos itens — estrutura, chapas ou lona, fixação, arremates, escoamento da água e instalação — para comparar valores equivalentes entre empresas. Peça também os prazos separados para medição, fabricação e montagem, para programar a obra sem parar o recebimento e a expedição.",
+          "Veja a tabela reunida no artigo [quanto custa um toldo em Curitiba](/blog/quanto-custa-toldo-em-curitiba-preco-m2).",
+        ],
+      },
+      {
+        heading: "Atendimento em Curitiba e na região metropolitana",
+        paragraphs: [
+          "As empresas listadas neste guia atendem indústrias, distribuidoras e comércios em Curitiba inteira — no Centro, no Batel, no Água Verde, no Portão, no Pinheirinho, no Boqueirão, no CIC e no Santa Felicidade — e nas cidades da região metropolitana, como São José dos Pinhais, Colombo, Pinhais, Araucária e Campo Largo. Cada empresa responde pelo próprio orçamento, prazo e garantia.",
+          "A manutenção segue a rotina simples do guia de [manutenção e limpeza de toldo em Curitiba](/blog/manutencao-e-limpeza-de-toldo-em-curitiba): limpeza a cada 3 meses, com água fria, detergente neutro e escova macia, nunca cloro ou produtos abrasivos. Quando a lona cansar, a [troca de lona do toldo](/blog/troca-de-lona-de-toldo-em-curitiba-quando-trocar) renova a cobertura sem trocar a estrutura, com economia de até 50% em relação a uma cobertura nova.",
+        ],
+      },
+      {
+        heading: "Como pedir o orçamento para a área de carga e descarga",
+        paragraphs: [
+          "Comece sem visita: envie fotos da doca e do pátio de manobra e as medidas aproximadas do espaço a cobrir pelo WhatsApp, informando a altura dos caminhões que a empresa recebe. Com isso, a empresa indica a estrutura e a faixa de preço de cada trecho.",
+          "Depois, confirme na visita técnica gratuita a estrutura, a altura livre, a posição dos pilares, a inclinação e o escoamento da água, e peça os prazos separados para medição, fabricação e montagem. Dúvidas gerais estão reunidas na [página de perguntas frequentes](/faq).",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Qual é a melhor cobertura para uma doca de carga e descarga?",
+        a: "A estrutura metálica sob medida, com vão livre e pé-direito pensados para os caminhões, coberta com policarbonato ou lona vinílica conforme o trecho. O policarbonato parte de R$ 240/m² e a lona vinílica, de R$ 220/m².",
+      },
+      {
+        q: "Quanto custa cobrir a área de carga e descarga em Curitiba?",
+        a: "Os valores de referência deste guia são: cobertura fixa em lona vinílica a partir de R$ 220/m² e cobertura em policarbonato a partir de R$ 240/m². O preço final varia conforme a área, a altura, a estrutura e a fixação.",
+      },
+      {
+        q: "A cobertura atrapalha a manobra dos caminhões?",
+        a: "Não, quando o projeto prevê vão livre, com pilares laterais fora da circulação e altura livre compatível com os caminhões que a empresa recebe. Estrutura, altura e fixação são conferidas na visita técnica gratuita.",
+      },
+      {
+        q: "A montagem pode ser feita sem parar a operação?",
+        a: "Os prazos de medição, fabricação e montagem são registrados separados na proposta, para programar a obra nos dias e horários de menor movimento da doca, conforme cada empresa.",
+      },
+      {
+        q: "A visita técnica para medir a doca é gratuita?",
+        a: "Sim, a visita técnica é gratuita e sem compromisso. Antes dela, envie fotos do espaço e as medidas aproximadas pelo WhatsApp para a empresa indicar a estrutura e a faixa de preço.",
+      },
+    ],
+  },
 ];
 
 export const getBlogPost = (slug: string) =>
