@@ -3228,6 +3228,206 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "cobertura-para-estacionamento-de-condominio-em-curitiba",
+    title: "Cobertura para estacionamento de condomínio em Curitiba",
+    description:
+      "Cobertura para estacionamento de condomínio em Curitiba: policarbonato a partir de R$ 240/m² e estrutura fixa em lona R$ 220/m². Vagas protegidas o ano todo.",
+    date: "2026-12-23",
+    dateLabel: "23 de dezembro de 2026",
+    cover: "/assets/blog/capa-cobertura-estacionamento-condominio-curitiba.svg",
+    coverAlt:
+      "Estacionamento de condomínio residencial em Curitiba com cobertura ampla em policarbonato translúcido sobre as vagas, carros estacionados à sombra, prédios e araucárias ao fundo — Toldos em Curitiba, (41) 99800-0366",
+    intro: [
+      "Carro fervendo no verão, pintura desbotando, interior ressecado e vaga inutilizável nos dias de chuva forte: no condomínio, o estacionamento descoberto é uma das reclamações mais frequentes dos moradores. Em Curitiba, cobrir as vagas é o que protege os veículos o ano inteiro e valoriza o conjunto.",
+      "Neste guia, mostramos as soluções mais instaladas em estacionamentos de condomínios de Curitiba — cobertura em policarbonato sobre estrutura metálica e cobertura fixa em lona para fileiras de vagas — com os preços de referência publicados neste guia. Para as áreas comuns de circulação, veja também [toldo para portaria de condomínio em Curitiba](/blog/toldo-para-portaria-de-condominio-em-curitiba).",
+    ],
+    sections: [
+      {
+        heading: "Policarbonato sobre as vagas: proteção com luz natural",
+        paragraphs: [
+          "A cobertura em policarbonato sobre estrutura metálica é a solução mais pedida em condomínios: protege da chuva e do granizo, reduz o calor sobre os carros e mantém o estacionamento claro durante o dia, sem depender de iluminação acesa. As coberturas em policarbonato partem de R$ 240/m².",
+          "A escolha entre chapa compacta e alveolar deve comparar resistência, cor, transparência, espessura e fabricante em cada proposta, como detalhamos no artigo [policarbonato alveolar ou compacto: qual escolher](/blog/policarbonato-alveolar-ou-compacto-qual-escolher-curitiba).",
+        ],
+        list: [
+          "Melhor para: fileiras de vagas, vagas de visitantes e áreas de manobra cobertas",
+          "Vantagem: luz natural durante o dia e proteção contra chuva e granizo",
+          "Material: policarbonato sobre estrutura em aço galvanizado ou alumínio",
+          "Preço de referência: a partir de R$ 240/m²",
+        ],
+      },
+      {
+        heading: "Cobertura fixa em lona: fileiras longas com menor investimento",
+        paragraphs: [
+          "Em fileiras longas de vagas, a cobertura fixa em lona vinílica sobre estrutura metálica cobre grandes extensões com o menor investimento por metro quadrado entre as opções deste guia. Os toldos e coberturas fixos partem de R$ 220/m².",
+          "A durabilidade de referência é de 5 a 8 anos para lonas vinílicas Sansuy e de 8 a 12 anos para lonas acrílicas importadas, com limpeza a cada 3 meses. Quando a lona cansar, a troca renova a cobertura sem trocar a estrutura. Para pátios de veículos de empresas, veja [cobertura para estacionamento de empresa em Curitiba](/blog/cobertura-para-estacionamento-de-empresa-em-curitiba).",
+        ],
+        list: [
+          "Melhor para: fileiras longas de vagas e estacionamentos amplos",
+          "Vantagem: menor investimento por metro quadrado em grandes áreas",
+          "Material: lona vinílica ou acrílica, estrutura em aço galvanizado ou alumínio",
+          "Preço de referência: a partir de R$ 220/m²",
+        ],
+      },
+      {
+        heading: "Altura livre, vão e circulação pensados para o condomínio",
+        paragraphs: [
+          "A cobertura do estacionamento precisa respeitar a altura dos veículos dos moradores, o raio de manobra nas extremidades das fileiras e a circulação de pedestres entre as vagas e as portarias. Pilares dentro da área de manobra viram ponto de batida; por isso o projeto posiciona a estrutura nas laterais das fileiras sempre que o terreno permite.",
+          "Altura livre, posição dos pilares, inclinação da cobertura e caminho da água da chuva são conferidos na visita técnica gratuita, antes de qualquer valor fechado.",
+        ],
+      },
+      {
+        heading: "Escoamento da água e conforto de quem circula",
+        paragraphs: [
+          "Sem escoamento bem resolvido, a água da cobertura cai justamente sobre a faixa de circulação dos moradores entre o carro e a portaria. O projeto define inclinação e calhas para conduzir a água para fora das vagas e das passagens, mantendo o caminho seco mesmo nas chuvas fortes de verão de Curitiba.",
+          "Para as passagens entre blocos, a mesma lógica aparece em [cobertura para passagem e corredor externo em Curitiba](/blog/cobertura-para-passagem-e-corredor-externo-em-curitiba).",
+        ],
+      },
+      {
+        heading: "O que o síndico deve conferir na proposta",
+        paragraphs: [
+          "Peça propostas com os mesmos itens — estrutura, chapas ou lona, fixação, arremates, escoamento da água e instalação — para a assembleia comparar valores equivalentes entre empresas. Vale registrar prazos separados para medição, fabricação e montagem, para programar a obra por etapas, fileira a fileira, sem interditar o estacionamento inteiro.",
+          "Veja a tabela reunida no artigo [quanto custa um toldo em Curitiba](/blog/quanto-custa-toldo-em-curitiba-preco-m2).",
+        ],
+      },
+      {
+        heading: "Atendimento em Curitiba e na região metropolitana",
+        paragraphs: [
+          "As empresas listadas neste guia atendem condomínios em Curitiba inteira — no Centro, no Batel, no Água Verde, no Portão, no Pinheirinho, no Boqueirão, no CIC e no Santa Felicidade — e nas cidades da região metropolitana, como São José dos Pinhais, Colombo, Pinhais, Araucária e Campo Largo. Cada empresa responde pelo próprio orçamento, prazo e garantia.",
+          "A manutenção segue a rotina simples do guia de [manutenção e limpeza de toldo em Curitiba](/blog/manutencao-e-limpeza-de-toldo-em-curitiba): limpeza a cada 3 meses, com água fria, detergente neutro e escova macia, nunca cloro ou produtos abrasivos. Quando a lona cansar, a [troca de lona do toldo](/blog/troca-de-lona-de-toldo-em-curitiba-quando-trocar) renova a cobertura sem trocar a estrutura, com economia de até 50% em relação a uma cobertura nova.",
+        ],
+      },
+      {
+        heading: "Como pedir o orçamento para o condomínio",
+        paragraphs: [
+          "Comece sem visita: envie fotos do estacionamento e as medidas aproximadas das fileiras de vagas pelo WhatsApp, informando quantas vagas o condomínio quer cobrir. Com isso, a empresa indica o modelo e a faixa de preço de cada trecho.",
+          "Depois, confirme na visita técnica gratuita a fixação, a altura livre, a posição dos pilares, a inclinação e o escoamento da água, e peça os prazos separados para medição, fabricação e montagem. Dúvidas gerais estão reunidas na [página de perguntas frequentes](/faq).",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Qual é a melhor cobertura para o estacionamento do condomínio?",
+        a: "A cobertura em policarbonato sobre estrutura metálica é a mais instalada, porque protege da chuva e do granizo mantendo a luz natural sobre as vagas. Ela parte de R$ 240/m²; em fileiras longas, a cobertura fixa em lona, a partir de R$ 220/m², reduz o investimento por metro quadrado.",
+      },
+      {
+        q: "Quanto custa cobrir as vagas de um condomínio em Curitiba?",
+        a: "Os valores de referência deste guia são: cobertura fixa em lona vinílica a partir de R$ 220/m² e cobertura em policarbonato a partir de R$ 240/m². O preço final varia conforme a área, a altura, a estrutura e a fixação.",
+      },
+      {
+        q: "A cobertura atrapalha a manobra dos carros?",
+        a: "Não, quando o projeto posiciona os pilares nas laterais das fileiras e respeita a altura livre e o raio de manobra. Estrutura, altura e fixação são conferidas na visita técnica gratuita.",
+      },
+      {
+        q: "Dá para montar a cobertura por etapas, sem interditar tudo?",
+        a: "Sim. Os prazos de medição, fabricação e montagem são registrados separados na proposta, para programar a obra fileira a fileira, conforme cada empresa.",
+      },
+      {
+        q: "A visita técnica para medir o estacionamento é gratuita?",
+        a: "Sim, a visita técnica é gratuita e sem compromisso. Antes dela, envie fotos do espaço e as medidas aproximadas pelo WhatsApp para a empresa indicar o modelo e a faixa de preço.",
+      },
+    ],
+  },
+  {
+    slug: "toldo-para-banca-de-feira-e-mercado-em-curitiba",
+    title: "Toldo para banca de feira e mercado em Curitiba",
+    description:
+      "Toldo para banca de feira e mercado em Curitiba: retrátil manual a partir de R$ 250/m² e fixo em lona R$ 220/m². Produtos e feirante protegidos o ano todo.",
+    date: "2026-12-23",
+    dateLabel: "23 de dezembro de 2026",
+    cover: "/assets/blog/capa-toldo-banca-feira-mercado-curitiba.svg",
+    coverAlt:
+      "Banca de feira livre em Curitiba com toldo de lona colorido sobre frutas e verduras frescas, feirante organizando os produtos à sombra e araucárias ao fundo — Toldos em Curitiba, (41) 99800-0366",
+    intro: [
+      "Verdura murcha no sol do meio-dia, fruta molhada na garoa e cliente que desiste de parar na banca: quem trabalha em feira livre sabe que a cobertura é parte do produto. Em Curitiba, onde a feira acontece faça chuva ou faça sol, o toldo certo protege a mercadoria, o feirante e quem compra.",
+      "Neste guia, mostramos as soluções mais usadas em bancas de feira e de mercado em Curitiba — toldo retrátil que acompanha a montagem e a desmontagem da banca e cobertura fixa em lona para pontos permanentes — com os preços de referência publicados neste guia. Para pontos comerciais móveis, veja também [toldo para food truck em Curitiba](/blog/toldo-para-food-truck-em-curitiba-retratil).",
+    ],
+    sections: [
+      {
+        heading: "Retrátil para banca de feira: monta e desmonta com a banca",
+        paragraphs: [
+          "A banca de feira muda de rua ao longo da semana, e a cobertura precisa acompanhar esse ritmo. O toldo retrátil articulado abre sobre a banca no começo da feira e recolhe no fim, protegendo produtos e clientes durante o atendimento sem virar estrutura fixa no local. Os retráteis manuais partem de R$ 250/m² e os automáticos partem de R$ 380/m².",
+          "O manual é o mais comum nas bancas, pelo custo e pela simplicidade de operação. Compare os modelos no guia [toldo retrátil ou fixo: qual escolher em Curitiba](/blog/toldo-retratil-ou-fixo-qual-escolher-curitiba).",
+        ],
+        list: [
+          "Melhor para: bancas de feira livre e pontos que mudam de lugar",
+          "Vantagem: abre e recolhe junto com a montagem da banca",
+          "Material: lona vinílica ou acrílica, braços articulados em alumínio",
+          "Preço de referência: manual a partir de R$ 250/m²; automático a partir de R$ 380/m²",
+        ],
+      },
+      {
+        heading: "Fixo em lona para ponto permanente de mercado",
+        paragraphs: [
+          "Em mercados municipais, galerias e pontos fixos de venda, a cobertura fixa em lona vinílica sobre estrutura metálica protege o tempo todo, sem operação diária. Os toldos e coberturas fixos partem de R$ 220/m², o menor investimento por metro quadrado entre as opções deste guia.",
+          "A durabilidade de referência é de 5 a 8 anos para lonas vinílicas Sansuy e de 8 a 12 anos para lonas acrílicas importadas, com limpeza a cada 3 meses. Para vitrines e fachadas de rua, veja [toldo para loja de rua e vitrine em Curitiba](/blog/toldo-para-loja-de-rua-e-vitrine-em-curitiba).",
+        ],
+        list: [
+          "Melhor para: bancas fixas de mercado, galerias e pontos permanentes",
+          "Vantagem: proteção contínua, sem operação e sem depender da equipe",
+          "Material: lona vinílica ou acrílica, estrutura em aço galvanizado ou alumínio",
+          "Preço de referência: a partir de R$ 220/m²",
+        ],
+      },
+      {
+        heading: "Sombra que preserva a mercadoria e o movimento",
+        paragraphs: [
+          "Folhas, frutas e flores perdem aparência e peso sob sol direto, e a chuva espanta o cliente que compraria por impulso. A cobertura bem dimensionada mantém a banca apresentável até o fim da feira e cria a faixa de sombra onde o cliente para, escolhe e paga com calma.",
+          "A largura da cobertura deve acompanhar a frente da banca e a área de atendimento, sem avançar sobre a circulação da feira. Medidas e inclinação são conferidas na visita técnica gratuita.",
+        ],
+      },
+      {
+        heading: "Lona, cor e identificação da banca",
+        paragraphs: [
+          "A cor da lona influencia o calor sob a banca e a aparência dos produtos: tons claros refletem mais o sol e mantêm frutas e verduras com cor natural aos olhos do cliente. Em pontos fixos, a lona também pode receber a identificação do negócio, como acontece nas fachadas comerciais.",
+          "Veja como a identificação funciona em [toldo para fachada comercial com logomarca em Curitiba](/blog/toldo-para-fachada-comercial-com-logomarca-curitiba).",
+        ],
+      },
+      {
+        heading: "O que o feirante deve conferir na proposta",
+        paragraphs: [
+          "Peça propostas com os mesmos itens — estrutura, lona, braços ou fixação, arremates e instalação — para comparar valores equivalentes entre empresas. Para bancas móveis, confirme o peso total do conjunto e a facilidade de abrir e recolher todos os dias; para pontos fixos, registre prazos separados de medição, fabricação e montagem.",
+          "Veja a tabela reunida no artigo [quanto custa um toldo em Curitiba](/blog/quanto-custa-toldo-em-curitiba-preco-m2).",
+        ],
+      },
+      {
+        heading: "Atendimento em Curitiba e na região metropolitana",
+        paragraphs: [
+          "As empresas listadas neste guia atendem feirantes e mercados em Curitiba inteira — no Centro, no Batel, no Água Verde, no Portão, no Pinheirinho, no Boqueirão, no CIC e no Santa Felicidade — e nas cidades da região metropolitana, como São José dos Pinhais, Colombo, Pinhais, Araucária e Campo Largo. Cada empresa responde pelo próprio orçamento, prazo e garantia.",
+          "A manutenção segue a rotina simples do guia de [manutenção e limpeza de toldo em Curitiba](/blog/manutencao-e-limpeza-de-toldo-em-curitiba): limpeza a cada 3 meses, com água fria, detergente neutro e escova macia, nunca cloro ou produtos abrasivos. Quando a lona cansar, a [troca de lona do toldo](/blog/troca-de-lona-de-toldo-em-curitiba-quando-trocar) renova a cobertura sem trocar a estrutura, com economia de até 50% em relação a uma cobertura nova.",
+        ],
+      },
+      {
+        heading: "Como pedir o orçamento para a sua banca",
+        paragraphs: [
+          "Comece sem visita: envie fotos da banca montada e as medidas aproximadas da frente a cobrir pelo WhatsApp, contando se o ponto é fixo ou muda de lugar ao longo da semana. Com isso, a empresa indica o modelo e a faixa de preço.",
+          "Depois, confirme na visita técnica gratuita a fixação, a inclinação e o escoamento da água, e peça os prazos separados para medição, fabricação e montagem. Dúvidas gerais estão reunidas na [página de perguntas frequentes](/faq).",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Qual é o melhor toldo para uma banca de feira?",
+        a: "Para bancas que montam e desmontam todos os dias, o toldo retrátil manual é o mais usado, porque abre e recolhe junto com a banca. Ele parte de R$ 250/m². Em pontos fixos de mercado, a cobertura fixa em lona, a partir de R$ 220/m², protege o tempo todo sem operação.",
+      },
+      {
+        q: "Quanto custa um toldo para banca de feira em Curitiba?",
+        a: "Os valores de referência deste guia são: cobertura fixa em lona vinílica a partir de R$ 220/m², toldo retrátil manual a partir de R$ 250/m² e automático a partir de R$ 380/m². O preço final varia conforme a área, a estrutura e a fixação.",
+      },
+      {
+        q: "A cor da lona faz diferença para os produtos?",
+        a: "Sim. Tons claros refletem mais o sol, reduzem o calor sob a banca e mantêm frutas e verduras com aparência natural por mais tempo durante a feira.",
+      },
+      {
+        q: "Dá para colocar o nome da banca no toldo?",
+        a: "Em pontos fixos, sim: a lona pode receber a identificação do negócio, como nas fachadas comerciais. A aplicação e o material são definidos na proposta de cada empresa.",
+      },
+      {
+        q: "A visita técnica para medir a banca é gratuita?",
+        a: "Sim, a visita técnica é gratuita e sem compromisso. Antes dela, envie fotos da banca e as medidas aproximadas pelo WhatsApp para a empresa indicar o modelo e a faixa de preço.",
+      },
+    ],
+  },
 ];
 
 export const getBlogPost = (slug: string) =>
