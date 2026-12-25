@@ -3428,6 +3428,206 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "cobertura-para-estacionamento-de-igreja-em-curitiba",
+    title: "Cobertura para estacionamento de igreja em Curitiba",
+    description:
+      "Cobertura para estacionamento de igreja em Curitiba: policarbonato a partir de R$ 240/m² e cobertura fixa em lona R$ 220/m². Fiéis e carros protegidos o ano todo.",
+    date: "2026-12-24",
+    dateLabel: "24 de dezembro de 2026",
+    cover: "/assets/blog/capa-cobertura-estacionamento-igreja-curitiba.svg",
+    coverAlt:
+      "Estacionamento de igreja em Curitiba com cobertura ampla em policarbonato translúcido sobre as vagas, carros estacionados à sombra, fachada da igreja e araucárias ao fundo — Toldos em Curitiba, (41) 99800-0366",
+    intro: [
+      "Carro fervendo depois do culto, fiel correndo na chuva entre a vaga e a porta do templo e pintura desbotando no sol: no estacionamento da igreja, a falta de cobertura aparece justamente nos horários de maior movimento. Em Curitiba, cobrir as vagas é o que protege os veículos e acolhe bem quem chega.",
+      "Neste guia, mostramos as soluções mais instaladas em estacionamentos de igrejas de Curitiba — cobertura em policarbonato sobre estrutura metálica e cobertura fixa em lona para fileiras de vagas — com os preços de referência publicados neste guia. Para as áreas de convivência do templo, veja também [toldo para igreja e salão de eventos em Curitiba](/blog/toldo-para-igreja-e-salao-de-eventos-em-curitiba).",
+    ],
+    sections: [
+      {
+        heading: "Policarbonato sobre as vagas: proteção com luz natural",
+        paragraphs: [
+          "A cobertura em policarbonato sobre estrutura metálica é a solução mais pedida pelas igrejas: protege da chuva e do granizo, reduz o calor sobre os carros e mantém o estacionamento claro durante o dia, sem depender de iluminação acesa nos cultos e encontros diurnos. As coberturas em policarbonato partem de R$ 240/m².",
+          "A escolha entre chapa compacta e alveolar deve comparar resistência, cor, transparência, espessura e fabricante em cada proposta, como detalhamos no artigo [policarbonato alveolar ou compacto: qual escolher](/blog/policarbonato-alveolar-ou-compacto-qual-escolher-curitiba).",
+        ],
+        list: [
+          "Melhor para: fileiras de vagas, vagas de visitantes e área de embarque e desembarque",
+          "Vantagem: luz natural durante o dia e proteção contra chuva e granizo",
+          "Material: policarbonato sobre estrutura em aço galvanizado ou alumínio",
+          "Preço de referência: a partir de R$ 240/m²",
+        ],
+      },
+      {
+        heading: "Cobertura fixa em lona: fileiras longas com menor investimento",
+        paragraphs: [
+          "Em terrenos amplos, com fileiras longas de vagas, a cobertura fixa em lona vinílica sobre estrutura metálica cobre grandes extensões com o menor investimento por metro quadrado entre as opções deste guia. Os toldos e coberturas fixos partem de R$ 220/m².",
+          "A durabilidade de referência é de 5 a 8 anos para lonas vinílicas Sansuy e de 8 a 12 anos para lonas acrílicas importadas, com limpeza a cada 3 meses. Quando a lona cansar, a troca renova a cobertura sem trocar a estrutura. Para conjuntos residenciais, a mesma lógica aparece em [cobertura para estacionamento de condomínio em Curitiba](/blog/cobertura-para-estacionamento-de-condominio-em-curitiba).",
+        ],
+        list: [
+          "Melhor para: fileiras longas de vagas e estacionamentos amplos",
+          "Vantagem: menor investimento por metro quadrado em grandes áreas",
+          "Material: lona vinílica ou acrílica, estrutura em aço galvanizado ou alumínio",
+          "Preço de referência: a partir de R$ 220/m²",
+        ],
+      },
+      {
+        heading: "Altura livre, circulação e acessos pensados para os horários de culto",
+        paragraphs: [
+          "Nos horários de entrada e saída, o estacionamento da igreja concentra carros, pedestres, idosos e crianças ao mesmo tempo. A cobertura precisa respeitar a altura dos veículos, o raio de manobra nas extremidades das fileiras e as faixas de circulação até a porta do templo, sem pilares no meio do caminho de quem desce do carro.",
+          "Altura livre, posição dos pilares, inclinação da cobertura e caminho da água da chuva são conferidos na visita técnica gratuita, antes de qualquer valor fechado.",
+        ],
+      },
+      {
+        heading: "Escoamento da água e caminho seco até o templo",
+        paragraphs: [
+          "Sem escoamento bem resolvido, a água da cobertura cai justamente sobre a faixa onde os fiéis caminham entre o carro e a entrada. O projeto define inclinação e calhas para conduzir a água para fora das vagas e das passagens, mantendo o caminho seco mesmo nas chuvas fortes de verão de Curitiba.",
+          "Para as passagens cobertas entre blocos e anexos, a mesma lógica aparece em [cobertura para passagem e corredor externo em Curitiba](/blog/cobertura-para-passagem-e-corredor-externo-em-curitiba).",
+        ],
+      },
+      {
+        heading: "O que a diretoria deve conferir na proposta",
+        paragraphs: [
+          "Peça propostas com os mesmos itens — estrutura, chapas ou lona, fixação, arremates, escoamento da água e instalação — para a diretoria comparar valores equivalentes entre empresas. Vale registrar prazos separados para medição, fabricação e montagem, para programar a obra em dias sem culto e, se preciso, por etapas, fileira a fileira.",
+          "Veja a tabela reunida no artigo [quanto custa um toldo em Curitiba](/blog/quanto-custa-toldo-em-curitiba-preco-m2).",
+        ],
+      },
+      {
+        heading: "Atendimento em Curitiba e na região metropolitana",
+        paragraphs: [
+          "As empresas listadas neste guia atendem igrejas em Curitiba inteira — no Centro, no Batel, no Água Verde, no Portão, no Pinheirinho, no Boqueirão, no CIC e no Santa Felicidade — e nas cidades da região metropolitana, como São José dos Pinhais, Colombo, Pinhais, Araucária e Campo Largo. Cada empresa responde pelo próprio orçamento, prazo e garantia.",
+          "A manutenção segue a rotina simples do guia de [manutenção e limpeza de toldo em Curitiba](/blog/manutencao-e-limpeza-de-toldo-em-curitiba): limpeza a cada 3 meses, com água fria, detergente neutro e escova macia, nunca cloro ou produtos abrasivos. Quando a lona cansar, a [troca de lona do toldo](/blog/troca-de-lona-de-toldo-em-curitiba-quando-trocar) renova a cobertura sem trocar a estrutura, com economia de até 50% em relação a uma cobertura nova.",
+        ],
+      },
+      {
+        heading: "Como pedir o orçamento para a igreja",
+        paragraphs: [
+          "Comece sem visita: envie fotos do estacionamento e as medidas aproximadas das fileiras de vagas pelo WhatsApp, informando quantas vagas a igreja quer cobrir. Com isso, a empresa indica o modelo e a faixa de preço de cada trecho.",
+          "Depois, confirme na visita técnica gratuita a fixação, a altura livre, a posição dos pilares, a inclinação e o escoamento da água, e peça os prazos separados para medição, fabricação e montagem. Dúvidas gerais estão reunidas na [página de perguntas frequentes](/faq).",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Qual é a melhor cobertura para o estacionamento da igreja?",
+        a: "A cobertura em policarbonato sobre estrutura metálica é a mais instalada, porque protege da chuva e do granizo mantendo a luz natural sobre as vagas. Ela parte de R$ 240/m²; em fileiras longas, a cobertura fixa em lona, a partir de R$ 220/m², reduz o investimento por metro quadrado.",
+      },
+      {
+        q: "Quanto custa cobrir as vagas de uma igreja em Curitiba?",
+        a: "Os valores de referência deste guia são: cobertura fixa em lona vinílica a partir de R$ 220/m² e cobertura em policarbonato a partir de R$ 240/m². O preço final varia conforme a área, a altura, a estrutura e a fixação.",
+      },
+      {
+        q: "A cobertura atrapalha a circulação nos horários de culto?",
+        a: "Não, quando o projeto posiciona os pilares nas laterais das fileiras e respeita a altura livre, o raio de manobra e as faixas de pedestres até a porta do templo. Estrutura, altura e fixação são conferidas na visita técnica gratuita.",
+      },
+      {
+        q: "Dá para montar a cobertura sem atrapalhar os cultos?",
+        a: "Sim. Os prazos de medição, fabricação e montagem são registrados separados na proposta, para programar a obra em dias sem culto e, se preciso, fileira a fileira, conforme cada empresa.",
+      },
+      {
+        q: "A visita técnica para medir o estacionamento é gratuita?",
+        a: "Sim, a visita técnica é gratuita e sem compromisso. Antes dela, envie fotos do espaço e as medidas aproximadas pelo WhatsApp para a empresa indicar o modelo e a faixa de preço.",
+      },
+    ],
+  },
+  {
+    slug: "toldo-para-salao-de-beleza-e-barbearia-em-curitiba",
+    title: "Toldo para salão de beleza e barbearia em Curitiba",
+    description:
+      "Toldo para salão de beleza e barbearia em Curitiba: retrátil manual a partir de R$ 250/m² e fixo em lona R$ 220/m². Vitrine protegida e clientes à sombra.",
+    date: "2026-12-24",
+    dateLabel: "24 de dezembro de 2026",
+    cover: "/assets/blog/capa-toldo-salao-beleza-barbearia-curitiba.svg",
+    coverAlt:
+      "Fachada de salão de beleza e barbearia em Curitiba com toldo retrátil de lona clara sobre a vitrine, clientes sentados à sombra na calçada e araucárias ao fundo — Toldos em Curitiba, (41) 99800-0366",
+    intro: [
+      "Sol direto na vitrine desbota os produtos do balcão, esquenta o salão inteiro e faz a cliente esperar em pé no calor da calçada. Chuva, então, espanta quem passaria na porta. Em Curitiba, o toldo certo protege a fachada do salão de beleza e da barbearia e transforma a frente da loja no cartão de visitas do negócio.",
+      "Neste guia, mostramos as soluções mais usadas em salões e barbearias de Curitiba — toldo retrátil que abre e recolhe conforme o movimento e toldo fixo em lona com a identificação do negócio — com os preços de referência publicados neste guia. Para fachadas comerciais em geral, veja também [toldo para loja de rua e vitrine em Curitiba](/blog/toldo-para-loja-de-rua-e-vitrine-em-curitiba).",
+    ],
+    sections: [
+      {
+        heading: "Retrátil sobre a vitrine: sombra na medida do movimento",
+        paragraphs: [
+          "O toldo retrátil articulado abre sobre a vitrine e a calçada nos horários de sol e recolhe quando o salão fecha ou o tempo vira, sem estrutura fixa avançando sobre a rua. Os retráteis manuais partem de R$ 250/m² e os automáticos partem de R$ 380/m².",
+          "O automático, acionado por controle, é o preferido de quem abre e fecha o toldo várias vezes ao dia. Compare os modelos no guia [toldo retrátil ou fixo: qual escolher em Curitiba](/blog/toldo-retratil-ou-fixo-qual-escolher-curitiba).",
+        ],
+        list: [
+          "Melhor para: vitrines, entradas e áreas de espera na calçada",
+          "Vantagem: abre e recolhe conforme o sol, a chuva e o movimento",
+          "Material: lona vinílica ou acrílica, braços articulados em alumínio",
+          "Preço de referência: manual a partir de R$ 250/m²; automático a partir de R$ 380/m²",
+        ],
+      },
+      {
+        heading: "Fixo em lona com a identificação do salão",
+        paragraphs: [
+          "O toldo fixo em lona vinílica sobre estrutura metálica protege a fachada o tempo todo e pode receber o nome e a identidade do salão ou da barbearia, virando letreiro e cobertura ao mesmo tempo. Os toldos e coberturas fixos partem de R$ 220/m², o menor investimento por metro quadrado entre as opções deste guia.",
+          "A durabilidade de referência é de 5 a 8 anos para lonas vinílicas Sansuy e de 8 a 12 anos para lonas acrílicas importadas, com limpeza a cada 3 meses. Veja como a identificação funciona em [toldo para fachada comercial com logomarca em Curitiba](/blog/toldo-para-fachada-comercial-com-logomarca-curitiba).",
+        ],
+        list: [
+          "Melhor para: fachadas de rua e pontos com espera na porta",
+          "Vantagem: proteção contínua e fachada identificada num item só",
+          "Material: lona vinílica ou acrílica, estrutura em aço galvanizado ou alumínio",
+          "Preço de referência: a partir de R$ 220/m²",
+        ],
+      },
+      {
+        heading: "Sombra que protege produtos, interior e espera",
+        paragraphs: [
+          "Cosméticos, esmaltes e produtos de revenda perdem qualidade e aparência sob sol direto na vitrine, e o calor que entra pela fachada sobrecarrega o ar-condicionado do salão. A cobertura bem dimensionada reduz o sol sobre o vidro, mantém o interior mais fresco e cria a faixa de sombra onde a cliente espera a vez com conforto.",
+          "A largura do toldo deve acompanhar a frente da loja e a área de espera, sem avançar além do permitido sobre a calçada. Medidas e inclinação são conferidas na visita técnica gratuita.",
+        ],
+      },
+      {
+        heading: "Fechamento em PVC cristal para a área externa",
+        paragraphs: [
+          "Salões com mesinhas, espera externa ou espaço de café na frente podem fechar as laterais com PVC cristal, que barra vento e chuva sem escurecer o ambiente e sem esconder a vitrine. Os fechamentos verticais em PVC cristal partem de R$ 220/m².",
+          "O funcionamento desse fechamento está detalhado em [fechamento vertical em PVC cristal em Curitiba](/blog/fechamento-vertical-pvc-cristal-em-curitiba).",
+        ],
+      },
+      {
+        heading: "O que conferir na proposta do salão",
+        paragraphs: [
+          "Peça propostas com os mesmos itens — estrutura, lona, braços ou fixação, identificação da fachada, arremates e instalação — para comparar valores equivalentes entre empresas. Confirme também a altura livre sobre a calçada, a inclinação para a água não voltar para a vitrine e os prazos separados de medição, fabricação e montagem, para a obra não cair nos dias de maior movimento.",
+          "Veja a tabela reunida no artigo [quanto custa um toldo em Curitiba](/blog/quanto-custa-toldo-em-curitiba-preco-m2).",
+        ],
+      },
+      {
+        heading: "Atendimento em Curitiba e na região metropolitana",
+        paragraphs: [
+          "As empresas listadas neste guia atendem salões e barbearias em Curitiba inteira — no Centro, no Batel, no Água Verde, no Portão, no Pinheirinho, no Boqueirão, no CIC e no Santa Felicidade — e nas cidades da região metropolitana, como São José dos Pinhais, Colombo, Pinhais, Araucária e Campo Largo. Cada empresa responde pelo próprio orçamento, prazo e garantia.",
+          "A manutenção segue a rotina simples do guia de [manutenção e limpeza de toldo em Curitiba](/blog/manutencao-e-limpeza-de-toldo-em-curitiba): limpeza a cada 3 meses, com água fria, detergente neutro e escova macia, nunca cloro ou produtos abrasivos. Quando a lona cansar, a [troca de lona do toldo](/blog/troca-de-lona-de-toldo-em-curitiba-quando-trocar) renova a fachada sem trocar a estrutura, com economia de até 50% em relação a um toldo novo.",
+        ],
+      },
+      {
+        heading: "Como pedir o orçamento para o seu salão",
+        paragraphs: [
+          "Comece sem visita: envie fotos da fachada e as medidas aproximadas da frente a cobrir pelo WhatsApp, contando se a ideia é sombra sobre a vitrine, espera na calçada ou fachada identificada. Com isso, a empresa indica o modelo e a faixa de preço.",
+          "Depois, confirme na visita técnica gratuita a fixação, a inclinação e o escoamento da água, e peça os prazos separados para medição, fabricação e montagem. Dúvidas gerais estão reunidas na [página de perguntas frequentes](/faq).",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Qual é o melhor toldo para um salão de beleza ou barbearia?",
+        a: "Para sombra sob demanda sobre a vitrine e a espera, o toldo retrátil é o mais usado: o manual parte de R$ 250/m² e o automático, de R$ 380/m². Para fachada identificada com proteção contínua, o fixo em lona, a partir de R$ 220/m², une cobertura e letreiro.",
+      },
+      {
+        q: "Quanto custa um toldo para salão em Curitiba?",
+        a: "Os valores de referência deste guia são: toldo fixo em lona vinílica a partir de R$ 220/m², toldo retrátil manual a partir de R$ 250/m², automático a partir de R$ 380/m² e fechamento em PVC cristal a partir de R$ 220/m². O preço final varia conforme a área, a estrutura e a fixação.",
+      },
+      {
+        q: "O toldo ajuda a proteger os produtos da vitrine?",
+        a: "Sim. A cobertura reduz o sol direto sobre o vidro, o que preserva cosméticos e produtos de revenda e deixa o interior do salão mais fresco, com menos carga sobre o ar-condicionado.",
+      },
+      {
+        q: "Dá para colocar o nome do salão no toldo?",
+        a: "Sim: no toldo fixo, a lona pode receber a identificação do negócio, como nas fachadas comerciais. A aplicação e o material são definidos na proposta de cada empresa.",
+      },
+      {
+        q: "A visita técnica para medir a fachada é gratuita?",
+        a: "Sim, a visita técnica é gratuita e sem compromisso. Antes dela, envie fotos da fachada e as medidas aproximadas pelo WhatsApp para a empresa indicar o modelo e a faixa de preço.",
+      },
+    ],
+  },
 ];
 
 export const getBlogPost = (slug: string) =>
