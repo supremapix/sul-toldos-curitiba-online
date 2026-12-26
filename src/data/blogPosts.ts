@@ -3628,6 +3628,220 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "cobertura-para-area-externa-de-empresa-em-curitiba",
+    title: "Cobertura para área externa de empresa em Curitiba",
+    description:
+      "Cobertura para área externa de empresa em Curitiba: policarbonato a partir de R$ 240/m² e cobertura fixa em lona R$ 220/m². Pausa e convivência à sombra.",
+    date: "2026-12-25",
+    dateLabel: "25 de dezembro de 2026",
+    cover: "/assets/blog/capa-cobertura-area-externa-empresa-curitiba.svg",
+    coverAlt:
+      "Área externa de convivência de empresa em Curitiba com cobertura em policarbonato translúcido sobre mesas e bancos, funcionários em pausa à sombra e araucárias ao fundo — Toldos em Curitiba, (41) 99800-0366",
+    intro: [
+      "Pausa no sol forte, café da tarde debaixo de chuva e funcionário procurando uma sombra que não existe: sem cobertura, a área externa da empresa vira espaço morto na maior parte do ano. Em Curitiba, cobrir a área de convivência e descanso é o que transforma o pátio em espaço usado todos os dias.",
+      "Neste guia, mostramos as soluções mais instaladas em áreas externas de empresas de Curitiba — cobertura em policarbonato sobre estrutura metálica, cobertura fixa em lona e fechamento lateral em PVC cristal — com os preços de referência publicados neste guia. Para os veículos da frota e dos colaboradores, veja também [cobertura para estacionamento de empresa em Curitiba](/blog/cobertura-para-estacionamento-de-empresa-em-curitiba).",
+    ],
+    sections: [
+      {
+        heading: "Policarbonato: área de pausa clara o dia todo",
+        paragraphs: [
+          "A cobertura em policarbonato sobre estrutura metálica é a solução mais pedida pelas empresas: protege da chuva e do granizo, reduz o calor sobre mesas e bancos e mantém a área clara durante o dia, sem iluminação acesa nas pausas diurnas. As coberturas em policarbonato partem de R$ 240/m².",
+          "A escolha entre chapa compacta e alveolar deve comparar resistência, cor, transparência, espessura e fabricante em cada proposta, como detalhamos no artigo [policarbonato alveolar ou compacto: qual escolher](/blog/policarbonato-alveolar-ou-compacto-qual-escolher-curitiba).",
+        ],
+        list: [
+          "Melhor para: áreas de convivência, descanso e refeitório externo",
+          "Vantagem: luz natural durante o dia e proteção contra chuva e granizo",
+          "Material: policarbonato sobre estrutura em aço galvanizado ou alumínio",
+          "Preço de referência: a partir de R$ 240/m²",
+        ],
+      },
+      {
+        heading: "Cobertura fixa em lona: grandes áreas com menor investimento",
+        paragraphs: [
+          "Em pátios amplos, a cobertura fixa em lona vinílica sobre estrutura metálica cobre grandes extensões com o menor investimento por metro quadrado entre as opções deste guia. Os toldos e coberturas fixos partem de R$ 220/m².",
+          "A durabilidade de referência é de 5 a 8 anos para lonas vinílicas Sansuy e de 8 a 12 anos para lonas acrílicas importadas, com limpeza a cada 3 meses. Quando a lona cansar, a troca renova a cobertura sem trocar a estrutura. Para as docas e o pátio operacional, a mesma lógica aparece em [cobertura para área de carga e descarga em Curitiba](/blog/cobertura-para-area-de-carga-e-descarga-em-curitiba).",
+        ],
+        list: [
+          "Melhor para: pátios amplos e áreas externas extensas",
+          "Vantagem: menor investimento por metro quadrado em grandes áreas",
+          "Material: lona vinílica ou acrílica, estrutura em aço galvanizado ou alumínio",
+          "Preço de referência: a partir de R$ 220/m²",
+        ],
+      },
+      {
+        heading: "Área de fumantes afastada e protegida",
+        paragraphs: [
+          "Muitas empresas destinam um trecho afastado da área externa aos fumantes, longe das portas e das janelas. Cobrir esse ponto com a mesma estrutura da área de convivência mantém o espaço organizado, seco e sinalizado, sem improviso com guarda-sol ou cobertura provisória.",
+          "Posição, altura livre e distância das aberturas do prédio são conferidos na visita técnica gratuita, antes de qualquer valor fechado.",
+        ],
+      },
+      {
+        heading: "Fechamento lateral em PVC cristal contra vento e chuva lateral",
+        paragraphs: [
+          "Em Curitiba, a chuva com vento entra de lado e molha mesas e bancos mesmo com cobertura no topo. O fechamento vertical em PVC cristal barra vento e chuva lateral sem escurecer a área e sem fechar o ambiente de forma definitiva. Os fechamentos verticais em PVC cristal partem de R$ 220/m².",
+          "O funcionamento desse fechamento está detalhado em [fechamento vertical em PVC cristal em Curitiba](/blog/fechamento-vertical-pvc-cristal-em-curitiba) e na versão enrolável de [cortina de lona: fechamento lateral em Curitiba](/blog/cortina-de-lona-fechamento-lateral-em-curitiba).",
+        ],
+      },
+      {
+        heading: "Escoamento da água e piso seco nas pausas",
+        paragraphs: [
+          "Sem escoamento bem resolvido, a água da cobertura cai sobre a faixa onde os colaboradores circulam entre o prédio e a área de pausa. O projeto define inclinação e calhas para conduzir a água para fora das mesas, dos bancos e das passagens, mantendo o piso seco mesmo nas chuvas fortes de verão de Curitiba.",
+          "Altura livre, posição dos pilares e caminho da água são conferidos na visita técnica gratuita.",
+        ],
+      },
+      {
+        heading: "O que a empresa deve conferir na proposta",
+        paragraphs: [
+          "Peça propostas com os mesmos itens — estrutura, chapas ou lona, fixação, arremates, escoamento da água e instalação — para comparar valores equivalentes entre empresas. Vale registrar prazos separados para medição, fabricação e montagem, para programar a obra sem interromper a operação, inclusive fora do horário comercial, quando a empresa preferir.",
+          "Veja a tabela reunida no artigo [quanto custa um toldo em Curitiba](/blog/quanto-custa-toldo-em-curitiba-preco-m2).",
+        ],
+      },
+      {
+        heading: "Atendimento em Curitiba e na região metropolitana",
+        paragraphs: [
+          "As empresas listadas neste guia atendem empresas em Curitiba inteira — no Centro, no Batel, no Água Verde, no Portão, no Pinheirinho, no Boqueirão, no CIC e no Santa Felicidade — e nas cidades da região metropolitana, como São José dos Pinhais, Colombo, Pinhais, Araucária e Campo Largo. Cada empresa responde pelo próprio orçamento, prazo e garantia.",
+          "A manutenção segue a rotina simples do guia de [manutenção e limpeza de toldo em Curitiba](/blog/manutencao-e-limpeza-de-toldo-em-curitiba): limpeza a cada 3 meses, com água fria, detergente neutro e escova macia, nunca cloro ou produtos abrasivos. Quando a lona cansar, a [troca de lona do toldo](/blog/troca-de-lona-de-toldo-em-curitiba-quando-trocar) renova a cobertura sem trocar a estrutura, com economia de até 50% em relação a uma cobertura nova.",
+        ],
+      },
+      {
+        heading: "Como pedir o orçamento para a sua empresa",
+        paragraphs: [
+          "Comece sem visita: envie fotos da área externa e as medidas aproximadas pelo WhatsApp, informando quantas pessoas a área deve receber nas pausas. Com isso, a empresa indica o modelo e a faixa de preço de cada trecho.",
+          "Depois, confirme na visita técnica gratuita a fixação, a altura livre, a posição dos pilares, a inclinação e o escoamento da água, e peça os prazos separados para medição, fabricação e montagem. Dúvidas gerais estão reunidas na [página de perguntas frequentes](/faq).",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Qual é a melhor cobertura para a área externa da empresa?",
+        a: "A cobertura em policarbonato sobre estrutura metálica é a mais instalada, porque protege da chuva e do granizo mantendo a luz natural sobre a área de pausa. Ela parte de R$ 240/m²; em pátios amplos, a cobertura fixa em lona, a partir de R$ 220/m², reduz o investimento por metro quadrado.",
+      },
+      {
+        q: "Quanto custa cobrir a área de convivência de uma empresa em Curitiba?",
+        a: "Os valores de referência deste guia são: cobertura fixa em lona vinílica a partir de R$ 220/m², cobertura em policarbonato a partir de R$ 240/m² e fechamento vertical em PVC cristal a partir de R$ 220/m². O preço final varia conforme a área, a altura, a estrutura e a fixação.",
+      },
+      {
+        q: "Dá para cobrir a área de fumantes da empresa?",
+        a: "Sim. Um trecho afastado das portas e janelas pode receber a mesma cobertura da área de convivência, mantendo o ponto organizado e seco. Posição e altura livre são conferidas na visita técnica gratuita.",
+      },
+      {
+        q: "A montagem atrapalha a operação da empresa?",
+        a: "Os prazos de medição, fabricação e montagem são registrados separados na proposta, para programar a obra nos dias e horários de menor movimento, conforme cada empresa.",
+      },
+      {
+        q: "A visita técnica para medir a área externa é gratuita?",
+        a: "Sim, a visita técnica é gratuita e sem compromisso. Antes dela, envie fotos do espaço e as medidas aproximadas pelo WhatsApp para a empresa indicar o modelo e a faixa de preço.",
+      },
+    ],
+  },
+  {
+    slug: "toldo-para-quiosque-em-curitiba",
+    title: "Toldo para quiosque em Curitiba: praça e shopping",
+    description:
+      "Toldo para quiosque em Curitiba: retrátil manual a partir de R$ 250/m² e fixo em lona R$ 220/m². Balcão protegido em praças, shoppings e calçadões.",
+    date: "2026-12-25",
+    dateLabel: "25 de dezembro de 2026",
+    cover: "/assets/blog/capa-toldo-quiosque-curitiba.svg",
+    coverAlt:
+      "Quiosque em praça de Curitiba com toldo retrátil de lona clara sobre o balcão de atendimento, clientes à sombra, mesas ao redor e araucárias ao fundo — Toldos em Curitiba, (41) 99800-0366",
+    intro: [
+      "Quiosque sem toldo perde venda no sol do meio-dia e na primeira chuva da tarde: o cliente desiste da fila, o produto do balcão esquenta e a equipe trabalha no calor. Em Curitiba, o toldo certo protege o balcão, a fila e as mesinhas do quiosque em praças, calçadões e shoppings.",
+      "Neste guia, mostramos as soluções mais usadas em quiosques de Curitiba — toldo retrátil que abre e recolhe conforme o movimento e toldo fixo em lona com a identificação do ponto — com os preços de referência publicados neste guia. Para trailers e pontos móveis, veja também [toldo para food truck em Curitiba](/blog/toldo-para-food-truck-em-curitiba-retratil).",
+    ],
+    sections: [
+      {
+        heading: "Retrátil sobre o balcão: abre com o movimento, recolhe ao fechar",
+        paragraphs: [
+          "O toldo retrátil articulado abre sobre o balcão e a fila nos horários de sol e recolhe quando o quiosque fecha ou o tempo vira, sem estrutura fixa avançando sobre a calçada. Os retráteis manuais partem de R$ 250/m² e os automáticos partem de R$ 380/m².",
+          "O automático, acionado por controle, é o preferido de quem abre e fecha o toldo várias vezes ao dia. Compare os modelos no guia [toldo retrátil ou fixo: qual escolher em Curitiba](/blog/toldo-retratil-ou-fixo-qual-escolher-curitiba).",
+        ],
+        list: [
+          "Melhor para: balcões de atendimento, filas e mesinhas externas",
+          "Vantagem: abre e recolhe conforme o sol, a chuva e o movimento",
+          "Material: lona vinílica ou acrílica, braços articulados em alumínio",
+          "Preço de referência: manual a partir de R$ 250/m²; automático a partir de R$ 380/m²",
+        ],
+      },
+      {
+        heading: "Fixo em lona com a identificação do quiosque",
+        paragraphs: [
+          "O toldo fixo em lona vinílica sobre estrutura metálica protege o balcão o tempo todo e pode receber o nome e a identidade do quiosque, virando letreiro e cobertura ao mesmo tempo — importante em praças e calçadões, onde o ponto é visto de longe. Os toldos e coberturas fixos partem de R$ 220/m².",
+          "A durabilidade de referência é de 5 a 8 anos para lonas vinílicas Sansuy e de 8 a 12 anos para lonas acrílicas importadas, com limpeza a cada 3 meses. Veja como a identificação funciona em [toldo para fachada comercial com logomarca em Curitiba](/blog/toldo-para-fachada-comercial-com-logomarca-curitiba).",
+        ],
+        list: [
+          "Melhor para: quiosques de praça, calçadão e áreas externas de shopping",
+          "Vantagem: proteção contínua e ponto identificado num item só",
+          "Material: lona vinílica ou acrílica, estrutura em aço galvanizado ou alumínio",
+          "Preço de referência: a partir de R$ 220/m²",
+        ],
+      },
+      {
+        heading: "Sombra que protege produtos, equipe e fila",
+        paragraphs: [
+          "Bebidas, alimentos e produtos expostos no balcão perdem qualidade sob sol direto, e a fila sem sombra encurta o tempo de espera do cliente. A cobertura bem dimensionada reduz o sol sobre o balcão, mantém a equipe em condição de trabalho melhor e cria a faixa de sombra onde o cliente espera com conforto.",
+          "A largura do toldo deve acompanhar a frente do quiosque e a área de atendimento, sem avançar além do permitido sobre a calçada ou a área comum. Medidas, inclinação e regras do local são conferidas na visita técnica gratuita.",
+        ],
+      },
+      {
+        heading: "Fechamento em PVC cristal para os dias de vento e chuva",
+        paragraphs: [
+          "Quiosques com mesinhas próprias podem fechar as laterais com PVC cristal nos dias de vento e chuva lateral, sem escurecer o ponto e sem esconder o balcão. Os fechamentos verticais em PVC cristal partem de R$ 220/m².",
+          "O funcionamento desse fechamento está detalhado em [fechamento vertical em PVC cristal em Curitiba](/blog/fechamento-vertical-pvc-cristal-em-curitiba). Para bancas e pontos de feira, a lógica parecida aparece em [toldo para banca de feira e mercado em Curitiba](/blog/toldo-para-banca-de-feira-e-mercado-em-curitiba).",
+        ],
+      },
+      {
+        heading: "Regras da praça, do calçadão e do shopping",
+        paragraphs: [
+          "Quiosques em espaço público ou em área comum de shopping seguem regras próprias de avanço sobre a calçada, altura, cores e identificação. Antes de fechar o modelo, confirme o que o local permite e registre na proposta o modelo aprovado, para a montagem não precisar de retrabalho.",
+          "Fixação no quiosque, altura livre sobre a área de atendimento e inclinação para a água não voltar para o balcão são conferidos na visita técnica gratuita.",
+        ],
+      },
+      {
+        heading: "O que conferir na proposta do quiosque",
+        paragraphs: [
+          "Peça propostas com os mesmos itens — estrutura, lona, braços ou fixação, identificação do ponto, arremates e instalação — para comparar valores equivalentes entre empresas. Confirme também os prazos separados de medição, fabricação e montagem, para a obra não cair nos dias e horários de maior movimento do quiosque.",
+          "Veja a tabela reunida no artigo [quanto custa um toldo em Curitiba](/blog/quanto-custa-toldo-em-curitiba-preco-m2).",
+        ],
+      },
+      {
+        heading: "Atendimento em Curitiba e na região metropolitana",
+        paragraphs: [
+          "As empresas listadas neste guia atendem quiosques em Curitiba inteira — no Centro, no Batel, no Água Verde, no Portão, no Pinheirinho, no Boqueirão, no CIC e no Santa Felicidade — e nas cidades da região metropolitana, como São José dos Pinhais, Colombo, Pinhais, Araucária e Campo Largo. Cada empresa responde pelo próprio orçamento, prazo e garantia.",
+          "A manutenção segue a rotina simples do guia de [manutenção e limpeza de toldo em Curitiba](/blog/manutencao-e-limpeza-de-toldo-em-curitiba): limpeza a cada 3 meses, com água fria, detergente neutro e escova macia, nunca cloro ou produtos abrasivos. Quando a lona cansar, a [troca de lona do toldo](/blog/troca-de-lona-de-toldo-em-curitiba-quando-trocar) renova o ponto sem trocar a estrutura, com economia de até 50% em relação a um toldo novo.",
+        ],
+      },
+      {
+        heading: "Como pedir o orçamento para o seu quiosque",
+        paragraphs: [
+          "Comece sem visita: envie fotos do quiosque e as medidas aproximadas da frente a cobrir pelo WhatsApp, contando se o ponto fica em praça, calçadão ou shopping e o que as regras do local permitem. Com isso, a empresa indica o modelo e a faixa de preço.",
+          "Depois, confirme na visita técnica gratuita a fixação, a inclinação e o escoamento da água, e peça os prazos separados para medição, fabricação e montagem. Dúvidas gerais estão reunidas na [página de perguntas frequentes](/faq).",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Qual é o melhor toldo para um quiosque?",
+        a: "Para sombra sob demanda sobre o balcão e a fila, o toldo retrátil é o mais usado: o manual parte de R$ 250/m² e o automático, de R$ 380/m². Para ponto identificado com proteção contínua, o fixo em lona, a partir de R$ 220/m², une cobertura e letreiro.",
+      },
+      {
+        q: "Quanto custa um toldo para quiosque em Curitiba?",
+        a: "Os valores de referência deste guia são: toldo fixo em lona vinílica a partir de R$ 220/m², toldo retrátil manual a partir de R$ 250/m², automático a partir de R$ 380/m² e fechamento em PVC cristal a partir de R$ 220/m². O preço final varia conforme a área, a estrutura e a fixação.",
+      },
+      {
+        q: "Quiosque em praça ou shopping tem regra para toldo?",
+        a: "Sim: espaços públicos e áreas comuns de shopping costumam ter regras de avanço, altura, cores e identificação. O modelo deve seguir o que o local permite, conferido antes da proposta e registrado nela.",
+      },
+      {
+        q: "Dá para colocar o nome do quiosque no toldo?",
+        a: "Sim: no toldo fixo, a lona pode receber a identificação do negócio, como nas fachadas comerciais. A aplicação e o material são definidos na proposta de cada empresa, respeitando as regras do local.",
+      },
+      {
+        q: "A visita técnica para medir o quiosque é gratuita?",
+        a: "Sim, a visita técnica é gratuita e sem compromisso. Antes dela, envie fotos do quiosque e as medidas aproximadas pelo WhatsApp para a empresa indicar o modelo e a faixa de preço.",
+      },
+    ],
+  },
 ];
 
 export const getBlogPost = (slug: string) =>
